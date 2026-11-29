@@ -5,7 +5,7 @@
   <link href="https://pnelsonftp.github.io/RIA-AI-Drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/RIA-AI-Drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/RIA-AI-Drudge/</id>
-  <updated>2026-11-29T00:25:59.521Z</updated>
+  <updated>2026-11-29T08:36:12.608Z</updated>
   <entry>
     <title>May 4, 2026 | Horizons (Orlando) E3 | Guest: Eric Ludwig, The American College</title>
     <link href="https://www.investmentnews.com/goria/videos/may-4-2026-horizons-orlando-e3-guest-eric-ludwig-the-american-college/269213"/>
@@ -61,13 +61,13 @@
     <summary>One of the biggest recent stories in the corporate and financial world is the recent IPO of the AI technology company Anthropic. Much of the attention surrounding the company’s debut has to do with the fact that the company’s share offering was the largest IPO of all time. But there are other interesting aspects of... </summary>
   </entry>
   <entry>
-    <title>Who controls payment initiation? The battle for the future of payments</title>
-    <link href="https://www.finextra.com/event-info/648/who-controls-payment-initiation-the-battle-for-the-future-of-payments"/>
-    <id>https://www.finextra.com/event-info/648/who-controls-payment-initiation-the-battle-for-the-future-of-payments</id>
-    <updated>2026-11-29T00:25:28.284Z</updated>
-    <author><name>Finextra AI</name></author>
+    <title>Small AI Models Give Banks a Way to Keep Sensitive Data In-House</title>
+    <link href="https://www.pymnts.com/news/artificial-intelligence/2026/small-ai-models-give-banks-a-way-to-keep-sensitive-data-in-house"/>
+    <id>https://www.pymnts.com/news/artificial-intelligence/2026/small-ai-models-give-banks-a-way-to-keep-sensitive-data-in-house</id>
+    <updated>2026-11-27T09:00:37.000Z</updated>
+    <author><name>PYMNTS AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
-    <summary>How can the Nordics balance open competition and global interoperability with strategic autonomy, resilience and the development of strong regional payment infrastructure?</summary>
+    <summary>After a month of frontier flagship launches, this week belonged to smaller models built to run on a desk instead of a data center. Thinking Machines, PrismML and Sarvam each shipped a model small enough for a laptop or a single chip, and Baseten’s open decision model beat Google’s and Microsoft’s in Artificial Analysis</summary>
   </entry>
   <entry>
     <title>Higher Prices Test Holiday Shoppers</title>
@@ -151,15 +151,6 @@
     <summary>Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.</summary>
   </entry>
   <entry>
-    <title>Archive Intel Unveils MCP Server and Claude Integration for Compliant AI Communications</title>
-    <link href="https://ffnews.com/news/archive-intel-unveils-mcp-server-and-claude-integration-for-compliant-ai-communications"/>
-    <id>https://ffnews.com/news/archive-intel-unveils-mcp-server-and-claude-integration-for-compliant-ai-communications</id>
-    <updated>2026-11-25T17:51:22.000Z</updated>
-    <author><name>GN: FINRA AI</name></author>
-    <category term="REGULATION"/>
-    <summary>Archive Intel Unveils MCP Server and Claude Integration for Compliant AI Communications FF News</summary>
-  </entry>
-  <entry>
     <title>Wall Street's $1.4 Trillion Bubble May Be on the Verge of Bursting -- but It's Not Artificial Intelligence (AI)</title>
     <link href="https://finance.yahoo.com/markets/stocks/articles/wall-streets-1-4-trillion-222002510.html"/>
     <id>https://finance.yahoo.com/markets/stocks/articles/wall-streets-1-4-trillion-222002510.html</id>
@@ -167,6 +158,15 @@
     <author><name>GN: FINRA AI</name></author>
     <category term="REGULATION"/>
     <summary>Wall Street's $1.4 Trillion Bubble May Be on the Verge of Bursting -- but It's Not Artificial Intelligence (AI) Yahoo Finance</summary>
+  </entry>
+  <entry>
+    <title>Check the firm before you invest, FCA warns, as AI scams rise</title>
+    <link href="https://www.fca.org.uk/news/press-releases/check-firm-you-invest-fca-warns-ai-scams-rise"/>
+    <id>https://www.fca.org.uk/news/press-releases/check-firm-you-invest-fca-warns-ai-scams-rise</id>
+    <updated>2026-11-26T00:00:00.000Z</updated>
+    <author><name>FCA News</name></author>
+    <category term="REGULATION"/>
+    <summary>A third (33%) of UK adults say they have seen an investment promotion in the past year that they believe used artificial intelligence (AI), new research from the FCA shows. Reports of investment fraud to Report Fraud that mention suspected use of AI have risen by nearly 400% in a year, up from 193 in 2024/25 to 956 in </summary>
   </entry>
   <entry>
     <title>Q&amp;A: GTCR Seeks Edge in Wealth Management Through 'Leaders Strategy'</title>
@@ -196,13 +196,13 @@
     <summary>Technology provider, Iress, has launched an AI assistant for advisers to follow up on protection quotes.</summary>
   </entry>
   <entry>
-    <title>AI Off-Balance Sheet Financing Worries The Fed - RIA</title>
-    <link href="https://realinvestmentadvice.com/resources/blog/ai-off-balance-sheet-financing-worries-the-fed"/>
-    <id>https://realinvestmentadvice.com/resources/blog/ai-off-balance-sheet-financing-worries-the-fed</id>
-    <updated>2026-11-27T09:33:44.000Z</updated>
-    <author><name>GN: RIA AI</name></author>
+    <title>Friday links: an AI proxy</title>
+    <link href="https://abnormalreturns.com/2026/11/27/friday-links-an-ai-proxy"/>
+    <id>https://abnormalreturns.com/2026/11/27/friday-links-an-ai-proxy</id>
+    <updated>2026-11-27T17:21:31.000Z</updated>
+    <author><name>Abnormal Returns</name></author>
     <category term="PRACTICE &amp; RIA"/>
-    <summary>AI Off-Balance Sheet Financing Worries The Fed - RIA Real Investment Advice</summary>
+    <summary>Markets What's the point of gold? (barrons.com) Copper has become an AI proxy. (economist.com) Nobody said it's easy to be a long term investor. (tker.co) Crypto The amount of stablecoin has started falling. (apollo.com) Josh Brown and Michael Batnick talk with Eric Balchunas and James Seyffart, co-authors of &quot;Both Sid</summary>
   </entry>
   <entry>
     <title>Making sense of it all</title>
@@ -223,22 +223,22 @@
     <summary>Radim Motycka is the founder and lead engineer of ProofSnap, a forensic web capture platform used to preserve web pages as evidence for disputes, investigations and brand protection work. His article is a practical, vendor-neutral guide to making a capture that a third party can verify with free tools, including how to</summary>
   </entry>
   <entry>
-    <title>Agentic commerce at scale: Why trust is the new foundation for payments</title>
-    <link href="https://www.finextra.com/event-info/650/agentic-commerce-at-scale-why-trust-is-the-new-foundation-for-payments"/>
-    <id>https://www.finextra.com/event-info/650/agentic-commerce-at-scale-why-trust-is-the-new-foundation-for-payments</id>
-    <updated>2026-11-29T00:25:28.284Z</updated>
-    <author><name>Finextra AI</name></author>
+    <title>How does AI spend vary across financial institution sizes?</title>
+    <link href="https://fintech.global/2026/11/27/how-does-ai-spend-vary-across-financial-institution-sizes"/>
+    <id>https://fintech.global/2026/11/27/how-does-ai-spend-vary-across-financial-institution-sizes</id>
+    <updated>2026-11-27T15:35:48.000Z</updated>
+    <author><name>FinTech Global</name></author>
     <category term="BANKING &amp; FINTECH"/>
-    <summary>How will the ecosystem in Europe adapt as agentic commerce payments move from experimentation towards real world acceptance?</summary>
+    <summary>Nearly a third of RegTech spend in financial institutions is being used for AI tools, according to a new report. This finding comes from the ‘AI in Risk and Compliance 2026’ report, which was co-authored by RegTech Analyst and Parker &amp; Lawrence Research. The report examines how AI investment is translating into measura</summary>
   </entry>
   <entry>
-    <title>Trade-based financial crime in 2027: Exploring threats, AI and portable trust</title>
-    <link href="https://www.finextra.com/event-info/651/trade-based-financial-crime-in-2027-exploring-threats-ai-and-portable-trust"/>
-    <id>https://www.finextra.com/event-info/651/trade-based-financial-crime-in-2027-exploring-threats-ai-and-portable-trust</id>
-    <updated>2026-11-29T00:25:28.284Z</updated>
-    <author><name>Finextra AI</name></author>
+    <title>Audun bags $3m pre-seed to rebuild debt collection</title>
+    <link href="https://fintech.global/2026/11/27/audun-bags-3m-pre-seed-to-rebuild-debt-collection"/>
+    <id>https://fintech.global/2026/11/27/audun-bags-3m-pre-seed-to-rebuild-debt-collection</id>
+    <updated>2026-11-27T14:10:42.000Z</updated>
+    <author><name>FinTech Global</name></author>
     <category term="BANKING &amp; FINTECH"/>
-    <summary>How are financial institutions combatting increasingly complex trade-based financial crime?</summary>
+    <summary>Audun, an AI-native debt collection start-up, has secured $3m in pre-seed funding as it sets out to overhaul one of the most manual corners of financial services. The round drew support from Alliance VC, Y Combinator, Robinhood Ventures, Skyfall Ventures and FirstDegree, along with a group of angel investors. Audun is </summary>
   </entry>
   <entry>
     <title>OpenAI countersues Apple for stealing trade secrets</title>
