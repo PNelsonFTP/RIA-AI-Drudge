@@ -5,16 +5,7 @@
   <link href="https://pnelsonftp.github.io/RIA-AI-Drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/RIA-AI-Drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/RIA-AI-Drudge/</id>
-  <updated>2026-11-28T18:48:12.987Z</updated>
-  <entry>
-    <title>OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work</title>
-    <link href="https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work"/>
-    <id>https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work</id>
-    <updated>2026-11-25T20:03:27.000Z</updated>
-    <author><name>TechCrunch AI</name></author>
-    <category term="INDUSTRY NEWS"/>
-    <summary>OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences. — Also covered by: PYMNTS AI</summary>
-  </entry>
+  <updated>2026-11-29T00:25:59.521Z</updated>
   <entry>
     <title>May 4, 2026 | Horizons (Orlando) E3 | Guest: Eric Ludwig, The American College</title>
     <link href="https://www.investmentnews.com/goria/videos/may-4-2026-horizons-orlando-e3-guest-eric-ludwig-the-american-college/269213"/>
@@ -25,22 +16,22 @@
     <summary>Chuck’s recording LIVE at The American College’s Horizons Conference in Orlando, FP. In this segment, Chuck catches up with Eric Ludwig, Director: Center for Retirement Income, The American College to discuss: 👉 How can advisors use AI to improve CI (Conversational Intelligence)</summary>
   </entry>
   <entry>
-    <title>OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’</title>
-    <link href="https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors"/>
-    <id>https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors</id>
-    <updated>2026-11-28T17:46:47.000Z</updated>
+    <title>Anthropic denies that Claude is ‘trained to sabotage work’</title>
+    <link href="https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work"/>
+    <id>https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work</id>
+    <updated>2026-11-28T20:45:00.000Z</updated>
     <author><name>TechCrunch AI</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.</summary>
+    <summary>Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.</summary>
   </entry>
   <entry>
-    <title>Archive Intel Unveils MCP Server and Claude Integration for Compliant AI Communications</title>
-    <link href="https://ffnews.com/news/archive-intel-unveils-mcp-server-and-claude-integration-for-compliant-ai-communications"/>
-    <id>https://ffnews.com/news/archive-intel-unveils-mcp-server-and-claude-integration-for-compliant-ai-communications</id>
-    <updated>2026-11-25T17:51:22.000Z</updated>
-    <author><name>GN: FINRA AI</name></author>
+    <title>The Human Limitation of Artificial Intelligence</title>
+    <link href="https://www.cpapracticeadvisor.com/2026/11/28/the-human-limitation-of-artificial-intelligence/194750"/>
+    <id>https://www.cpapracticeadvisor.com/2026/11/28/the-human-limitation-of-artificial-intelligence/194750</id>
+    <updated>2026-11-28T20:49:25.000Z</updated>
+    <author><name>GN: SEC AI</name></author>
     <category term="REGULATION"/>
-    <summary>Archive Intel Unveils MCP Server and Claude Integration for Compliant AI Communications FF News</summary>
+    <summary>The Human Limitation of Artificial Intelligence CPA Practice Advisor</summary>
   </entry>
   <entry>
     <title>Why the Era of Model Portfolios Is Coming to An End</title>
@@ -73,7 +64,7 @@
     <title>Who controls payment initiation? The battle for the future of payments</title>
     <link href="https://www.finextra.com/event-info/648/who-controls-payment-initiation-the-battle-for-the-future-of-payments"/>
     <id>https://www.finextra.com/event-info/648/who-controls-payment-initiation-the-battle-for-the-future-of-payments</id>
-    <updated>2026-11-28T18:48:02.854Z</updated>
+    <updated>2026-11-29T00:25:28.284Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>How can the Nordics balance open competition and global interoperability with strategic autonomy, resilience and the development of strong regional payment infrastructure?</summary>
@@ -133,13 +124,22 @@
     <summary>Chuck’s recording LIVE at The American College’s Horizons Conference in Orlando, FP. In this segment, Chuck catches up with Jamie Hopkins, CEO, Bryn Mawr Trust to discuss: 👉 Jamie talks about his new book and shares a great tips for how ALL advisors can leverage AI to build their own sketch book!</summary>
   </entry>
   <entry>
-    <title>Where Advisers Should Be Cautious About Using AI Tools</title>
-    <link href="https://www.planadviser.com/where-advisers-should-be-cautious-about-using-ai-tools"/>
-    <id>https://www.planadviser.com/where-advisers-should-be-cautious-about-using-ai-tools</id>
-    <updated>2026-11-25T20:22:49.000Z</updated>
-    <author><name>PlanAdviser AI</name></author>
+    <title>Schwab's long-short restrictions; how to avoid pitfalls of AI notetakers; 17 best workplaces for young workers; top fee-only RIAs by 8 measures</title>
+    <link href="https://www.linkedin.com/pulse/schwabs-long-short-restrictions-how-avoid-pitfalls-ai-0itcc"/>
+    <id>https://www.linkedin.com/pulse/schwabs-long-short-restrictions-how-avoid-pitfalls-ai-0itcc</id>
+    <updated>2026-11-23T17:41:12.000Z</updated>
+    <author><name>GN: advisor AI notetaker</name></author>
     <category term="ADVISOR TECH"/>
-    <summary>Use cases such as recording investment committee meetings with artificial- intelligence – powered notetakers could create compliance and litigation concerns .</summary>
+    <summary>Schwab's long-short restrictions; how to avoid pitfalls of AI notetakers; 17 best workplaces for young workers; top fee-only RIAs by 8 measures LinkedIn</summary>
+  </entry>
+  <entry>
+    <title>OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’</title>
+    <link href="https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors"/>
+    <id>https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors</id>
+    <updated>2026-11-28T17:46:47.000Z</updated>
+    <author><name>TechCrunch AI</name></author>
+    <category term="INDUSTRY NEWS"/>
+    <summary>After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.</summary>
   </entry>
   <entry>
     <title>Sakana AI’s CEO says its homegrown models are about more than Japan’s national security</title>
@@ -151,13 +151,13 @@
     <summary>Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.</summary>
   </entry>
   <entry>
-    <title>Rumors swirl that AI models have already cracked math secrets too dangerous to publish</title>
-    <link href="https://www.axios.com/2026/11/28/ai-math-breakthroughs-encryption-p-vs-np"/>
-    <id>https://www.axios.com/2026/11/28/ai-math-breakthroughs-encryption-p-vs-np</id>
-    <updated>2026-11-28T13:36:03.000Z</updated>
-    <author><name>Axios AI (GN)</name></author>
-    <category term="INDUSTRY NEWS"/>
-    <summary>Rumors swirl that AI models have already cracked math secrets too dangerous to publish Axios</summary>
+    <title>Archive Intel Unveils MCP Server and Claude Integration for Compliant AI Communications</title>
+    <link href="https://ffnews.com/news/archive-intel-unveils-mcp-server-and-claude-integration-for-compliant-ai-communications"/>
+    <id>https://ffnews.com/news/archive-intel-unveils-mcp-server-and-claude-integration-for-compliant-ai-communications</id>
+    <updated>2026-11-25T17:51:22.000Z</updated>
+    <author><name>GN: FINRA AI</name></author>
+    <category term="REGULATION"/>
+    <summary>Archive Intel Unveils MCP Server and Claude Integration for Compliant AI Communications FF News</summary>
   </entry>
   <entry>
     <title>Wall Street's $1.4 Trillion Bubble May Be on the Verge of Bursting -- but It's Not Artificial Intelligence (AI)</title>
@@ -167,15 +167,6 @@
     <author><name>GN: FINRA AI</name></author>
     <category term="REGULATION"/>
     <summary>Wall Street's $1.4 Trillion Bubble May Be on the Verge of Bursting -- but It's Not Artificial Intelligence (AI) Yahoo Finance</summary>
-  </entry>
-  <entry>
-    <title>Archive Intel ties compliance archive to Claude, other AI assistants</title>
-    <link href="https://www.investmentnews.com/fintech/archive-intel-ties-compliance-archive-to-claude-other-ai-assistants/269155"/>
-    <id>https://www.investmentnews.com/fintech/archive-intel-ties-compliance-archive-to-claude-other-ai-assistants/269155</id>
-    <updated>2026-11-24T20:34:10.000Z</updated>
-    <author><name>GN: FINRA AI</name></author>
-    <category term="REGULATION"/>
-    <summary>Archive Intel ties compliance archive to Claude, other AI assistants InvestmentNews</summary>
   </entry>
   <entry>
     <title>Q&amp;A: GTCR Seeks Edge in Wealth Management Through 'Leaders Strategy'</title>
@@ -205,13 +196,13 @@
     <summary>Technology provider, Iress, has launched an AI assistant for advisers to follow up on protection quotes.</summary>
   </entry>
   <entry>
-    <title>Friday links: an AI proxy</title>
-    <link href="https://abnormalreturns.com/2026/11/27/friday-links-an-ai-proxy"/>
-    <id>https://abnormalreturns.com/2026/11/27/friday-links-an-ai-proxy</id>
-    <updated>2026-11-27T17:21:31.000Z</updated>
-    <author><name>Abnormal Returns</name></author>
+    <title>AI Off-Balance Sheet Financing Worries The Fed - RIA</title>
+    <link href="https://realinvestmentadvice.com/resources/blog/ai-off-balance-sheet-financing-worries-the-fed"/>
+    <id>https://realinvestmentadvice.com/resources/blog/ai-off-balance-sheet-financing-worries-the-fed</id>
+    <updated>2026-11-27T09:33:44.000Z</updated>
+    <author><name>GN: RIA AI</name></author>
     <category term="PRACTICE &amp; RIA"/>
-    <summary>Markets What's the point of gold? (barrons.com) Copper has become an AI proxy. (economist.com) Nobody said it's easy to be a long term investor. (tker.co) Crypto The amount of stablecoin has started falling. (apollo.com) Josh Brown and Michael Batnick talk with Eric Balchunas and James Seyffart, co-authors of &quot;Both Sid</summary>
+    <summary>AI Off-Balance Sheet Financing Worries The Fed - RIA Real Investment Advice</summary>
   </entry>
   <entry>
     <title>Making sense of it all</title>
@@ -235,7 +226,7 @@
     <title>Agentic commerce at scale: Why trust is the new foundation for payments</title>
     <link href="https://www.finextra.com/event-info/650/agentic-commerce-at-scale-why-trust-is-the-new-foundation-for-payments"/>
     <id>https://www.finextra.com/event-info/650/agentic-commerce-at-scale-why-trust-is-the-new-foundation-for-payments</id>
-    <updated>2026-11-28T18:48:02.854Z</updated>
+    <updated>2026-11-29T00:25:28.284Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>How will the ecosystem in Europe adapt as agentic commerce payments move from experimentation towards real world acceptance?</summary>
@@ -244,7 +235,7 @@
     <title>Trade-based financial crime in 2027: Exploring threats, AI and portable trust</title>
     <link href="https://www.finextra.com/event-info/651/trade-based-financial-crime-in-2027-exploring-threats-ai-and-portable-trust"/>
     <id>https://www.finextra.com/event-info/651/trade-based-financial-crime-in-2027-exploring-threats-ai-and-portable-trust</id>
-    <updated>2026-11-28T18:48:02.854Z</updated>
+    <updated>2026-11-29T00:25:28.284Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>How are financial institutions combatting increasingly complex trade-based financial crime?</summary>
@@ -275,5 +266,14 @@
     <author><name>Risk.net</name></author>
     <category term="INSTITUTIONAL"/>
     <summary>Adviser to the IMF managing director sees fiscal strains, leverage, geopolitical risks, and AI and tokenisation vulnerabilities threatening resilience amid modest growth supported by policy credibility</summary>
+  </entry>
+  <entry>
+    <title>The fund manager’s dilemma over AI</title>
+    <link href="https://www.ft.com/content/c62ca4c2-dfc4-4943-86a4-fee8fd5a1f4a?syn-25a6b1a6=1"/>
+    <id>https://www.ft.com/content/c62ca4c2-dfc4-4943-86a4-fee8fd5a1f4a?syn-25a6b1a6=1</id>
+    <updated>2026-11-25T18:05:53.000Z</updated>
+    <author><name>FT Asset Management</name></author>
+    <category term="INSTITUTIONAL"/>
+    <summary>Assessing concentration risks may be more complicated than it seems</summary>
   </entry>
 </feed>
