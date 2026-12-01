@@ -5,7 +5,16 @@
   <link href="https://pnelsonftp.github.io/RIA-AI-Drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/RIA-AI-Drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/RIA-AI-Drudge/</id>
-  <updated>2026-11-30T21:11:36.018Z</updated>
+  <updated>2026-12-01T10:38:54.648Z</updated>
+  <entry>
+    <title>RIAs taking aggressive approach to new AI tools, says AssetMark</title>
+    <link href="https://www.investmentnews.com/goria/technology/rias-taking-aggressive-approach-to-new-ai-tools-says-assetmark/269239"/>
+    <id>https://www.investmentnews.com/goria/technology/rias-taking-aggressive-approach-to-new-ai-tools-says-assetmark/269239</id>
+    <updated>2026-11-30T18:39:00.000Z</updated>
+    <author><name>InvestmentNews</name></author>
+    <category term="ADVISOR TECH"/>
+    <summary>“[The RIA channel] just tends to be a little bit more nimble,” said Phill Rogerson of AssetMark.</summary>
+  </entry>
   <entry>
     <title>AI boom replicating a dot-com bubble? Trump advisor Kevin Hassett dismisses concerns, says firms ‘printing money’</title>
     <link href="https://www.livemint.com/ai/artificial-intelligence/ai-boom-replicating-a-dot-com-bubble-trump-advisor-kevin-hassett-dismisses-concerns-says-firms-printing-money-11796005348418.html"/>
@@ -14,15 +23,6 @@
     <author><name>GN: SEC AI</name></author>
     <category term="REGULATION"/>
     <summary>AI boom replicating a dot-com bubble? Trump advisor Kevin Hassett dismisses concerns, says firms ‘printing money’ Livemint — Also covered by: GN: wealthtech AI</summary>
-  </entry>
-  <entry>
-    <title>Apple Strikes Deals With Over 25 News Publishers to Feed Siri AI</title>
-    <link href="https://www.pymnts.com/news/artificial-intelligence/2026/apple-strikes-deals-with-over-25-news-publishers-to-feed-siri-ai"/>
-    <id>https://www.pymnts.com/news/artificial-intelligence/2026/apple-strikes-deals-with-over-25-news-publishers-to-feed-siri-ai</id>
-    <updated>2026-11-30T20:05:18.000Z</updated>
-    <author><name>PYMNTS AI</name></author>
-    <category term="INDUSTRY NEWS"/>
-    <summary>Apple has formed commercial partnerships with more than 25 news publishers to incorporate their past and real-time reporting into Siri AI’s knowledge, the company said in a Monday (Nov. 30) press release. This collaboration will enable Siri AI to deliver news content that is accurate and up to date, according to the re — Also covered by: The Verge AI</summary>
   </entry>
   <entry>
     <title>Fidelity's eMoney grows University Program as Schwab readies National RIA Day</title>
@@ -34,58 +34,67 @@
     <summary>The Fidelity-owned financial planning software adds 10 new participating schools and updated the eMoney certification to prepare students to work alongside AI</summary>
   </entry>
   <entry>
-    <title>OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.</title>
-    <link href="https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future"/>
-    <id>https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future</id>
-    <updated>2026-11-30T20:09:28.000Z</updated>
-    <author><name>TechCrunch AI</name></author>
+    <title>The Organizational AI Gap</title>
+    <link href="https://www.oneusefulthing.org/p/the-organizational-ai-gap"/>
+    <id>https://www.oneusefulthing.org/p/the-organizational-ai-gap</id>
+    <updated>2026-11-30T22:03:20.000Z</updated>
+    <author><name>One Useful Thing</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.</summary>
+    <summary>Single-player AIs in a multiplayer world</summary>
   </entry>
   <entry>
-    <title>Trump Says SEC Will Require Companies To Call AI “Super Intelligence”</title>
-    <link href="https://www.thewealthadvisor.com/article/trump-says-sec-will-require-companies-call-ai-super-intelligence"/>
-    <id>https://www.thewealthadvisor.com/article/trump-says-sec-will-require-companies-call-ai-super-intelligence</id>
-    <updated>2026-11-29T21:21:51.000Z</updated>
-    <author><name>GN: SEC AI</name></author>
+    <title>AI supervision start-up Pretxt launches from stealth with $5m</title>
+    <link href="https://www.fintechfutures.com/ai-in-fintech/ai-supervision-start-up-pretxt-launches-from-stealth-with-5m"/>
+    <id>https://www.fintechfutures.com/ai-in-fintech/ai-supervision-start-up-pretxt-launches-from-stealth-with-5m</id>
+    <updated>2026-12-01T06:00:00.000Z</updated>
+    <author><name>FinTech Futures</name></author>
     <category term="REGULATION"/>
-    <summary>Trump Says SEC Will Require Companies To Call AI “Super Intelligence” The Wealth Advisor</summary>
+    <summary>The start-up will focus on monitoring and correcting AI agents before they make a potential mistake, ensuring that organisations and customers can continue to build trust and rely on agents to complete more important tasks.</summary>
   </entry>
   <entry>
-    <title>FlyerFT secures $45 mn investment to expand AI and wealthtech infrastructure</title>
-    <link href="https://beinsure.com/news/flyerft-secures-45-mn-investment-to-expand-ai-and-wealthtech-infrastructure"/>
-    <id>https://beinsure.com/news/flyerft-secures-45-mn-investment-to-expand-ai-and-wealthtech-infrastructure</id>
-    <updated>2026-11-30T20:02:21.000Z</updated>
+    <title>SG wealthtech firm Keenai launches treasury service for SMEs</title>
+    <link href="https://www.techinasia.com/news/sg-wealthtech-firm-keenai-launches-treasury-service-smes"/>
+    <id>https://www.techinasia.com/news/sg-wealthtech-firm-keenai-launches-treasury-service-smes</id>
+    <updated>2026-12-01T03:45:00.000Z</updated>
     <author><name>GN: wealthtech AI</name></author>
     <category term="WEALTHTECH"/>
-    <summary>FlyerFT secures $45 mn investment to expand AI and wealthtech infrastructure Beinsure</summary>
+    <summary>SG wealthtech firm Keenai launches treasury service for SMEs Tech in Asia</summary>
   </entry>
   <entry>
-    <title>AI gains ground in third-party due diligence as vendor AI oversight trails, survey shows</title>
-    <link href="https://www.complianceweek.com/surveys-benchmarking/ai-gains-ground-in-third-party-due-diligence-as-vendor-ai-oversight-trails-survey-shows"/>
-    <id>https://www.complianceweek.com/surveys-benchmarking/ai-gains-ground-in-third-party-due-diligence-as-vendor-ai-oversight-trails-survey-shows</id>
-    <updated>2026-11-30T19:23:23.000Z</updated>
-    <author><name>Compliance Week</name></author>
+    <title>The Morning Briefing: FCA warns on Consumer Duty as clients adopt AI agents; Aviva cuts platform fees</title>
+    <link href="https://www.moneymarketing.co.uk/the-morning-briefing-fca-warns-on-consumer-duty-as-clients-adopt-ai-agents-aviva-cuts-platform-fees"/>
+    <id>https://www.moneymarketing.co.uk/the-morning-briefing-fca-warns-on-consumer-duty-as-clients-adopt-ai-agents-aviva-cuts-platform-fees</id>
+    <updated>2026-12-01T08:00:38.000Z</updated>
+    <author><name>Money Marketing</name></author>
+    <category term="PRACTICE &amp; RIA"/>
+    <summary>Good morning and welcome to your Morning Briefing for Tuesday 1 December 2026. To get this in your inbox every morning click here. FCA warns firms over Consumer Duty obligations when clients use AI agents Financial services firms have been warned that their Consumer Duty… The post The Morning Briefing: FCA warns on Con</summary>
+  </entry>
+  <entry>
+    <title>From Electricity to the iPod to GPS: Why Legal Teams Need to Reengineer Their Data for AI</title>
+    <link href="https://www.debevoisedatablog.com/2026/11/30/from-electricity-to-the-ipod-to-gps-why-legal-teams-need-to-reengineer-their-data-for-ai"/>
+    <id>https://www.debevoisedatablog.com/2026/11/30/from-electricity-to-the-ipod-to-gps-why-legal-teams-need-to-reengineer-their-data-for-ai</id>
+    <updated>2026-11-30T22:15:30.000Z</updated>
+    <author><name>Debevoise Data Blog</name></author>
     <category term="COMPLIANCE"/>
-    <summary>More than half of organizations surveyed use AI in third-party due diligence, but only 38% track how their own third parties use or govern AI. The post AI gains ground in third-party due diligence as vendor AI oversight trails, survey shows appeared first on Compliance Week .</summary>
+    <summary>We are presenting this blog post (in text below) in our new White-Board-Video-Lecture format, which we are using for the AI learning/training materials that will be part of Debevoise STAAR 3.0 when we launch in January. In our recent post, Refining Law Firms’ Crude Oil into Jet Fuel – Leveraging Legal Data for AI, we [</summary>
   </entry>
   <entry>
-    <title>Lawsuit Accuses Perplexity of Tracking Users Despite Privacy Toggle</title>
-    <link href="https://www.pymnts.com/news/artificial-intelligence/2026/lawsuit-accuses-perplexity-tracking-users-despite-privacy-toggle"/>
-    <id>https://www.pymnts.com/news/artificial-intelligence/2026/lawsuit-accuses-perplexity-tracking-users-despite-privacy-toggle</id>
-    <updated>2026-11-30T20:43:23.000Z</updated>
-    <author><name>PYMNTS AI</name></author>
+    <title>Self-service, AI-enabled payments: Putting corporates in control of exceptions</title>
+    <link href="https://www.finextra.com/event-info/644/self-service-ai-enabled-payments-putting-corporates-in-control-of-exceptions"/>
+    <id>https://www.finextra.com/event-info/644/self-service-ai-enabled-payments-putting-corporates-in-control-of-exceptions</id>
+    <updated>2026-12-01T15:00:00.000Z</updated>
+    <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
-    <summary>A proposed class action lawsuit filed Friday (Nov. 27) in San Francisco alleges that Perplexity AI’s Comet browser collects the URLs of websites visited by users, even when users switch off a toggle that the company says will stop this tracking, Reuters reported Monday (Nov. 30). Perplexity collects this data through s</summary>
+    <summary>How can banks deliver an AI-enabled, self-service payments experience to corporates?</summary>
   </entry>
   <entry>
-    <title>Bloomingdale's CEO Says Top Customers Are Spending More</title>
-    <link href="https://www.bloomberg.com/news/videos/2026-11-30/bloomingdale-s-ceo-says-top-customers-are-spending-more-video"/>
-    <id>https://www.bloomberg.com/news/videos/2026-11-30/bloomingdale-s-ceo-says-top-customers-are-spending-more-video</id>
-    <updated>2026-11-30T19:04:22.000Z</updated>
-    <author><name>Bloomberg Markets</name></author>
+    <title>Anthropic discovers theoretical way to solve complex maths used in encryption</title>
+    <link href="https://www.ft.com/content/525a1f3d-6348-4b15-8f0f-d36919c108e7?syn-25a6b1a6=1"/>
+    <id>https://www.ft.com/content/525a1f3d-6348-4b15-8f0f-d36919c108e7?syn-25a6b1a6=1</id>
+    <updated>2026-12-01T08:36:20.000Z</updated>
+    <author><name>FT Artificial Intelligence</name></author>
     <category term="AI MARKETS"/>
-    <summary>Bloomingdale’s CEO Olivier Bron talks about the upcoming holiday shopping season, spending habits of customers, holiday decorations at the flagship store in New York, working with legacy brands, how AI is impacting shopping and growth of the parent company Macy's. He speaks to Bloomberg's Romaine Bostick in New York. (</summary>
+    <summary>AI start-up’s announcement sparks security concerns from global cryptographers</summary>
   </entry>
   <entry>
     <title>Market Movers blog: Anthropic share price leapfrogs IPO valuation</title>
@@ -106,22 +115,22 @@
     <summary>Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.</summary>
   </entry>
   <entry>
-    <title>Orion’s Reed Colley on Building AI Around the Advisor</title>
-    <link href="https://www.thewealthadvisor.com/article/orions-reed-colley-building-ai-around-advisor"/>
-    <id>https://www.thewealthadvisor.com/article/orions-reed-colley-building-ai-around-advisor</id>
-    <updated>2026-11-30T14:16:00.000Z</updated>
-    <author><name>GN: wealth AI vendors</name></author>
-    <category term="VENDOR WATCH"/>
-    <summary>Orion’s Reed Colley on Building AI Around the Advisor The Wealth Advisor</summary>
+    <title>Agentic supply chain: A new operating model for a volatile world</title>
+    <link href="https://www.mckinsey.com/capabilities/operations/our-insights/agentic-supply-chain-a-new-operating-model-for-a-volatile-world"/>
+    <id>https://www.mckinsey.com/capabilities/operations/our-insights/agentic-supply-chain-a-new-operating-model-for-a-volatile-world</id>
+    <updated>2026-12-01T00:00:00.000Z</updated>
+    <author><name>McKinsey Insights</name></author>
+    <category term="RESEARCH"/>
+    <summary>Resilience doesn’t mean redundancy everywhere. Leaders can keep core operations lean, make structural moves to target the biggest risks, and use AI agents to act before shortages hit.</summary>
   </entry>
   <entry>
-    <title>RIAs taking aggressive approach to new AI tools, says AssetMark</title>
-    <link href="https://www.investmentnews.com/goria/technology/rias-taking-aggressive-approach-to-new-ai-tools-says-assetmark/269239"/>
-    <id>https://www.investmentnews.com/goria/technology/rias-taking-aggressive-approach-to-new-ai-tools-says-assetmark/269239</id>
-    <updated>2026-11-30T18:39:00.000Z</updated>
-    <author><name>InvestmentNews</name></author>
-    <category term="ADVISOR TECH"/>
-    <summary>“[The RIA channel] just tends to be a little bit more nimble,” said Phill Rogerson of AssetMark.</summary>
+    <title>Control Is the New Speed: Looking Back at 2026, Looking Ahead to 2027</title>
+    <link href="https://www.ssctech.com/blog/control-is-the-new-speed-looking-back-at-2026-looking-ahead-to-2027"/>
+    <id>https://www.ssctech.com/blog/control-is-the-new-speed-looking-back-at-2026-looking-ahead-to-2027</id>
+    <updated>2026-12-01T05:00:01.000Z</updated>
+    <author><name>SS&amp;C (vendor)</name></author>
+    <category term="VENDOR WATCH"/>
+    <summary>Every year around this time, I sit down with clients and colleagues and ask the same question: what did we learn? In 2026, the answer came down to one theme. The industry stopped asking whether to use AI and started asking how to use it well.</summary>
   </entry>
   <entry>
     <title>Agentic AI tests client trust for RIAs as Schwab urges guardrails</title>
@@ -133,31 +142,40 @@
     <summary>Advisors are moving from AI that drafts to AI that acts, but Schwab's Lisa Salvi says permissions and human review must come first</summary>
   </entry>
   <entry>
-    <title>Anthropic delays its next AI model as Amodei calls for laws to slow the frontier</title>
-    <link href="https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier"/>
-    <id>https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier</id>
-    <updated>2026-11-30T15:59:45.000Z</updated>
+    <title>OpenAI echoes Anthropic’s call to pace AI, minus the details</title>
+    <link href="https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details"/>
+    <id>https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details</id>
+    <updated>2026-11-30T21:17:40.000Z</updated>
     <author><name>TechCrunch AI</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.</summary>
+    <summary>A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.</summary>
   </entry>
   <entry>
-    <title>Now Jensen Huang says Nvidia will get tough on AI export controls</title>
-    <link href="https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance"/>
-    <id>https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance</id>
-    <updated>2026-11-30T15:03:11.000Z</updated>
-    <author><name>The Verge AI</name></author>
+    <title>Dynasty’s Harris Baltch on AI, Succession, and the Accelerating Pace of RIA Deals</title>
+    <link href="https://www.thewealthadvisor.com/article/dynastys-harris-baltch-ai-succession-and-accelerating-pace-ria-deals"/>
+    <id>https://www.thewealthadvisor.com/article/dynastys-harris-baltch-ai-succession-and-accelerating-pace-ria-deals</id>
+    <updated>2026-11-30T21:00:00.000Z</updated>
+    <author><name>GN: RIA AI</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Nvidia CEO Jensen Huang has announced plans for the company to &quot;enhance&quot; the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice Preside</summary>
+    <summary>Dynasty’s Harris Baltch on AI, Succession, and the Accelerating Pace of RIA Deals The Wealth Advisor</summary>
   </entry>
   <entry>
-    <title>The Human Limitation of Artificial Intelligence</title>
-    <link href="https://www.cpapracticeadvisor.com/2026/11/28/the-human-limitation-of-artificial-intelligence/194750"/>
-    <id>https://www.cpapracticeadvisor.com/2026/11/28/the-human-limitation-of-artificial-intelligence/194750</id>
-    <updated>2026-11-28T20:49:25.000Z</updated>
+    <title>Trump Says SEC Will Require Companies To Call AI “Super Intelligence”</title>
+    <link href="https://www.thewealthadvisor.com/article/trump-says-sec-will-require-companies-call-ai-super-intelligence"/>
+    <id>https://www.thewealthadvisor.com/article/trump-says-sec-will-require-companies-call-ai-super-intelligence</id>
+    <updated>2026-11-29T21:21:51.000Z</updated>
     <author><name>GN: SEC AI</name></author>
     <category term="REGULATION"/>
-    <summary>The Human Limitation of Artificial Intelligence CPA Practice Advisor</summary>
+    <summary>Trump Says SEC Will Require Companies To Call AI “Super Intelligence” The Wealth Advisor</summary>
+  </entry>
+  <entry>
+    <title>FlyerFT secures $45 mn investment to expand AI and wealthtech infrastructure</title>
+    <link href="https://beinsure.com/news/flyerft-secures-45-mn-investment-to-expand-ai-and-wealthtech-infrastructure"/>
+    <id>https://beinsure.com/news/flyerft-secures-45-mn-investment-to-expand-ai-and-wealthtech-infrastructure</id>
+    <updated>2026-11-30T20:02:21.000Z</updated>
+    <author><name>GN: wealthtech AI</name></author>
+    <category term="WEALTHTECH"/>
+    <summary>FlyerFT secures $45 mn investment to expand AI and wealthtech infrastructure Beinsure</summary>
   </entry>
   <entry>
     <title>DC Advisors Evolving Into Specialists, Hybrids, Wealth Camps</title>
@@ -169,76 +187,76 @@
     <summary>Advisors are adapting to convergence, plan growth and AI as specialists limit record keepers while hybrids and wealth advisors chase retirement and insurance opportunities.</summary>
   </entry>
   <entry>
-    <title>Generic Enterprise AI Is Not Enough: Why AI Won’t Fix Wealthtech</title>
-    <link href="https://www.advisorhub.com/resources/generic-enterprise-ai-is-not-enough-why-ai-wont-fix-wealthtech"/>
-    <id>https://www.advisorhub.com/resources/generic-enterprise-ai-is-not-enough-why-ai-wont-fix-wealthtech</id>
-    <updated>2026-11-30T15:46:07.000Z</updated>
-    <author><name>GN: wealthtech AI</name></author>
-    <category term="WEALTHTECH"/>
-    <summary>Generic Enterprise AI Is Not Enough: Why AI Won’t Fix Wealthtech AdvisorHub</summary>
-  </entry>
-  <entry>
-    <title>Anthropic Delays AI Model, Urges Rules To Slow Development</title>
-    <link href="https://www.fa-mag.com/news/anthropic-delays-ai-model--urges-rules-to-slow-development-89375.html"/>
-    <id>https://www.fa-mag.com/news/anthropic-delays-ai-model--urges-rules-to-slow-development-89375.html</id>
-    <updated>2026-11-30T11:15:00.000Z</updated>
-    <author><name>FA Magazine</name></author>
+    <title>How advisors can help ‘paper millionaires’ diversify after an IPO</title>
+    <link href="https://www.financial-planning.com/news/how-advisors-can-help-paper-millionaires-diversify-after-an-ipo"/>
+    <id>https://www.financial-planning.com/news/how-advisors-can-help-paper-millionaires-diversify-after-an-ipo</id>
+    <updated>2026-11-30T22:46:53.000Z</updated>
+    <author><name>Financial Planning</name></author>
     <category term="PRACTICE &amp; RIA"/>
-    <summary>CEO Dario Amodei has called for safety legislation in AI development.</summary>
+    <summary>Employees with big gains from Anthropic’s record IPO are getting pitched SMAs. Here is what advisors should weigh first.</summary>
   </entry>
   <entry>
-    <title>Belgian DPA Says Legitimate Interests May Support Chatbot Training – But Not on Special-Category Data</title>
-    <link href="https://www.alstonprivacy.com/belgian-dpa-says-legitimate-interests-may-support-chatbot-training-but-not-on-special-category-data"/>
-    <id>https://www.alstonprivacy.com/belgian-dpa-says-legitimate-interests-may-support-chatbot-training-but-not-on-special-category-data</id>
-    <updated>2026-11-30T16:28:52.000Z</updated>
-    <author><name>Alston Privacy</name></author>
+    <title>FCA warns firms over Consumer Duty obligations when clients use AI agents</title>
+    <link href="https://www.moneymarketing.co.uk/fca-warns-firms-over-consumer-duty-obligations-when-clients-use-ai-agents"/>
+    <id>https://www.moneymarketing.co.uk/fca-warns-firms-over-consumer-duty-obligations-when-clients-use-ai-agents</id>
+    <updated>2026-12-01T00:01:23.000Z</updated>
+    <author><name>Money Marketing</name></author>
+    <category term="PRACTICE &amp; RIA"/>
+    <summary>Financial services firms have been warned that their Consumer Duty obligations remain unchanged when customers use artificial intelligence (AI) agents to manage their finances. Financial Conduct Authority (FCA) chief executive Nikhil Rathi also warned that technology companies and social media platforms would need regu</summary>
+  </entry>
+  <entry>
+    <title>AI compliance review becomes standard for insurers in 2027</title>
+    <link href="https://fintech.global/2026/12/01/ai-compliance-review-becomes-standard-for-insurers-in-2027"/>
+    <id>https://fintech.global/2026/12/01/ai-compliance-review-becomes-standard-for-insurers-in-2027</id>
+    <updated>2026-12-01T09:50:10.000Z</updated>
+    <author><name>FinTech Global</name></author>
     <category term="COMPLIANCE"/>
-    <summary>On November 16, 2026, the Litigation Chamber of the Belgian Data Protection Authority (the “Belgian DPA“) issued Decision 320/2026 concerning an unnamed provider of an AI companion app that allows users to create and converse with personalized chatbots, including through erotic role-play. On the specific facts before i</summary>
+    <summary>Artificial intelligence has moved from a talking point to a working tool in insurance compliance. For life insurers and annuity providers, 2027 is shaping up as the year when AI-assisted advertising review stops being an experiment and becomes an operational expectation. According to Saifr, the pressure is not new. Ins</summary>
   </entry>
   <entry>
-    <title>7 AI Questions Making the Rounds in Boardrooms &amp; C-Suites</title>
-    <link href="https://www.corporatecomplianceinsights.com/ai-questions-making-rounds-boardrooms"/>
-    <id>https://www.corporatecomplianceinsights.com/ai-questions-making-rounds-boardrooms</id>
-    <updated>2026-11-30T12:00:16.000Z</updated>
-    <author><name>Corporate Compliance Insights</name></author>
+    <title>AI gains ground in third-party due diligence as vendor AI oversight trails, survey shows</title>
+    <link href="https://www.complianceweek.com/surveys-benchmarking/ai-gains-ground-in-third-party-due-diligence-as-vendor-ai-oversight-trails-survey-shows"/>
+    <id>https://www.complianceweek.com/surveys-benchmarking/ai-gains-ground-in-third-party-due-diligence-as-vendor-ai-oversight-trails-survey-shows</id>
+    <updated>2026-11-30T19:23:23.000Z</updated>
+    <author><name>Compliance Week</name></author>
     <category term="COMPLIANCE"/>
-    <summary>AI governance now sits near the top of every board agenda (or should), though the conversation looks different at every company. Jim DeLoach of Protiviti works through the questions directors and executives are actually asking — like why the buildout drags and when an AI effort is ever “finished” — and argues that AI i</summary>
+    <summary>More than half of organizations surveyed use AI in third-party due diligence, but only 38% track how their own third parties use or govern AI. The post AI gains ground in third-party due diligence as vendor AI oversight trails, survey shows appeared first on Compliance Week .</summary>
   </entry>
   <entry>
-    <title>The AI trade-off for banks: Efficiency and expense</title>
-    <link href="https://bankingjournal.aba.com/2026/11/the-ai-trade-off-for-banks-efficiency-and-expense"/>
-    <id>https://bankingjournal.aba.com/2026/11/the-ai-trade-off-for-banks-efficiency-and-expense</id>
-    <updated>2026-11-30T20:17:11.000Z</updated>
-    <author><name>ABA Banking Journal AI</name></author>
+    <title>Building the agentic future: A blueprint for European banking institutions</title>
+    <link href="https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions"/>
+    <id>https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions</id>
+    <updated>2026-12-01T10:38:44.453Z</updated>
+    <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
-    <summary>How to break down the business case for generative and agentic AI. The post The AI trade-off for banks: Efficiency and expense appeared first on ABA Banking Journal .</summary>
+    <summary>How are European FIs moving agentic AI from experimentation to scalable, business-ready adoption?</summary>
   </entry>
   <entry>
-    <title>Anthropic Postpones New AI Model to Make Safety Enhancements</title>
-    <link href="https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-postpones-new-ai-model-to-make-safety-enhancements"/>
-    <id>https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-postpones-new-ai-model-to-make-safety-enhancements</id>
-    <updated>2026-11-30T18:26:04.000Z</updated>
-    <author><name>PYMNTS AI</name></author>
+    <title>Who controls payment initiation? The battle for the future of payments</title>
+    <link href="https://www.finextra.com/event-info/648/who-controls-payment-initiation-the-battle-for-the-future-of-payments"/>
+    <id>https://www.finextra.com/event-info/648/who-controls-payment-initiation-the-battle-for-the-future-of-payments</id>
+    <updated>2026-12-01T10:38:44.453Z</updated>
+    <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
-    <summary>Anthropic is delaying its next artificial intelligence (AI) model to make safety improvements. Dario Amodei, CEO of the newly-public company, announced the delay of “at least” six weeks on the Anthropic blog Monday (Nov. 30). “A six-week delay is very substantial in a race where US frontier AI companies are rarely more</summary>
+    <summary>How can the Nordics balance open competition and global interoperability with strategic autonomy, resilience and the development of strong regional payment infrastructure?</summary>
   </entry>
   <entry>
-    <title>CoreWeave’s $4.3 Billion Meta-Tied Loan Revives High-Grade Goals</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-11-30/coreweave-kicks-off-sale-of-4-3-billion-chip-loan-tied-to-meta"/>
-    <id>https://www.bloomberg.com/news/articles/2026-11-30/coreweave-kicks-off-sale-of-4-3-billion-chip-loan-tied-to-meta</id>
-    <updated>2026-11-30T12:49:26.000Z</updated>
-    <author><name>Bloomberg Markets</name></author>
+    <title>How AI became the biggest threat to global finance</title>
+    <link href="https://www.ft.com/content/2775844a-b8ee-408f-86a4-48e642521202?syn-25a6b1a6=1"/>
+    <id>https://www.ft.com/content/2775844a-b8ee-408f-86a4-48e642521202?syn-25a6b1a6=1</id>
+    <updated>2026-12-01T07:26:53.000Z</updated>
+    <author><name>FT Artificial Intelligence</name></author>
     <category term="AI MARKETS"/>
-    <summary>CoreWeave Inc. is close to clinching another $4.3 billion in new loans, seizing on an investment-grade structure to win over investors growing uneasy about the AI borrowing binge it has helped lead.</summary>
+    <summary>The technology could cause bank runs, market meltdowns and major security breaches. Do regulators need to do more?</summary>
   </entry>
   <entry>
-    <title>Cybersecurity Monday: The COVID Moment Is Here</title>
-    <link href="https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment"/>
-    <id>https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment</id>
-    <updated>2026-11-30T13:22:31.000Z</updated>
-    <author><name>SemiAnalysis</name></author>
+    <title>OpenAI investor doubts grow over valuation and cash needs</title>
+    <link href="https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26?syn-25a6b1a6=1"/>
+    <id>https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26?syn-25a6b1a6=1</id>
+    <updated>2026-12-01T05:00:22.000Z</updated>
+    <author><name>FT Artificial Intelligence</name></author>
     <category term="AI MARKETS"/>
-    <summary>Cracking Encryption, AI-Driven Asymmetry, Rising CVE Counts, Software Supply Chain Attacks, Data Breaches, Bungled Upgrades, and Implications</summary>
+    <summary>ChatGPT maker has struggled to complete funding round even after scaling back price tag and fundraising target</summary>
   </entry>
   <entry>
     <title>Monotonicity and heteroscedasticity in machine learning models: an application to credit risk</title>
@@ -257,23 +275,5 @@
     <author><name>Risk.net</name></author>
     <category term="INSTITUTIONAL"/>
     <summary>String of G20 reports tackled AI, stablecoins, and ways to modernise rulebooks</summary>
-  </entry>
-  <entry>
-    <title>How agents are reshaping software engineering</title>
-    <link href="https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan"/>
-    <id>https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan</id>
-    <updated>2026-11-30T17:00:00.000Z</updated>
-    <author><name>Google AI Blog</name></author>
-    <category term="LABS &amp; MODELS"/>
-    <summary>Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.</summary>
-  </entry>
-  <entry>
-    <title>Netomi unlocks the agentic web for the enterprise</title>
-    <link href="https://openai.com/business/customer-stories/netomi-2026"/>
-    <id>https://openai.com/business/customer-stories/netomi-2026</id>
-    <updated>2026-11-30T08:00:00.000Z</updated>
-    <author><name>OpenAI News</name></author>
-    <category term="LABS &amp; MODELS"/>
-    <summary>Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.</summary>
   </entry>
 </feed>
