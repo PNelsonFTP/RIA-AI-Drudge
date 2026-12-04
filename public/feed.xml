@@ -5,24 +5,15 @@
   <link href="https://pnelsonftp.github.io/RIA-AI-Drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/RIA-AI-Drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/RIA-AI-Drudge/</id>
-  <updated>2026-12-04T07:44:27.360Z</updated>
+  <updated>2026-12-04T16:51:15.274Z</updated>
   <entry>
-    <title>T. Rowe Debuts First Ever PE Fund With Bets On OpenAI, Anduril</title>
-    <link href="https://www.fa-mag.com/news/t--rowe-debuts-first-ever-pe-fund-with-bets-on-openai--anduril-89437.html"/>
-    <id>https://www.fa-mag.com/news/t--rowe-debuts-first-ever-pe-fund-with-bets-on-openai--anduril-89437.html</id>
-    <updated>2026-12-03T10:45:00.000Z</updated>
-    <author><name>FA Magazine</name></author>
-    <category term="PRACTICE &amp; RIA"/>
-    <summary>The firm raised $880 million for its T. Rowe Price Private Opportunities fund. — Also covered by: AdvisorHub</summary>
-  </entry>
-  <entry>
-    <title>Fintech bytes: eMoney speeds client onboarding, Zocks feeds AI agents</title>
-    <link href="https://www.investmentnews.com/fintech/fintech-bytes-emoney-speeds-client-onboarding-zocks-feeds-ai-agents/269315"/>
-    <id>https://www.investmentnews.com/fintech/fintech-bytes-emoney-speeds-client-onboarding-zocks-feeds-ai-agents/269315</id>
-    <updated>2026-12-03T19:52:27.000Z</updated>
-    <author><name>InvestmentNews</name></author>
+    <title>Fintech Bytes: eMoney Speeds Client Onboarding, Zocks Feeds AI Agents</title>
+    <link href="https://emoneyadvisor.com/resources/news/fintech-bytes-emoney-speeds-client-onboarding-zocks-feeds-ai-agents"/>
+    <id>https://emoneyadvisor.com/resources/news/fintech-bytes-emoney-speeds-client-onboarding-zocks-feeds-ai-agents</id>
+    <updated>2026-12-04T16:05:36.000Z</updated>
+    <author><name>eMoney Advisor (vendor)</name></author>
     <category term="ADVISOR TECH"/>
-    <summary>Luminary also gives advisors a one-click path to estate planning attorneys in all 50 states through a Hargrove MSO integration</summary>
+    <summary>The post Fintech Bytes: eMoney Speeds Client Onboarding, Zocks Feeds AI Agents appeared first on eMoney Advisor . — Also covered by: GN: wealth AI vendors</summary>
   </entry>
   <entry>
     <title>OpenAI slapped with a human rights complaint over its climate pollution</title>
@@ -32,15 +23,6 @@
     <author><name>The Verge AI</name></author>
     <category term="INDUSTRY NEWS"/>
     <summary>OpenAI is failing to prevent &quot;human rights harms&quot; brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is &quot;failing to take adequate action to prevent or mitigate the human rights — Also covered by: Wired AI</summary>
-  </entry>
-  <entry>
-    <title>Citi wins string of patents to police AI agents</title>
-    <link href="https://www.risk.net/risk-management/7965291/citi-wins-string-of-patents-to-police-ai-agents"/>
-    <id>https://www.risk.net/risk-management/7965291/citi-wins-string-of-patents-to-police-ai-agents</id>
-    <updated>2026-12-02T16:36:55.000Z</updated>
-    <author><name>Risk.net</name></author>
-    <category term="BANKING &amp; FINTECH"/>
-    <summary>Bank has secured 33 US patents this year on how it tests, routes, watches, and shuts down AI agents — Also covered by: WatersTechnology</summary>
   </entry>
   <entry>
     <title>Envestnet Completes Acquisition of Vestmark to Scale WealthTech to $10 Trillion in Assets</title>
@@ -61,6 +43,105 @@
     <summary>Marloo Launches 'Firm' AI-Native CRM to Automate Workflows for Financial Advisors FF News</summary>
   </entry>
   <entry>
+    <title>Here's how to secure your digital life as AI security warnings rise</title>
+    <link href="https://www.axios.com/2026/12/04/ai-encryption-security-digital-passwords-safe"/>
+    <id>https://www.axios.com/2026/12/04/ai-encryption-security-digital-passwords-safe</id>
+    <updated>2026-12-04T11:02:20.000Z</updated>
+    <author><name>Axios AI (GN)</name></author>
+    <category term="INDUSTRY NEWS"/>
+    <summary>Here's how to secure your digital life as AI security warnings rise Axios</summary>
+  </entry>
+  <entry>
+    <title>Regulators deploy AI tools for market supervision</title>
+    <link href="https://www.risk.net/regulation/7965301/regulators-deploy-ai-tools-for-market-supervision"/>
+    <id>https://www.risk.net/regulation/7965301/regulators-deploy-ai-tools-for-market-supervision</id>
+    <updated>2026-12-04T13:03:28.000Z</updated>
+    <author><name>Risk.net</name></author>
+    <category term="REGULATION"/>
+    <summary>Agencies using AI to monitor exposures and communication</summary>
+  </entry>
+  <entry>
+    <title>The WealthStack Podcast: When AI Meets Human Irrationality with Michael Liersch</title>
+    <link href="https://www.wealthmanagement.com/artificial-intelligence/the-wealthstack-podcast-when-ai-meets-human-irrationality-with-michael-liersch"/>
+    <id>https://www.wealthmanagement.com/artificial-intelligence/the-wealthstack-podcast-when-ai-meets-human-irrationality-with-michael-liersch</id>
+    <updated>2026-12-04T14:47:47.000Z</updated>
+    <author><name>WealthManagement.com</name></author>
+    <category term="WEALTHTECH"/>
+    <summary>Edelman Financial Engines' Michael Liersch discusses the intersection of AI, behavioral finance and financial planning.</summary>
+  </entry>
+  <entry>
+    <title>How to stop AI voice clones from stealing client assets</title>
+    <link href="https://www.financial-planning.com/opinion/how-to-stop-ai-voice-clones-from-stealing-client-assets"/>
+    <id>https://www.financial-planning.com/opinion/how-to-stop-ai-voice-clones-from-stealing-client-assets</id>
+    <updated>2026-12-04T13:00:00.000Z</updated>
+    <author><name>Financial Planning</name></author>
+    <category term="PRACTICE &amp; RIA"/>
+    <summary>Preset protocols can foil an AI-enabled impostor asking for funds, but the bigger fix lies in thoroughly auditing, and then minimizing, clients’ online presence.</summary>
+  </entry>
+  <entry>
+    <title>RegEd’s Eddie aims to keep humans in charge of AI compliance</title>
+    <link href="https://fintech.global/2026/12/04/regeds-eddie-aims-to-keep-humans-in-charge-of-ai-compliance"/>
+    <id>https://fintech.global/2026/12/04/regeds-eddie-aims-to-keep-humans-in-charge-of-ai-compliance</id>
+    <updated>2026-12-04T10:58:49.000Z</updated>
+    <author><name>FinTech Global</name></author>
+    <category term="COMPLIANCE"/>
+    <summary>RegEd, a provider of compliance and producer management technology for financial services and insurance firms, has introduced Eddie, a proprietary agentic AI platform that the company says will push compliance toward a more proactive, intelligence-led model. The firm also gave an early look at six products built on Edd</summary>
+  </entry>
+  <entry>
+    <title>Building the agentic future: A blueprint for European banking institutions</title>
+    <link href="https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions"/>
+    <id>https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions</id>
+    <updated>2026-12-04T16:51:05.541Z</updated>
+    <author><name>Finextra AI</name></author>
+    <category term="BANKING &amp; FINTECH"/>
+    <summary>How are European FIs moving agentic AI from experimentation to scalable, business-ready adoption?</summary>
+  </entry>
+  <entry>
+    <title>Nvidia Slides After OpenAI Fears, Slow 10-Q Weigh on Investors</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-04/nvidia-slides-after-openai-fears-slow-10-q-weigh-on-investors"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-04/nvidia-slides-after-openai-fears-slow-10-q-weigh-on-investors</id>
+    <updated>2026-12-04T16:10:06.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
+    <category term="AI MARKETS"/>
+    <summary>Nvidia Corp. shares slid the most in two weeks after concerns about the chipmaker’s slow-to-arrive quarterly financial filing and disappointing growth at OpenAI added to the anxiety surrounding the embattled chipmaker.</summary>
+  </entry>
+  <entry>
+    <title>Expanding AI access for California’s public servants</title>
+    <link href="https://openai.com/index/expanding-ai-access-california-government"/>
+    <id>https://openai.com/index/expanding-ai-access-california-government</id>
+    <updated>2026-12-04T16:00:00.000Z</updated>
+    <author><name>OpenAI News</name></author>
+    <category term="LABS &amp; MODELS"/>
+    <summary>Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.</summary>
+  </entry>
+  <entry>
+    <title>Heeding the call to serve: An interview with Doug Beck</title>
+    <link href="https://www.mckinsey.com/industries/public-sector/our-insights/heeding-the-call-to-serve-an-interview-with-doug-beck"/>
+    <id>https://www.mckinsey.com/industries/public-sector/our-insights/heeding-the-call-to-serve-an-interview-with-doug-beck</id>
+    <updated>2026-12-04T00:00:00.000Z</updated>
+    <author><name>McKinsey Insights</name></author>
+    <category term="RESEARCH"/>
+    <summary>The former Apple executive, combat veteran, and Defense Innovation Unit director discusses service-oriented leadership, AI’s fundamental questions, and how collaboration can shape America’s future.</summary>
+  </entry>
+  <entry>
+    <title>Carson Stadium to be built near Charles Schwab Field in Omaha</title>
+    <link href="https://www.investmentnews.com/ria-news/carson-stadium-to-be-built-near-charles-schwab-field-in-omaha/269318"/>
+    <id>https://www.investmentnews.com/ria-news/carson-stadium-to-be-built-near-charles-schwab-field-in-omaha/269318</id>
+    <updated>2026-12-03T22:40:28.000Z</updated>
+    <author><name>InvestmentNews</name></author>
+    <category term="ADVISOR TECH"/>
+    <summary>Founder Omani Carson says physical gathering spaces will be critical in the AI era as his RIA backs the Union Omaha soccer club, whose owner has ties to Warren Buffett</summary>
+  </entry>
+  <entry>
+    <title>Axios Live: Philanthropy leaders examine AI's promises and constraints</title>
+    <link href="https://www.axios.com/2026/12/03/axios-live-philanthropy-leaders-examine-ais-promises-and-constraints"/>
+    <id>https://www.axios.com/2026/12/03/axios-live-philanthropy-leaders-examine-ais-promises-and-constraints</id>
+    <updated>2026-12-04T07:53:14.000Z</updated>
+    <author><name>Axios AI (GN)</name></author>
+    <category term="INDUSTRY NEWS"/>
+    <summary>Axios Live: Philanthropy leaders examine AI's promises and constraints Axios</summary>
+  </entry>
+  <entry>
     <title>Governments, central banks push for encryption upgrade plans as AI risks mount</title>
     <link href="https://www.reuters.com/legal/government/governments-central-banks-push-encryption-upgrade-plans-ai-risks-mount-2026-12-03"/>
     <id>https://www.reuters.com/legal/government/governments-central-banks-push-encryption-upgrade-plans-ai-risks-mount-2026-12-03</id>
@@ -79,13 +160,40 @@
     <summary>​The European Banking Authority (EBA) today published its Innovation Trends Factsheet 2026, providing an overview of the main technological developments and emerging innovations shaping the EU/EEA banking and payments sector. It finds that artificial intelligence (AI) is now standard across EU/EEA banking: 99% of banks</summary>
   </entry>
   <entry>
-    <title>A Workforce of AI Agents Inside Your CRM with Adrian Johnstone of Practifi</title>
-    <link href="https://wealthtechtoday.com/2026/12/03/ai-native-crm-practifi-adrian-johnstone"/>
-    <id>https://wealthtechtoday.com/2026/12/03/ai-native-crm-practifi-adrian-johnstone</id>
-    <updated>2026-12-03T16:11:15.000Z</updated>
-    <author><name>WealthTech Today</name></author>
+    <title>Check the firm before you invest, FCA warns, as AI scams rise</title>
+    <link href="https://www.fca.org.uk/news/press-releases/check-firm-you-invest-fca-warns-ai-scams-rise"/>
+    <id>https://www.fca.org.uk/news/press-releases/check-firm-you-invest-fca-warns-ai-scams-rise</id>
+    <updated>2026-11-26T00:00:00.000Z</updated>
+    <author><name>FCA News</name></author>
+    <category term="REGULATION"/>
+    <summary>A third (33%) of UK adults say they have seen an investment promotion in the past year that they believe used artificial intelligence (AI), new research from the FCA shows. Reports of investment fraud to Report Fraud that mention suspected use of AI have risen by nearly 400% in a year, up from 193 in 2024/25 to 956 in </summary>
+  </entry>
+  <entry>
+    <title>Vanguard’s Altruist Acquisition Could Bring a Big Four Custodian Back to the Forefront</title>
+    <link href="https://www.wealthmanagement.com/advisor-support-platforms/vanguard-closes-altruist-deal-eyes-ai-driven-growth"/>
+    <id>https://www.wealthmanagement.com/advisor-support-platforms/vanguard-closes-altruist-deal-eyes-ai-driven-growth</id>
+    <updated>2026-12-04T14:43:52.000Z</updated>
+    <author><name>WealthManagement.com</name></author>
     <category term="WEALTHTECH"/>
-    <summary>The post A Workforce of AI Agents Inside Your CRM with Adrian Johnstone of Practifi appeared first on and was written by Elana Iskowitz . Meet Our Guest Adrian Johnstone is CEO of Practifi, a CRM company for advisors built on the Salesforce platform. Practifi has two products in the market: Naya, a more traditional, co</summary>
+    <summary>With the deal closed, Altruist CEO Jason Wenk plans to accelerate platform development and embed Hazel AI more deeply, while analysts see opportunities for Vanguard to expand its advisor reach and low-cost fund distribution.</summary>
+  </entry>
+  <entry>
+    <title>Sycamore Launches AI Tools For Compliance And Advisor Workflows</title>
+    <link href="https://www.wealthsolutionsreport.com/sycamore-launches-ai-tools-for-compliance-and-advisor-workflows"/>
+    <id>https://www.wealthsolutionsreport.com/sycamore-launches-ai-tools-for-compliance-and-advisor-workflows</id>
+    <updated>2026-12-04T14:32:40.000Z</updated>
+    <author><name>Wealth Solutions Report</name></author>
+    <category term="WEALTHTECH"/>
+    <summary>Sycamore Intelligence Adds Compliance Review, Workload Analysis And Client Meeting Preparation Tools</summary>
+  </entry>
+  <entry>
+    <title>Anthropic To Join Nasdaq 100, Paving Way For Passive Fund Buying</title>
+    <link href="https://www.fa-mag.com/news/anthropic-to-join-nasdaq-100--paving-way-for-passive-fund-buying-89451.html"/>
+    <id>https://www.fa-mag.com/news/anthropic-to-join-nasdaq-100--paving-way-for-passive-fund-buying-89451.html</id>
+    <updated>2026-12-04T09:00:00.000Z</updated>
+    <author><name>FA Magazine</name></author>
+    <category term="PRACTICE &amp; RIA"/>
+    <summary>The inclusion shows how quickly AI companies are becoming embedded in the global financial system.</summary>
   </entry>
   <entry>
     <title>Raymond James Adds AI Tool for Workplace Referrals</title>
@@ -106,140 +214,6 @@
     <summary>Narrative, a GRC platform, announced that it raised $30 million in total funding led by Threshold Ventures and Slow Ventures. The New York-based compliance and risk software provider said it will use the funding to expand within financial services and other highly regulated markets, strengthen its AI platform and enter</summary>
   </entry>
   <entry>
-    <title>Farther launches AI analyst</title>
-    <link href="https://www.finextra.com/pressarticle/111862/farther-launches-ai-analyst"/>
-    <id>https://www.finextra.com/pressarticle/111862/farther-launches-ai-analyst</id>
-    <updated>2026-12-03T19:47:00.000Z</updated>
-    <author><name>Finextra AI</name></author>
-    <category term="BANKING &amp; FINTECH"/>
-    <summary>Intelligent Wealth Management firm Farther Finance Inc. (Farther), overseeing more than $21 billion in client assets[1], today unveiled Sam, embedded intelligence built into Farther’s proprietary Intelligent Wealth Platform.</summary>
-  </entry>
-  <entry>
-    <title>FTSE 100 Live: UK Stocks to Dodge OpenAI-Driven Tech Selloff</title>
-    <link href="https://www.bloomberg.com/news/live-blog/2026-12-04/ftse-100-live-pound-gilts-openai-nvidia-pmi-data-ab-foods-boe-what-s-moving-uk-markets-right-now-markets-today"/>
-    <id>https://www.bloomberg.com/news/live-blog/2026-12-04/ftse-100-live-pound-gilts-openai-nvidia-pmi-data-ab-foods-boe-what-s-moving-uk-markets-right-now-markets-today</id>
-    <updated>2026-12-04T06:52:44.000Z</updated>
-    <author><name>Bloomberg Markets</name></author>
-    <category term="AI MARKETS"/>
-  </entry>
-  <entry>
-    <title>How NatWest’s digital chief journeyed from tickets to tokens</title>
-    <link href="https://www.risk.net/risk-management/7964745/how-natwest%E2%80%99s-digital-chief-journeyed-from-tickets-to-tokens"/>
-    <id>https://www.risk.net/risk-management/7964745/how-natwest%E2%80%99s-digital-chief-journeyed-from-tickets-to-tokens</id>
-    <updated>2026-12-04T04:30:00.000Z</updated>
-    <author><name>Risk.net</name></author>
-    <category term="INSTITUTIONAL"/>
-    <summary>Matthew Harvey promotes public over private blockchain, warns against AI replacing client relationships</summary>
-  </entry>
-  <entry>
-    <title>Introducing mid-conversation instructions in the Gemini API</title>
-    <link href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates"/>
-    <id>https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates</id>
-    <updated>2026-12-03T18:00:00.000Z</updated>
-    <author><name>Google AI Blog</name></author>
-    <category term="LABS &amp; MODELS"/>
-    <summary>Update system instructions and tools mid-conversation while preserving your prompt cache.</summary>
-  </entry>
-  <entry>
-    <title>Littler 2026 European Employer Survey Report</title>
-    <link href="https://www.corporatecomplianceinsights.com/littler-european-employer-survey-2026"/>
-    <id>https://www.corporatecomplianceinsights.com/littler-european-employer-survey-2026</id>
-    <updated>2026-12-03T18:35:36.000Z</updated>
-    <author><name>Corporate Compliance Insights</name></author>
-    <category term="RESEARCH"/>
-    <summary>Littler surveys nearly 500 European employers on AI adoption, EU AI Act readiness, pay transparency delays, workforce cuts and mental health. The post Littler 2026 European Employer Survey Report appeared first on Corporate Compliance Insights .</summary>
-  </entry>
-  <entry>
-    <title>Zocks Launches MCP Server on Salesforce AgentExchange to Power AI Agents with Client Intelligence</title>
-    <link href="https://ffnews.com/news/xocks-c3b63114"/>
-    <id>https://ffnews.com/news/xocks-c3b63114</id>
-    <updated>2026-12-03T21:08:46.000Z</updated>
-    <author><name>GN: wealth AI vendors</name></author>
-    <category term="VENDOR WATCH"/>
-    <summary>Zocks Launches MCP Server on Salesforce AgentExchange to Power AI Agents with Client Intelligence FF News</summary>
-  </entry>
-  <entry>
-    <title>Carson Stadium to be built near Charles Schwab Field in Omaha</title>
-    <link href="https://www.investmentnews.com/ria-news/carson-stadium-to-be-built-near-charles-schwab-field-in-omaha/269318"/>
-    <id>https://www.investmentnews.com/ria-news/carson-stadium-to-be-built-near-charles-schwab-field-in-omaha/269318</id>
-    <updated>2026-12-03T22:40:28.000Z</updated>
-    <author><name>InvestmentNews</name></author>
-    <category term="ADVISOR TECH"/>
-    <summary>Founder Omani Carson says physical gathering spaces will be critical in the AI era as his RIA backs the Union Omaha soccer club, whose owner has ties to Warren Buffett</summary>
-  </entry>
-  <entry>
-    <title>Can AI spot AML red flags? New benchmark suggests it's not ready yet</title>
-    <link href="https://www.investmentnews.com/transformation/can-ai-spot-aml-red-flags-new-benchmark-suggests-its-not-ready-yet/269301"/>
-    <id>https://www.investmentnews.com/transformation/can-ai-spot-aml-red-flags-new-benchmark-suggests-its-not-ready-yet/269301</id>
-    <updated>2026-12-03T11:32:00.000Z</updated>
-    <author><name>InvestmentNews</name></author>
-    <category term="ADVISOR TECH"/>
-    <summary>Research testing 14 AI models on anti-money-laundering investigations finds the best pass rate is just 43%, raising compliance concerns for financial firms.</summary>
-  </entry>
-  <entry>
-    <title>Here's how to secure your digital life as AI security warnings rise</title>
-    <link href="https://www.axios.com/2026/12/04/ai-encryption-security-digital-passwords-safe"/>
-    <id>https://www.axios.com/2026/12/04/ai-encryption-security-digital-passwords-safe</id>
-    <updated>2026-12-04T02:26:59.000Z</updated>
-    <author><name>Axios AI (GN)</name></author>
-    <category term="INDUSTRY NEWS"/>
-    <summary>Here's how to secure your digital life as AI security warnings rise Axios</summary>
-  </entry>
-  <entry>
-    <title>Warren tears into Nvidia’s Huang over China chip sales and Trump ties</title>
-    <link href="https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties"/>
-    <id>https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties</id>
-    <updated>2026-12-03T15:48:02.000Z</updated>
-    <author><name>TechCrunch AI</name></author>
-    <category term="INDUSTRY NEWS"/>
-    <summary>Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.</summary>
-  </entry>
-  <entry>
-    <title>RIAs flag AI risk in Form ADV more often than they admit using AI</title>
-    <link href="https://www.investmentnews.com/transformation/rias-flag-ai-risk-in-form-adv-more-often-than-they-admit-using-ai/269115"/>
-    <id>https://www.investmentnews.com/transformation/rias-flag-ai-risk-in-form-adv-more-often-than-they-admit-using-ai/269115</id>
-    <updated>2026-11-20T08:00:00.000Z</updated>
-    <author><name>GN: RIA AI</name></author>
-    <category term="REGULATION"/>
-    <summary>RIAs flag AI risk in Form ADV more often than they admit using AI InvestmentNews</summary>
-  </entry>
-  <entry>
-    <title>Check the firm before you invest, FCA warns, as AI scams rise</title>
-    <link href="https://www.fca.org.uk/news/press-releases/check-firm-you-invest-fca-warns-ai-scams-rise"/>
-    <id>https://www.fca.org.uk/news/press-releases/check-firm-you-invest-fca-warns-ai-scams-rise</id>
-    <updated>2026-11-26T00:00:00.000Z</updated>
-    <author><name>FCA News</name></author>
-    <category term="REGULATION"/>
-    <summary>A third (33%) of UK adults say they have seen an investment promotion in the past year that they believe used artificial intelligence (AI), new research from the FCA shows. Reports of investment fraud to Report Fraud that mention suspected use of AI have risen by nearly 400% in a year, up from 193 in 2024/25 to 956 in </summary>
-  </entry>
-  <entry>
-    <title>Nine Ways U.S. Retirees Are Experiencing Retirement</title>
-    <link href="https://www.wealthmanagement.com/retirement/nine-ways-u-s-retirees-are-experiencing-retirement"/>
-    <id>https://www.wealthmanagement.com/retirement/nine-ways-u-s-retirees-are-experiencing-retirement</id>
-    <updated>2026-12-03T17:30:55.000Z</updated>
-    <author><name>WealthManagement.com</name></author>
-    <category term="WEALTHTECH"/>
-    <summary>From AI to private markets in retirement plans, retirees (and pre-retirees) are facing new concerns and opportunities.</summary>
-  </entry>
-  <entry>
-    <title>nCino’s Agentic AI Bet Is Paying Off, But Mortgage Still Weighs</title>
-    <link href="https://futurumgroup.com/insights/ncinos-agentic-ai-bet-is-paying-off-but-mortgage-still-weighs"/>
-    <id>https://futurumgroup.com/insights/ncinos-agentic-ai-bet-is-paying-off-but-mortgage-still-weighs</id>
-    <updated>2026-12-03T12:13:48.000Z</updated>
-    <author><name>GN: wealthtech AI</name></author>
-    <category term="WEALTHTECH"/>
-    <summary>nCino’s Agentic AI Bet Is Paying Off, But Mortgage Still Weighs The Futurum Group</summary>
-  </entry>
-  <entry>
-    <title>Crypto Manager Bitwise Partners With Janus for AI Credit ETF</title>
-    <link href="https://www.advisorhub.com/crypto-manager-bitwise-partners-with-janus-for-ai-credit-etf"/>
-    <id>https://www.advisorhub.com/crypto-manager-bitwise-partners-with-janus-for-ai-credit-etf</id>
-    <updated>2026-12-03T21:49:52.000Z</updated>
-    <author><name>AdvisorHub</name></author>
-    <category term="PRACTICE &amp; RIA"/>
-    <summary>The post Crypto Manager Bitwise Partners With Janus for AI Credit ETF appeared first on AdvisorHub .</summary>
-  </entry>
-  <entry>
     <title>New BIS rule targets AI chips flowing to China through third countries</title>
     <link href="https://www.complianceweek.com/regulatory-policy/new-bis-rule-targets-ai-chips-flowing-to-china-through-third-countries"/>
     <id>https://www.complianceweek.com/regulatory-policy/new-bis-rule-targets-ai-chips-flowing-to-china-through-third-countries</id>
@@ -249,30 +223,57 @@
     <summary>The US Commerce Department’s Bureau of Industry and Security announced new export controls last month, targeting advanced AI chips and restricting their potential diversion to China through third countries. The post New BIS rule targets AI chips flowing to China through third countries appeared first on Compliance Week</summary>
   </entry>
   <entry>
-    <title>Podcast Release: Surveillance Pricing: Consumer Protection or Innovative Pricing Strategy? Two Experts with Sharply Diverging Views Debate the Risks, Benefits, and Need for Regulation</title>
-    <link href="https://www.consumerfinancemonitor.com/2026/12/03/podcast-release-surveillance-pricing-consumer-protection-or-innovative-pricing-strategy-two-experts-with-sharply-diverging-views-debate-the-risks-benefits-and-need-for-regulation"/>
-    <id>https://www.consumerfinancemonitor.com/2026/12/03/podcast-release-surveillance-pricing-consumer-protection-or-innovative-pricing-strategy-two-experts-with-sharply-diverging-views-debate-the-risks-benefits-and-need-for-regulation</id>
-    <updated>2026-12-03T19:38:12.000Z</updated>
-    <author><name>Ballard Consumer Finance Monitor</name></author>
-    <category term="COMPLIANCE"/>
-    <summary>As businesses increasingly use artificial intelligence and consumer data to determine the prices they offer individual customers, a significant policy debate is emerging over what has come to be called “surveillance pricing,” “personalized pricing,” or “algorithmic pricing.” Is this simply an evolution of traditional p</summary>
-  </entry>
-  <entry>
-    <title>Building the agentic future: A blueprint for European banking institutions</title>
-    <link href="https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions"/>
-    <id>https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions</id>
-    <updated>2026-12-04T07:44:17.883Z</updated>
-    <author><name>Finextra AI</name></author>
-    <category term="BANKING &amp; FINTECH"/>
-    <summary>How are European FIs moving agentic AI from experimentation to scalable, business-ready adoption?</summary>
-  </entry>
-  <entry>
     <title>Who controls payment initiation? The battle for the future of payments</title>
     <link href="https://www.finextra.com/event-info/648/who-controls-payment-initiation-the-battle-for-the-future-of-payments"/>
     <id>https://www.finextra.com/event-info/648/who-controls-payment-initiation-the-battle-for-the-future-of-payments</id>
-    <updated>2026-12-04T07:44:17.883Z</updated>
+    <updated>2026-12-04T16:51:05.541Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>How can the Nordics balance open competition and global interoperability with strategic autonomy, resilience and the development of strong regional payment infrastructure?</summary>
+  </entry>
+  <entry>
+    <title>Agentic commerce at scale: Why trust is the new foundation for payments</title>
+    <link href="https://www.finextra.com/event-info/650/agentic-commerce-at-scale-why-trust-is-the-new-foundation-for-payments"/>
+    <id>https://www.finextra.com/event-info/650/agentic-commerce-at-scale-why-trust-is-the-new-foundation-for-payments</id>
+    <updated>2026-12-04T16:51:05.541Z</updated>
+    <author><name>Finextra AI</name></author>
+    <category term="BANKING &amp; FINTECH"/>
+    <summary>How will the ecosystem in Europe adapt as agentic commerce payments move from experimentation towards real world acceptance?</summary>
+  </entry>
+  <entry>
+    <title>BlackRock's Rieder Says AI Debt Boom Creating Investor 'Nirvana'</title>
+    <link href="https://www.bloomberg.com/news/videos/2026-12-04/blackrock-s-rieder-debt-boom-creating-investor-nirvana-video"/>
+    <id>https://www.bloomberg.com/news/videos/2026-12-04/blackrock-s-rieder-debt-boom-creating-investor-nirvana-video</id>
+    <updated>2026-12-04T15:19:48.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
+    <category term="AI MARKETS"/>
+    <summary>Rick Rieder, BlackRock's chief investment officer of global fixed income, says the AI-driven debt boom is creating some of the best fixed-income opporunities in years during an interview on &quot;Bloomberg Open Interest.&quot; (Source: Bloomberg)</summary>
+  </entry>
+  <entry>
+    <title>FTSE 100 Hits Record as Defensive Market Extends Outperformance</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-04/european-stocks-fall-as-openai-slowdown-hits-tech-sentiment"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-04/european-stocks-fall-as-openai-slowdown-hits-tech-sentiment</id>
+    <updated>2026-12-04T08:11:02.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
+    <category term="AI MARKETS"/>
+    <summary>The FTSE 100 hit a record high, surpassing the 11,000-point milestone, with the UK’s defensive market emerging as a safe haven bet at a time when global markets are unsettled by swings in artificial intelligence stocks.</summary>
+  </entry>
+  <entry>
+    <title>7IM's Ben Kumar: AI shakeout vindicates the discomfort of diversification</title>
+    <link href="https://www.investmentweek.co.uk/opinion/4539714/7im-ben-kumar-ai-shakeout-vindicates-discomfort-diversification"/>
+    <id>https://www.investmentweek.co.uk/opinion/4539714/7im-ben-kumar-ai-shakeout-vindicates-discomfort-diversification</id>
+    <updated>2026-12-04T08:20:00.000Z</updated>
+    <author><name>Investment Week</name></author>
+    <category term="INSTITUTIONAL"/>
+    <summary>People spent most of 2026 waiting for something to go wrong with the AI trade, and in the final quarter of the year, something finally did - although no one foresaw the exact shakeout.</summary>
+  </entry>
+  <entry>
+    <title>How NatWest’s digital chief journeyed from tickets to tokens</title>
+    <link href="https://www.risk.net/risk-management/7964745/how-natwest%E2%80%99s-digital-chief-journeyed-from-tickets-to-tokens"/>
+    <id>https://www.risk.net/risk-management/7964745/how-natwest%E2%80%99s-digital-chief-journeyed-from-tickets-to-tokens</id>
+    <updated>2026-12-04T04:30:00.000Z</updated>
+    <author><name>Risk.net</name></author>
+    <category term="INSTITUTIONAL"/>
+    <summary>Matthew Harvey promotes public over private blockchain, warns against AI replacing client relationships</summary>
   </entry>
 </feed>
