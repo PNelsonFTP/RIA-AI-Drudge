@@ -5,7 +5,7 @@
   <link href="https://pnelsonftp.github.io/RIA-AI-Drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/RIA-AI-Drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/RIA-AI-Drudge/</id>
-  <updated>2026-12-05T17:01:23.351Z</updated>
+  <updated>2026-12-05T23:02:28.071Z</updated>
   <entry>
     <title>Fintech Bytes: eMoney Speeds Client Onboarding, Zocks Feeds AI Agents</title>
     <link href="https://emoneyadvisor.com/resources/news/fintech-bytes-emoney-speeds-client-onboarding-zocks-feeds-ai-agents"/>
@@ -43,12 +43,21 @@
     <summary>Marloo, an AI-native platform for financial advisors, has introduced Firm, a customer relationship management (CRM) system that builds client records from advisors’ meetings, email and documents. […]</summary>
   </entry>
   <entry>
+    <title>OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’</title>
+    <link href="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat"/>
+    <id>https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat</id>
+    <updated>2026-12-05T20:22:40.000Z</updated>
+    <author><name>TechCrunch AI</name></author>
+    <category term="INDUSTRY NEWS"/>
+    <summary>OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.</summary>
+  </entry>
+  <entry>
     <title>In new SEC filing, Nvidia faults its own bosses as Huang probe continues</title>
     <link href="https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues"/>
     <id>https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues</id>
     <updated>2026-12-05T01:29:08.000Z</updated>
     <author><name>TechCrunch AI</name></author>
-    <category term="INDUSTRY NEWS"/>
+    <category term="REGULATION"/>
     <summary>Explaining why its quarterly report is late, the company pointed to a problem with the &quot;tone at the top.&quot;</summary>
   </entry>
   <entry>
@@ -73,19 +82,19 @@
     <title>Building the agentic future: A blueprint for European banking institutions</title>
     <link href="https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions"/>
     <id>https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions</id>
-    <updated>2026-12-05T17:01:08.729Z</updated>
+    <updated>2026-12-05T23:02:18.145Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>How are European FIs moving agentic AI from experimentation to scalable, business-ready adoption?</summary>
   </entry>
   <entry>
-    <title>Old Bitcoin Wallets Move $1.2 Billion, Rattling Crypto Market</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-05/old-bitcoin-wallets-move-1-2-billion-rattling-crypto-market"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-05/old-bitcoin-wallets-move-1-2-billion-rattling-crypto-market</id>
-    <updated>2026-12-05T16:00:06.000Z</updated>
-    <author><name>Bloomberg Markets</name></author>
+    <title>OpenAI and Anthropic accelerate plans to overhaul encryption systems</title>
+    <link href="https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1"/>
+    <id>https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1</id>
+    <updated>2026-12-05T19:33:59.000Z</updated>
+    <author><name>FT Artificial Intelligence</name></author>
     <category term="AI MARKETS"/>
-    <summary>Sudden movement in some of the oldest Bitcoin in existence is stirring fears over the cryptocurrency’s long-term security, rattling a market already walloped by newfound artificial intelligence threats.</summary>
+    <summary>Switch to post-quantum cryptography by ‘first half of 2027’ comes after creators of ChatGPT and Claude warned of weaknesses in existing systems</summary>
   </entry>
   <entry>
     <title>Regulators deploy AI tools for market supervision</title>
@@ -97,13 +106,13 @@
     <summary>Agencies using AI to monitor exposures and communication</summary>
   </entry>
   <entry>
-    <title>Expanding AI access for California’s public servants</title>
-    <link href="https://openai.com/index/expanding-ai-access-california-government"/>
-    <id>https://openai.com/index/expanding-ai-access-california-government</id>
-    <updated>2026-12-04T16:00:00.000Z</updated>
+    <title>Joint statement from OpenAI and Anthropic on recent advances in cryptography</title>
+    <link href="https://openai.com/index/joint-statement-recent-advances-cryptography"/>
+    <id>https://openai.com/index/joint-statement-recent-advances-cryptography</id>
+    <updated>2026-12-05T09:00:00.000Z</updated>
     <author><name>OpenAI News</name></author>
     <category term="LABS &amp; MODELS"/>
-    <summary>Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.</summary>
+    <summary>OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.</summary>
   </entry>
   <entry>
     <title>Heeding the call to serve: An interview with Doug Beck</title>
@@ -142,22 +151,22 @@
     <summary>The $17B RIA uses OpenAI to score clients on tax, estate and insurance gaps, then routes low scores to in-house specialists.</summary>
   </entry>
   <entry>
-    <title>OpenAI’s annualized revenue reportedly hovers at $50B</title>
-    <link href="https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b"/>
-    <id>https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b</id>
-    <updated>2026-12-05T00:14:47.000Z</updated>
-    <author><name>TechCrunch AI</name></author>
+    <title>&quot;The world is not ending&quot;: U.S., AI labs coordinate to quell encryption fears</title>
+    <link href="https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears"/>
+    <id>https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears</id>
+    <updated>2026-12-05T20:48:45.000Z</updated>
+    <author><name>Axios AI (GN)</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.</summary>
+    <summary>&quot;The world is not ending&quot;: U.S., AI labs coordinate to quell encryption fears Axios</summary>
   </entry>
   <entry>
-    <title>OpenAI is restricting its independent evaluators, Apollo Research exec says</title>
-    <link href="https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says"/>
-    <id>https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says</id>
-    <updated>2026-12-04T21:02:42.000Z</updated>
-    <author><name>TechCrunch AI</name></author>
+    <title>OpenAI and Anthropic found ‘weaknesses’ in internet cryptography</title>
+    <link href="https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"/>
+    <id>https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography</id>
+    <updated>2026-12-05T19:49:32.000Z</updated>
+    <author><name>The Verge AI</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.</summary>
+    <summary>OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and a</summary>
   </entry>
   <entry>
     <title>​Nearly all EU banks use AI, tokenisation is gaining momentum and preparations for quantum-related security risks should begin now, the EBA Innovation Trends Factsheet shows</title>
@@ -217,7 +226,7 @@
     <title>Who controls payment initiation? The battle for the future of payments</title>
     <link href="https://www.finextra.com/event-info/648/who-controls-payment-initiation-the-battle-for-the-future-of-payments"/>
     <id>https://www.finextra.com/event-info/648/who-controls-payment-initiation-the-battle-for-the-future-of-payments</id>
-    <updated>2026-12-05T17:01:08.729Z</updated>
+    <updated>2026-12-05T23:02:18.145Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>How can the Nordics balance open competition and global interoperability with strategic autonomy, resilience and the development of strong regional payment infrastructure?</summary>
@@ -226,10 +235,19 @@
     <title>Agentic commerce at scale: Why trust is the new foundation for payments</title>
     <link href="https://www.finextra.com/event-info/650/agentic-commerce-at-scale-why-trust-is-the-new-foundation-for-payments"/>
     <id>https://www.finextra.com/event-info/650/agentic-commerce-at-scale-why-trust-is-the-new-foundation-for-payments</id>
-    <updated>2026-12-05T17:01:08.729Z</updated>
+    <updated>2026-12-05T23:02:18.145Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>How will the ecosystem in Europe adapt as agentic commerce payments move from experimentation towards real world acceptance?</summary>
+  </entry>
+  <entry>
+    <title>Old Bitcoin Wallets Move $1.2 Billion, Rattling Crypto Market</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-05/old-bitcoin-wallets-move-1-2-billion-rattling-crypto-market"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-05/old-bitcoin-wallets-move-1-2-billion-rattling-crypto-market</id>
+    <updated>2026-12-05T16:00:06.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
+    <category term="AI MARKETS"/>
+    <summary>Sudden movement in some of the oldest Bitcoin in existence is stirring fears over the cryptocurrency’s long-term security, rattling a market already walloped by newfound artificial intelligence threats.</summary>
   </entry>
   <entry>
     <title>How a $1 Trillion Fund Thinks About Investing for Generations</title>
@@ -239,15 +257,6 @@
     <author><name>Bloomberg Markets</name></author>
     <category term="AI MARKETS"/>
     <summary>GIC manages over $1 trillion in Singapore's currency reserves, with a mandate to invest globally across generations, not quarters. CEO Chow Kiat Lim explains how the fund thinks about AI, why it put $4.5 billion into Anthropic, and why it also owns a short-line railroad that's been around for over 200 years. Former Bri</summary>
-  </entry>
-  <entry>
-    <title>Trump’s Defense Vision Meets a Divided Congress</title>
-    <link href="https://www.bloomberg.com/news/videos/2026-12-05/trump-s-defense-vision-meets-a-divided-congress-video"/>
-    <id>https://www.bloomberg.com/news/videos/2026-12-05/trump-s-defense-vision-meets-a-divided-congress-video</id>
-    <updated>2026-12-05T13:15:27.000Z</updated>
-    <author><name>Bloomberg Markets</name></author>
-    <category term="AI MARKETS"/>
-    <summary>On Bloomberg This Weekend, David Gura reports from the Reagan National Defense Forum on President Donald Trump’s push for a $1.5 trillion defense budget, his focus on AI chips in the US rivalry with China and his selection of Mike Waltz as press secretary. Gura, a host of Bloomberg This Weekend alongside Christina Ruff</summary>
   </entry>
   <entry>
     <title>7IM's Ben Kumar: AI shakeout vindicates the discomfort of diversification</title>
@@ -266,14 +275,5 @@
     <author><name>Risk.net</name></author>
     <category term="INSTITUTIONAL"/>
     <summary>Matthew Harvey promotes public over private blockchain, warns against AI replacing client relationships</summary>
-  </entry>
-  <entry>
-    <title>FT book award winner Mallaby on AI: We stand ‘in the foothills of the singularity’</title>
-    <link href="https://www.ft.com/content/9789cfbe-a418-41cb-bdc4-80fffb5ab9e4?syn-25a6b1a6=1"/>
-    <id>https://www.ft.com/content/9789cfbe-a418-41cb-bdc4-80fffb5ab9e4?syn-25a6b1a6=1</id>
-    <updated>2026-12-04T12:32:47.000Z</updated>
-    <author><name>FT Artificial Intelligence</name></author>
-    <category term="LABS &amp; MODELS"/>
-    <summary>Author of ‘The Infinity Machine’ says book on DeepMind co-founder will ‘live on’ as he turns attention to Anthropic’s Amodei</summary>
   </entry>
 </feed>
