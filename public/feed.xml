@@ -5,7 +5,7 @@
   <link href="https://pnelsonftp.github.io/RIA-AI-Drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/RIA-AI-Drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/RIA-AI-Drudge/</id>
-  <updated>2026-12-06T13:12:34.015Z</updated>
+  <updated>2026-12-06T21:45:07.470Z</updated>
   <entry>
     <title>Marloo Launches 'Firm' AI-Native CRM to Automate Workflows for Financial Advisors</title>
     <link href="https://ffnews.com/news/marloo-launches-firm-an-ai-native-crm-for-u-s-financial-advisors-ad6eaba9"/>
@@ -34,13 +34,13 @@
     <summary>Marloo, an AI-native platform for financial advisors, has introduced Firm, a customer relationship management (CRM) system that builds client records from advisors’ meetings, email and documents. […]</summary>
   </entry>
   <entry>
-    <title>OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’</title>
-    <link href="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat"/>
-    <id>https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat</id>
-    <updated>2026-12-05T20:22:40.000Z</updated>
-    <author><name>TechCrunch AI</name></author>
+    <title>Apple could build an App Store for AI agents</title>
+    <link href="https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"/>
+    <id>https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store</id>
+    <updated>2026-12-06T19:11:59.000Z</updated>
+    <author><name>The Verge AI</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.</summary>
+    <summary>We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, ess</summary>
   </entry>
   <entry>
     <title>In new SEC filing, Nvidia faults its own bosses as Huang probe continues</title>
@@ -52,13 +52,13 @@
     <summary>Explaining why its quarterly report is late, the company pointed to a problem with the &quot;tone at the top.&quot;</summary>
   </entry>
   <entry>
-    <title>Modern Wealth's AI score could open advisor jobs to non-finance hires</title>
-    <link href="https://www.investmentnews.com/transformation/modern-wealths-ai-score-could-open-advisor-jobs-to-non-finance-hires/269327"/>
-    <id>https://www.investmentnews.com/transformation/modern-wealths-ai-score-could-open-advisor-jobs-to-non-finance-hires/269327</id>
-    <updated>2026-12-04T21:09:47.000Z</updated>
-    <author><name>InvestmentNews</name></author>
+    <title>Alan Hughes: Balancing the risks and opportunities of AI</title>
+    <link href="https://www.moneymarketing.co.uk/alan-hughes-balancing-the-risks-and-opportunities-of-ai"/>
+    <id>https://www.moneymarketing.co.uk/alan-hughes-balancing-the-risks-and-opportunities-of-ai</id>
+    <updated>2026-12-03T11:00:10.000Z</updated>
+    <author><name>Money Marketing</name></author>
     <category term="PRACTICE &amp; RIA"/>
-    <summary>The $17B RIA uses OpenAI to score clients on tax, estate and insurance gaps, then routes low scores to in-house specialists.</summary>
+    <summary>Artificial intelligence and cyber security have barely been out of the news in recent months. From Jensen Huang's indiscretions and subsequent in-out-in saga, Anthropic's IPO and various cyber breaches (in which the bad actors may well have used AI), you cannot escape it. As anyone… The post Alan Hughes: Balancing the </summary>
   </entry>
   <entry>
     <title>DOJ guidance sets the bar for what prosecutors expect from SI compliance programs</title>
@@ -73,19 +73,19 @@
     <title>Building the agentic future: A blueprint for European banking institutions</title>
     <link href="https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions"/>
     <id>https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions</id>
-    <updated>2026-12-06T13:12:20.708Z</updated>
+    <updated>2026-12-06T21:44:58.706Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>How are European FIs moving agentic AI from experimentation to scalable, business-ready adoption?</summary>
   </entry>
   <entry>
-    <title>OpenAI and Anthropic accelerate plans to overhaul encryption systems</title>
-    <link href="https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1"/>
-    <id>https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1</id>
-    <updated>2026-12-05T19:33:59.000Z</updated>
-    <author><name>FT Artificial Intelligence</name></author>
+    <title>Hedge Funds Build Longer-Term Option Bets on Wider AI Turmoil</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-06/hedge-funds-build-longer-term-option-bets-on-wider-ai-turmoil"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-06/hedge-funds-build-longer-term-option-bets-on-wider-ai-turmoil</id>
+    <updated>2026-12-06T15:00:00.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
     <category term="AI MARKETS"/>
-    <summary>Switch to post-quantum cryptography by ‘first half of 2027’ comes after creators of ChatGPT and Claude warned of weaknesses in existing systems</summary>
+    <summary>While stock-market volatility has eased after the November upset, some investors are gearing up for a bumpier ride in 2027 and beyond.</summary>
   </entry>
   <entry>
     <title>Regulators deploy AI tools for market supervision</title>
@@ -115,13 +115,13 @@
     <summary>The former Apple executive, combat veteran, and Defense Innovation Unit director discusses service-oriented leadership, AI’s fundamental questions, and how collaboration can shape America’s future.</summary>
   </entry>
   <entry>
-    <title>Marloo Launches an AI-Native CRM for U.S. Financial Advisors</title>
-    <link href="https://www.wealthtechstrategy.com/post/marloo-launches-an-ai-native-crm-for-u-s-financial-advisors"/>
-    <id>https://www.wealthtechstrategy.com/post/marloo-launches-an-ai-native-crm-for-u-s-financial-advisors</id>
-    <updated>2026-12-04T18:01:09.000Z</updated>
+    <title>New Wipfli research finds wealth and asset managers embracing AI as growth expectations remain strong</title>
+    <link href="https://www.wealthtechstrategy.com/post/new-wipfli-research-finds-wealth-and-asset-managers-embracing-ai-as-growth-expectations-remain-stron"/>
+    <id>https://www.wealthtechstrategy.com/post/new-wipfli-research-finds-wealth-and-asset-managers-embracing-ai-as-growth-expectations-remain-stron</id>
+    <updated>2026-12-06T14:17:05.000Z</updated>
     <author><name>WealthTech Strategy</name></author>
     <category term="VENDOR WATCH"/>
-    <summary>Marloo. (2026, December 3). Marloo launches Firm, an AI-native CRM for U.S. financial advisors. Business Wire. https://www.businesswire.com/news/home/20261203425754/en/Marloo-Launches-Firm-an-AI-Native-CRM-for-U.S.-Financial-Advisors ● Marloo announced the U.S. launch of an AI-native CRM for independent registered inve</summary>
+    <summary>Wipfli. (2026, December 3). New Wipfli research finds wealth and asset managers embracing AI as growth expectations remain strong. PR Newswire. https://www.prnewswire.com/news-releases/new-wipfli-research-finds-wealth-and-asset-managers-embracing-ai-as-growth-expectations-remain-strong-302957165.html Wipfli released it</summary>
   </entry>
   <entry>
     <title>AI infrastructure investing hinges on power as new Congress arrives</title>
@@ -133,13 +133,31 @@
     <summary>Advisors weigh grid, transmission and private infrastructure bets as energy permitting debates shape the data center buildout into 2027</summary>
   </entry>
   <entry>
-    <title>OpenAI and Anthropic found ‘weaknesses’ in internet cryptography</title>
-    <link href="https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"/>
-    <id>https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography</id>
-    <updated>2026-12-05T19:49:32.000Z</updated>
-    <author><name>The Verge AI</name></author>
+    <title>Modern Wealth's AI score could open advisor jobs to non-finance hires</title>
+    <link href="https://www.investmentnews.com/transformation/modern-wealths-ai-score-could-open-advisor-jobs-to-non-finance-hires/269327"/>
+    <id>https://www.investmentnews.com/transformation/modern-wealths-ai-score-could-open-advisor-jobs-to-non-finance-hires/269327</id>
+    <updated>2026-12-04T21:09:47.000Z</updated>
+    <author><name>InvestmentNews</name></author>
+    <category term="ADVISOR TECH"/>
+    <summary>The $17B RIA uses OpenAI to score clients on tax, estate and insurance gaps, then routes low scores to in-house specialists.</summary>
+  </entry>
+  <entry>
+    <title>&quot;The world is not ending&quot;: U.S., AI labs coordinate to quell encryption fears</title>
+    <link href="https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears"/>
+    <id>https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears</id>
+    <updated>2026-12-06T13:03:38.000Z</updated>
+    <author><name>Axios AI (GN)</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and a</summary>
+    <summary>&quot;The world is not ending&quot;: U.S., AI labs coordinate to quell encryption fears Axios</summary>
+  </entry>
+  <entry>
+    <title>OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’</title>
+    <link href="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat"/>
+    <id>https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat</id>
+    <updated>2026-12-05T20:22:40.000Z</updated>
+    <author><name>TechCrunch AI</name></author>
+    <category term="INDUSTRY NEWS"/>
+    <summary>OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.</summary>
   </entry>
   <entry>
     <title>​Nearly all EU banks use AI, tokenisation is gaining momentum and preparations for quantum-related security risks should begin now, the EBA Innovation Trends Factsheet shows</title>
@@ -178,15 +196,6 @@
     <summary>Preset protocols can foil an AI-enabled impostor asking for funds, but the bigger fix lies in thoroughly auditing, and then minimizing, clients’ online presence.</summary>
   </entry>
   <entry>
-    <title>Bitcoin Rout Deepens As AI, Quantum Fears Shake Crypto</title>
-    <link href="https://www.fa-mag.com/news/bitcoin-rout-deepens-as-ai--quantum-fears-shake-crypto-89460.html"/>
-    <id>https://www.fa-mag.com/news/bitcoin-rout-deepens-as-ai--quantum-fears-shake-crypto-89460.html</id>
-    <updated>2026-12-04T12:00:00.000Z</updated>
-    <author><name>FA Magazine</name></author>
-    <category term="PRACTICE &amp; RIA"/>
-    <summary>Bitcoin has been in a bear market for more than a year.</summary>
-  </entry>
-  <entry>
     <title>2027 Finance Trends: What CFOs Need to Know</title>
     <link href="https://www.complianceweek.com/finance/2027-finance-trends-what-cfos-need-to-know"/>
     <id>https://www.complianceweek.com/finance/2027-finance-trends-what-cfos-need-to-know</id>
@@ -208,7 +217,7 @@
     <title>Who controls payment initiation? The battle for the future of payments</title>
     <link href="https://www.finextra.com/event-info/648/who-controls-payment-initiation-the-battle-for-the-future-of-payments"/>
     <id>https://www.finextra.com/event-info/648/who-controls-payment-initiation-the-battle-for-the-future-of-payments</id>
-    <updated>2026-12-06T13:12:20.708Z</updated>
+    <updated>2026-12-06T21:44:58.706Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>How can the Nordics balance open competition and global interoperability with strategic autonomy, resilience and the development of strong regional payment infrastructure?</summary>
@@ -217,28 +226,28 @@
     <title>Agentic commerce at scale: Why trust is the new foundation for payments</title>
     <link href="https://www.finextra.com/event-info/650/agentic-commerce-at-scale-why-trust-is-the-new-foundation-for-payments"/>
     <id>https://www.finextra.com/event-info/650/agentic-commerce-at-scale-why-trust-is-the-new-foundation-for-payments</id>
-    <updated>2026-12-06T13:12:20.708Z</updated>
+    <updated>2026-12-06T21:44:58.706Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>How will the ecosystem in Europe adapt as agentic commerce payments move from experimentation towards real world acceptance?</summary>
   </entry>
   <entry>
-    <title>I Tried to Review Apple’s HomeView. I Ended Up in Smart-Home Hell.</title>
-    <link href="https://www.wsj.com/tech/personal-tech/apple-homeview-review-smart-home-1aa915fe?mod=rss_Technology"/>
-    <id>https://www.wsj.com/tech/personal-tech/apple-homeview-review-smart-home-1aa915fe?mod=rss_Technology</id>
-    <updated>2026-12-06T12:00:00.000Z</updated>
-    <author><name>WSJ Tech</name></author>
+    <title>AI Chatbots Steer Retail Investors to Vanguard’s VTI, Other Index Funds</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-06/ai-chatbots-steer-retail-investors-to-vanguard-s-vti-other-index-funds"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-06/ai-chatbots-steer-retail-investors-to-vanguard-s-vti-other-index-funds</id>
+    <updated>2026-12-06T14:30:00.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
     <category term="AI MARKETS"/>
-    <summary>The new $299 display works best if you’re all-in on Apple, but even then, setting it up can require some tinkering and advice from an AI chatbot.</summary>
+    <summary>For decades, finance professors, personal-finance gurus and the likes of Vanguard have preached the same advice to individual investors: put your money in cheap index funds.</summary>
   </entry>
   <entry>
-    <title>Jensen Huang’s Senate performance was revealing — but not because of his answers</title>
-    <link href="https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories"/>
-    <id>https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories</id>
-    <updated>2026-12-06T12:30:00.000Z</updated>
-    <author><name>MarketWatch</name></author>
+    <title>NSA Mulls Curbs on AI-Powered Cryptography Work, Reuters Says</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-powered-cryptography-work-reuters-says"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-powered-cryptography-work-reuters-says</id>
+    <updated>2026-12-06T20:32:02.000Z</updated>
+    <author><name>Bloomberg Tech</name></author>
     <category term="AI MARKETS"/>
-    <summary>The man once regarded as an AI kingpin seemed gray, ordinary and humbled.</summary>
+    <summary>The US National Security Agency is weighing sweeping restrictions on AI-powered cryptography research by AI companies, Reuters reported, citing two people familiar with the matter.</summary>
   </entry>
   <entry>
     <title>7IM's Ben Kumar: AI shakeout vindicates the discomfort of diversification</title>
@@ -266,14 +275,5 @@
     <author><name>OpenAI News</name></author>
     <category term="LABS &amp; MODELS"/>
     <summary>Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.</summary>
-  </entry>
-  <entry>
-    <title>Introducing mid-conversation instructions in the Gemini API</title>
-    <link href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates"/>
-    <id>https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates</id>
-    <updated>2026-12-03T18:00:00.000Z</updated>
-    <author><name>Google AI Blog</name></author>
-    <category term="LABS &amp; MODELS"/>
-    <summary>Update system instructions and tools mid-conversation while preserving your prompt cache.</summary>
   </entry>
 </feed>
