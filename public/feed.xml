@@ -5,16 +5,7 @@
   <link href="https://pnelsonftp.github.io/RIA-AI-Drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/RIA-AI-Drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/RIA-AI-Drudge/</id>
-  <updated>2026-12-06T03:51:38.557Z</updated>
-  <entry>
-    <title>Fintech Bytes: eMoney Speeds Client Onboarding, Zocks Feeds AI Agents</title>
-    <link href="https://emoneyadvisor.com/resources/news/fintech-bytes-emoney-speeds-client-onboarding-zocks-feeds-ai-agents"/>
-    <id>https://emoneyadvisor.com/resources/news/fintech-bytes-emoney-speeds-client-onboarding-zocks-feeds-ai-agents</id>
-    <updated>2026-12-04T16:05:36.000Z</updated>
-    <author><name>eMoney Advisor (vendor)</name></author>
-    <category term="ADVISOR TECH"/>
-    <summary>The post Fintech Bytes: eMoney Speeds Client Onboarding, Zocks Feeds AI Agents appeared first on eMoney Advisor . — Also covered by: GN: wealth AI vendors</summary>
-  </entry>
+  <updated>2026-12-06T13:12:34.015Z</updated>
   <entry>
     <title>Marloo Launches 'Firm' AI-Native CRM to Automate Workflows for Financial Advisors</title>
     <link href="https://ffnews.com/news/marloo-launches-firm-an-ai-native-crm-for-u-s-financial-advisors-ad6eaba9"/>
@@ -23,6 +14,15 @@
     <author><name>GN: advisor AI notetaker</name></author>
     <category term="ADVISOR TECH"/>
     <summary>Marloo Launches 'Firm' AI-Native CRM to Automate Workflows for Financial Advisors FF News — Also covered by: WealthTech Strategy, GN: advisor AI notetaker</summary>
+  </entry>
+  <entry>
+    <title>Fintech bytes: eMoney speeds client onboarding, Zocks feeds AI agents</title>
+    <link href="https://www.investmentnews.com/fintech/fintech-bytes-emoney-speeds-client-onboarding-zocks-feeds-ai-agents/269315"/>
+    <id>https://www.investmentnews.com/fintech/fintech-bytes-emoney-speeds-client-onboarding-zocks-feeds-ai-agents/269315</id>
+    <updated>2026-12-03T19:52:27.000Z</updated>
+    <author><name>InvestmentNews</name></author>
+    <category term="ADVISOR TECH"/>
+    <summary>Luminary also gives advisors a one-click path to estate planning attorneys in all 50 states through a Hargrove MSO integration — Also covered by: eMoney Advisor (vendor)</summary>
   </entry>
   <entry>
     <title>Marloo Launches Firm, a CRM That Updates Client Records From Advisor Meetings and Email</title>
@@ -73,7 +73,7 @@
     <title>Building the agentic future: A blueprint for European banking institutions</title>
     <link href="https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions"/>
     <id>https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions</id>
-    <updated>2026-12-06T03:51:25.331Z</updated>
+    <updated>2026-12-06T13:12:20.708Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>How are European FIs moving agentic AI from experimentation to scalable, business-ready adoption?</summary>
@@ -131,15 +131,6 @@
     <author><name>InvestmentNews</name></author>
     <category term="ADVISOR TECH"/>
     <summary>Advisors weigh grid, transmission and private infrastructure bets as energy permitting debates shape the data center buildout into 2027</summary>
-  </entry>
-  <entry>
-    <title>&quot;The world is not ending&quot;: U.S., AI labs coordinate to quell encryption fears</title>
-    <link href="https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears"/>
-    <id>https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears</id>
-    <updated>2026-12-05T19:58:47.000Z</updated>
-    <author><name>Axios AI (GN)</name></author>
-    <category term="INDUSTRY NEWS"/>
-    <summary>&quot;The world is not ending&quot;: U.S., AI labs coordinate to quell encryption fears Axios</summary>
   </entry>
   <entry>
     <title>OpenAI and Anthropic found ‘weaknesses’ in internet cryptography</title>
@@ -217,7 +208,7 @@
     <title>Who controls payment initiation? The battle for the future of payments</title>
     <link href="https://www.finextra.com/event-info/648/who-controls-payment-initiation-the-battle-for-the-future-of-payments"/>
     <id>https://www.finextra.com/event-info/648/who-controls-payment-initiation-the-battle-for-the-future-of-payments</id>
-    <updated>2026-12-06T03:51:25.331Z</updated>
+    <updated>2026-12-06T13:12:20.708Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>How can the Nordics balance open competition and global interoperability with strategic autonomy, resilience and the development of strong regional payment infrastructure?</summary>
@@ -226,28 +217,28 @@
     <title>Agentic commerce at scale: Why trust is the new foundation for payments</title>
     <link href="https://www.finextra.com/event-info/650/agentic-commerce-at-scale-why-trust-is-the-new-foundation-for-payments"/>
     <id>https://www.finextra.com/event-info/650/agentic-commerce-at-scale-why-trust-is-the-new-foundation-for-payments</id>
-    <updated>2026-12-06T03:51:25.331Z</updated>
+    <updated>2026-12-06T13:12:20.708Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>How will the ecosystem in Europe adapt as agentic commerce payments move from experimentation towards real world acceptance?</summary>
   </entry>
   <entry>
-    <title>China’s Top Fund Managers Pivot Beyond AI After Painful Reversal</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-06/china-s-top-fund-managers-pivot-beyond-ai-after-painful-reversal"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-06/china-s-top-fund-managers-pivot-beyond-ai-after-painful-reversal</id>
-    <updated>2026-12-06T00:00:00.000Z</updated>
-    <author><name>Bloomberg Markets</name></author>
+    <title>I Tried to Review Apple’s HomeView. I Ended Up in Smart-Home Hell.</title>
+    <link href="https://www.wsj.com/tech/personal-tech/apple-homeview-review-smart-home-1aa915fe?mod=rss_Technology"/>
+    <id>https://www.wsj.com/tech/personal-tech/apple-homeview-review-smart-home-1aa915fe?mod=rss_Technology</id>
+    <updated>2026-12-06T12:00:00.000Z</updated>
+    <author><name>WSJ Tech</name></author>
     <category term="AI MARKETS"/>
-    <summary>After a humbling year of AI booms and busts, China’s top-performing fund managers are spreading their bets while keeping faith that the technology will mint new winners.</summary>
+    <summary>The new $299 display works best if you’re all-in on Apple, but even then, setting it up can require some tinkering and advice from an AI chatbot.</summary>
   </entry>
   <entry>
-    <title>How a $1 Trillion Fund Thinks About Investing for Generations</title>
-    <link href="https://www.bloomberg.com/news/videos/2026-12-05/how-a-1-trillion-fund-thinks-about-investing-video"/>
-    <id>https://www.bloomberg.com/news/videos/2026-12-05/how-a-1-trillion-fund-thinks-about-investing-video</id>
-    <updated>2026-12-05T15:03:56.000Z</updated>
-    <author><name>Bloomberg Markets</name></author>
+    <title>Jensen Huang’s Senate performance was revealing — but not because of his answers</title>
+    <link href="https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories"/>
+    <id>https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories</id>
+    <updated>2026-12-06T12:30:00.000Z</updated>
+    <author><name>MarketWatch</name></author>
     <category term="AI MARKETS"/>
-    <summary>GIC manages over $1 trillion in Singapore's currency reserves, with a mandate to invest globally across generations, not quarters. CEO Chow Kiat Lim explains how the fund thinks about AI, why it put $4.5 billion into Anthropic, and why it also owns a short-line railroad that's been around for over 200 years. Former Bri</summary>
+    <summary>The man once regarded as an AI kingpin seemed gray, ordinary and humbled.</summary>
   </entry>
   <entry>
     <title>7IM's Ben Kumar: AI shakeout vindicates the discomfort of diversification</title>
@@ -275,5 +266,14 @@
     <author><name>OpenAI News</name></author>
     <category term="LABS &amp; MODELS"/>
     <summary>Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.</summary>
+  </entry>
+  <entry>
+    <title>Introducing mid-conversation instructions in the Gemini API</title>
+    <link href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates"/>
+    <id>https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates</id>
+    <updated>2026-12-03T18:00:00.000Z</updated>
+    <author><name>Google AI Blog</name></author>
+    <category term="LABS &amp; MODELS"/>
+    <summary>Update system instructions and tools mid-conversation while preserving your prompt cache.</summary>
   </entry>
 </feed>
