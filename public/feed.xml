@@ -5,7 +5,7 @@
   <link href="https://pnelsonftp.github.io/RIA-AI-Drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/RIA-AI-Drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/RIA-AI-Drudge/</id>
-  <updated>2026-12-10T06:43:44.210Z</updated>
+  <updated>2026-12-10T23:57:06.121Z</updated>
   <entry>
     <title>What Is Jump AI and How Can Financial Advisors Use It?</title>
     <link href="https://smartasset.com/advisor-resources/what-is-jump-ai"/>
@@ -13,34 +13,52 @@
     <updated>2026-12-09T19:53:48.000Z</updated>
     <author><name>GN: advisor AI notetaker</name></author>
     <category term="ADVISOR TECH"/>
-    <summary>What Is Jump AI and How Can Financial Advisors Use It? SmartAsset</summary>
+    <summary>What Is Jump AI and How Can Financial Advisors Use It? SmartAsset.com</summary>
   </entry>
   <entry>
-    <title>Market Movers: Retail investors still fear an 'AI bubble' despite steep sell-off</title>
-    <link href="https://www.professionaladviser.com/news/4055708/market-movers-pa"/>
-    <id>https://www.professionaladviser.com/news/4055708/market-movers-pa</id>
-    <updated>2026-12-09T09:22:00.000Z</updated>
-    <author><name>Professional Adviser</name></author>
-    <category term="PRACTICE &amp; RIA"/>
-    <summary>In this live blog, Professional Adviser brings together all the relevant markets and investment news from inflation to equities and bonds and currency movements. — Also covered by: Investment Week</summary>
+    <title>Jump, Morningstar launch data links to ChatGPT, Copilot and Claude</title>
+    <link href="https://www.investmentnews.com/fintech/jump-morningstar-launch-data-links-to-chatgpt-copilot-and-claude/269354"/>
+    <id>https://www.investmentnews.com/fintech/jump-morningstar-launch-data-links-to-chatgpt-copilot-and-claude/269354</id>
+    <updated>2026-12-07T22:07:39.000Z</updated>
+    <author><name>GN: wealth copilot</name></author>
+    <category term="WEALTHTECH"/>
+    <summary>Jump, Morningstar launch data links to ChatGPT, Copilot and Claude InvestmentNews</summary>
   </entry>
   <entry>
-    <title>Nvidia just issued a slew of new warnings about problems with its business</title>
-    <link href="https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business"/>
-    <id>https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business</id>
-    <updated>2026-12-10T00:38:14.000Z</updated>
-    <author><name>TechCrunch AI</name></author>
+    <title>A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction</title>
+    <link href="https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories"/>
+    <id>https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories</id>
+    <updated>2026-12-10T21:28:00.000Z</updated>
+    <author><name>MarketWatch</name></author>
+    <category term="AI MARKETS"/>
+    <summary>Nscale announced it would be delaying construction of a major data center in West Virginia. — Also covered by: WSJ Tech</summary>
+  </entry>
+  <entry>
+    <title>Nearly 1 in 10 RIAs skipped hiring due to AI, Schwab says</title>
+    <link href="https://www.investmentnews.com/transformation/nearly-1-in-10-rias-skipped-hiring-due-to-ai-schwab-says/269423"/>
+    <id>https://www.investmentnews.com/transformation/nearly-1-in-10-rias-skipped-hiring-due-to-ai-schwab-says/269423</id>
+    <updated>2026-12-10T20:30:08.000Z</updated>
+    <author><name>InvestmentNews</name></author>
+    <category term="ADVISOR TECH"/>
+    <summary>Schwab's Lisa Salvi says 9% of RIAs avoided making hires due to AI productivity gains, though 75% of firms still plan to hire</summary>
+  </entry>
+  <entry>
+    <title>The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude</title>
+    <link href="https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"/>
+    <id>https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants</id>
+    <updated>2026-12-10T21:59:56.000Z</updated>
+    <author><name>The Verge AI</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.</summary>
+    <summary>Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, &quot;Supported third-party voice-based co</summary>
   </entry>
   <entry>
-    <title>FINRA: Compliance teams at financial firms facing a host of challenges, especially AI governance</title>
-    <link href="https://www.complianceweek.com/financial-services/finra-compliance-teams-at-financial-firms-facing-a-host-of-challenges-especially-ai-governance"/>
-    <id>https://www.complianceweek.com/financial-services/finra-compliance-teams-at-financial-firms-facing-a-host-of-challenges-especially-ai-governance</id>
-    <updated>2026-12-09T22:21:05.000Z</updated>
-    <author><name>Compliance Week</name></author>
+    <title>FINRA adds AI-agent safeguards to its 2027 brokerage oversight report</title>
+    <link href="https://superpowerdaily.com/posts/finra-adds-ai-agent-safeguards-to-its-2027-brokerage-oversight-report"/>
+    <id>https://superpowerdaily.com/posts/finra-adds-ai-agent-safeguards-to-its-2027-brokerage-oversight-report</id>
+    <updated>2026-12-10T14:33:17.000Z</updated>
+    <author><name>GN: FINRA AI</name></author>
     <category term="REGULATION"/>
-    <summary>AI governance and cyber threat mitigation are top compliance issues facing the financial industry, the FINRA said Monday in a new report. The post FINRA: Compliance teams at financial firms facing a host of challenges, especially AI governance appeared first on Compliance Week .</summary>
+    <summary>FINRA adds AI-agent safeguards to its 2027 brokerage oversight report Superpower Daily</summary>
   </entry>
   <entry>
     <title>Clerent launches AI wealthtech platform for regulated private wealth management</title>
@@ -52,49 +70,58 @@
     <summary>Clerent launches AI wealthtech platform for regulated private wealth management https://internationalfinance.com/</summary>
   </entry>
   <entry>
-    <title>AI Deployments, Antifraud Measures Are at Top of Agenda for Brokerage Industry Regulator Finra</title>
-    <link href="https://www.barrons.com/advisor/articles/brokerage-regulator-finra-oversight-bce3fb61"/>
-    <id>https://www.barrons.com/advisor/articles/brokerage-regulator-finra-oversight-bce3fb61</id>
-    <updated>2026-12-09T21:16:00.000Z</updated>
-    <author><name>Barron's Advisor</name></author>
+    <title>Huang Vows To Tighten Control Of Chips To Fight Smuggling</title>
+    <link href="https://www.fa-mag.com/news/huang-vows-to-tighten-control-of-chips-to-fight-smuggling-89546.html"/>
+    <id>https://www.fa-mag.com/news/huang-vows-to-tighten-control-of-chips-to-fight-smuggling-89546.html</id>
+    <updated>2026-12-10T16:45:00.000Z</updated>
+    <author><name>FA Magazine</name></author>
     <category term="PRACTICE &amp; RIA"/>
-    <summary>Finra, the brokerage industry’s self-regulator, is out with a long list of compliance concerns for the new year.</summary>
+    <summary>Nvidia is responding to allegations that it allowed powerful AI chips to be smuggled to China.</summary>
   </entry>
   <entry>
-    <title>Karta raises $50m to bring US credit cards to affluent foreigners</title>
-    <link href="https://www.finextra.com/newsarticle/48881/karta-raises-50m-to-bring-us-credit-cards-to-affluent-foreigners"/>
-    <id>https://www.finextra.com/newsarticle/48881/karta-raises-50m-to-bring-us-credit-cards-to-affluent-foreigners</id>
-    <updated>2026-12-10T00:01:00.000Z</updated>
+    <title>Podcast Release: AI-Powered Cyberattacks Threaten Banks, Their Customers, and the Financial System: Is the Internet Fundamentally Broken?</title>
+    <link href="https://www.consumerfinancemonitor.com/2026/12/10/podcast-release-ai-powered-cyberattacks-threaten-banks-their-customers-and-the-financial-system-is-the-internet-fundamentally-broken"/>
+    <id>https://www.consumerfinancemonitor.com/2026/12/10/podcast-release-ai-powered-cyberattacks-threaten-banks-their-customers-and-the-financial-system-is-the-internet-fundamentally-broken</id>
+    <updated>2026-12-10T22:19:24.000Z</updated>
+    <author><name>Ballard Consumer Finance Monitor</name></author>
+    <category term="COMPLIANCE"/>
+    <summary>Artificial intelligence is dramatically changing the cybersecurity threat landscape, creating risks that could ultimately threaten the safety of financial institutions, their customers, and the broader financial system. In the latest episode of the Consumer Finance Monitor Podcast, our host, Alan Kaplinsky (founder, pr</summary>
+  </entry>
+  <entry>
+    <title>Databricks launches Genie for Financial Services</title>
+    <link href="https://www.finextra.com/pressarticle/111937/databricks-launches--genie-for-financial-services"/>
+    <id>https://www.finextra.com/pressarticle/111937/databricks-launches--genie-for-financial-services</id>
+    <updated>2026-12-10T15:37:00.000Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
-    <summary>Karta, a fintech that offers affluent international clients a US -issued credit card and &quot;AI concierge&quot;, has raised $50 million in Series B funding.</summary>
+    <summary>Databricks, the Data and AI company, today launched Genie for Financial Services, the first offering in Genie for Industries, built for the core workflows behind trillions of dollars in business decisions at banks, insurers and capital markets firms.</summary>
   </entry>
   <entry>
-    <title>EBRD Weighs Romania Bet on Energy Storage and AI Infrastructure</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-10/ebrd-weighs-romania-bet-on-energy-storage-and-ai-infrastructure"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-10/ebrd-weighs-romania-bet-on-energy-storage-and-ai-infrastructure</id>
-    <updated>2026-12-10T06:00:00.000Z</updated>
+    <title>US Stock Futures Drop on AI Jitters, Dollar Jumps: Markets Wrap</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates</id>
+    <updated>2026-12-10T22:22:23.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI MARKETS"/>
-    <summary>The EBRD is considering investing a couple of hundred million euros in energy storage projects in Romania and explore backing data centers to help the Black Sea nation leverage its energy resources in the artificial intelligence race.</summary>
+    <summary>US equity-index futures fell alongside Asian contracts as jitters over the rising cost of financing the artificial-intelligence buildout and prospects of further Fed tightening sparked a rout in technology stocks. The dollar posted its biggest gain since May 2025 on haven demand.</summary>
   </entry>
   <entry>
-    <title>AI governance moves beyond model risk as banks confront agentic controls</title>
-    <link href="https://www.risk.net/insight/ai-and-machine-learning/7965300/ai-governance-moves-beyond-model-risk-as-banks-confront-agentic-controls"/>
-    <id>https://www.risk.net/insight/ai-and-machine-learning/7965300/ai-governance-moves-beyond-model-risk-as-banks-confront-agentic-controls</id>
-    <updated>2026-12-09T10:40:02.000Z</updated>
+    <title>Best modelling innovation: IVM Markets</title>
+    <link href="https://www.risk.net/awards/7965379/best-modelling-innovation-ivm-markets"/>
+    <id>https://www.risk.net/awards/7965379/best-modelling-innovation-ivm-markets</id>
+    <updated>2026-12-10T12:09:28.000Z</updated>
     <author><name>Risk.net</name></author>
     <category term="INSTITUTIONAL"/>
-    <summary>The growing distinction between established governance principles and the controls needed to oversee increasingly autonomous systems</summary>
+    <summary>Pre-trade platform pairs local-volatility Monte Carlo with a machine learning layer trained on live dealer auctions</summary>
   </entry>
   <entry>
-    <title>Try your Google AI Ultra plan in eligible coding agents</title>
-    <link href="https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents"/>
-    <id>https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents</id>
-    <updated>2026-12-09T22:30:00.000Z</updated>
+    <title>New updates to SynthID Detector</title>
+    <link href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector"/>
+    <id>https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector</id>
+    <updated>2026-12-10T17:00:00.000Z</updated>
     <author><name>Google AI Blog</name></author>
     <category term="LABS &amp; MODELS"/>
-    <summary>Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.</summary>
+    <summary>Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.</summary>
   </entry>
   <entry>
     <title>McKinsey’s CFO of the Future Leader Makes the Case for Human Advice</title>
@@ -106,49 +133,67 @@
     <summary>Davide Grande weighs consulting’s value as AI changes how future CFOs learn the job. The post McKinsey’s CFO of the Future Leader Makes the Case for Human Advice appeared first on The Daily Upside .</summary>
   </entry>
   <entry>
-    <title>Fintech wrap: Marloo, Worthy and Dispatch target client data complexity</title>
-    <link href="https://www.investmentnews.com/fintech/fintech-wrap-marloo-worthy-and-dispatch-target-client-data-complexity/269397"/>
-    <id>https://www.investmentnews.com/fintech/fintech-wrap-marloo-worthy-and-dispatch-target-client-data-complexity/269397</id>
-    <updated>2026-12-09T19:05:58.000Z</updated>
-    <author><name>InvestmentNews</name></author>
-    <category term="ADVISOR TECH"/>
-    <summary>AI CRM custodial feeds, K-1 tax planning and trust account opening feature heavily in this week's advisor technology updates</summary>
+    <title>Beacon Pointe Partners with TIFIN @Work to Launch AI-Powered Workplace Wealth Platform</title>
+    <link href="https://ffnews.com/news/beacon-pointe-advisors-and-tifin-work-announce-strategic-partnership-to-deliver--7236b0a5"/>
+    <id>https://ffnews.com/news/beacon-pointe-advisors-and-tifin-work-announce-strategic-partnership-to-deliver--7236b0a5</id>
+    <updated>2026-12-10T19:00:22.000Z</updated>
+    <author><name>GN: wealth AI vendors</name></author>
+    <category term="VENDOR WATCH"/>
+    <summary>Beacon Pointe Partners with TIFIN @Work to Launch AI-Powered Workplace Wealth Platform FF News</summary>
   </entry>
   <entry>
-    <title>Financial advisors in 2027: 7 trends and opportunities to watch</title>
-    <link href="https://www.investmentnews.com/practice-management/financial-advisors-in-2027-7-trends-and-opportunities-to-watch/269389"/>
-    <id>https://www.investmentnews.com/practice-management/financial-advisors-in-2027-7-trends-and-opportunities-to-watch/269389</id>
-    <updated>2026-12-09T15:42:18.000Z</updated>
-    <author><name>InvestmentNews</name></author>
+    <title>Zoe Financial and Slant Connect to Streamline Data for Advisors</title>
+    <link href="https://www.theglobeandmail.com/investing/markets/markets-news/ACCESS%20Newswire/9222874/zoe-financial-and-slant-connect-to-streamline-data-for-advisors"/>
+    <id>https://www.theglobeandmail.com/investing/markets/markets-news/ACCESS%20Newswire/9222874/zoe-financial-and-slant-connect-to-streamline-data-for-advisors</id>
+    <updated>2026-12-10T12:00:54.000Z</updated>
+    <author><name>GN: advisor AI notetaker</name></author>
     <category term="ADVISOR TECH"/>
-    <summary>InvestmentNews Advisory Committee members on AI, the wealth transfer, tax-aware investing and the growth strategies shaping advice next year</summary>
+    <summary>Zoe Financial and Slant Connect to Streamline Data for Advisors The Globe and Mail</summary>
   </entry>
   <entry>
-    <title>Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work</title>
-    <link href="https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work"/>
-    <id>https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work</id>
-    <updated>2026-12-09T14:30:00.000Z</updated>
+    <title>What the Next Generation of AI Will Mean for Estate Planning</title>
+    <link href="https://www.justvanilla.com/blog/next-generation-ai-estate-planning"/>
+    <id>https://www.justvanilla.com/blog/next-generation-ai-estate-planning</id>
+    <updated>2026-12-10T15:21:06.000Z</updated>
+    <author><name>Vanilla (vendor)</name></author>
+    <category term="ADVISOR TECH"/>
+    <summary>In September, Anthropic released Claude for Financial Advisors, a suite of connectors and workflow skills built for wealth management. The solution links Claude to the custodians, portfolio platforms, CRMs, planning tools, estate tools, and meeting capture software advisors already run, with launch partners that includ</summary>
+  </entry>
+  <entry>
+    <title>Stocks sell off with AI shares, bonds get safe-haven bid</title>
+    <link href="https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10"/>
+    <id>https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-10</id>
+    <updated>2026-12-10T23:00:59.000Z</updated>
+    <author><name>Reuters AI (GN)</name></author>
+    <category term="INDUSTRY NEWS"/>
+    <summary>Stocks sell off with AI shares, bonds get safe-haven bid Reuters</summary>
+  </entry>
+  <entry>
+    <title>Gemini in Chrome can now automatically apply saved AI skills</title>
+    <link href="https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills"/>
+    <id>https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills</id>
+    <updated>2026-12-10T18:49:39.000Z</updated>
     <author><name>TechCrunch AI</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Google has launched its own breed of cute little AI helpers.</summary>
+    <summary>You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.</summary>
   </entry>
   <entry>
-    <title>Claude’s new explore page will let you find artifacts created by your colleagues</title>
-    <link href="https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues"/>
-    <id>https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues</id>
-    <updated>2026-12-09T19:00:00.000Z</updated>
-    <author><name>TechCrunch AI</name></author>
-    <category term="INDUSTRY NEWS"/>
-    <summary>Anthropic is also releasing a curated page of public artifacts.</summary>
-  </entry>
-  <entry>
-    <title>NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment</title>
-    <link href="https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks"/>
-    <id>https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks</id>
-    <updated>2026-12-09T12:00:00.000Z</updated>
-    <author><name>NIST News</name></author>
+    <title>FINRA says a quarter of member firms report using generative AI and flags AI agents as a risk area</title>
+    <link href="https://www.jdsupra.com/legalnews/finra-says-a-quarter-of-member-firms-9122398"/>
+    <id>https://www.jdsupra.com/legalnews/finra-says-a-quarter-of-member-firms-9122398</id>
+    <updated>2026-12-10T13:48:14.000Z</updated>
+    <author><name>GN: FINRA AI</name></author>
     <category term="REGULATION"/>
-    <summary>NIST has released a draft of its SI Risk Management Framework 2.0, the successor to the AI Risk Management Framework 1.0.</summary>
+    <summary>FINRA says a quarter of member firms report using generative AI and flags AI agents as a risk area JD Supra</summary>
+  </entry>
+  <entry>
+    <title>FINRA: Compliance teams at financial firms facing a host of challenges, especially AI governance</title>
+    <link href="https://www.complianceweek.com/financial-services/finra-compliance-teams-at-financial-firms-facing-a-host-of-challenges-especially-ai-governance"/>
+    <id>https://www.complianceweek.com/financial-services/finra-compliance-teams-at-financial-firms-facing-a-host-of-challenges-especially-ai-governance</id>
+    <updated>2026-12-09T22:21:05.000Z</updated>
+    <author><name>Compliance Week</name></author>
+    <category term="REGULATION"/>
+    <summary>AI governance and cyber threat mitigation are top compliance issues facing the financial industry, the FINRA said Monday in a new report. The post FINRA: Compliance teams at financial firms facing a host of challenges, especially AI governance appeared first on Compliance Week .</summary>
   </entry>
   <entry>
     <title>YCharts and Osaic Expand Long-Standing Partnership with Approval of AI Suite</title>
@@ -160,46 +205,55 @@
     <summary>YCharts announced an expansion of its long-standing partnership with Osaic, following Osaic’s approval of YCharts’ AI suite for its network of more than 10,000 financial professionals. […]</summary>
   </entry>
   <entry>
-    <title>Treasurys Gain As Traders Eye AI Risks Before Fed Decision</title>
-    <link href="https://www.fa-mag.com/news/treasurys-gain-as-traders-eye-ai-risks-before-fed-decision-89513.html"/>
-    <id>https://www.fa-mag.com/news/treasurys-gain-as-traders-eye-ai-risks-before-fed-decision-89513.html</id>
-    <updated>2026-12-09T11:45:00.000Z</updated>
-    <author><name>FA Magazine</name></author>
-    <category term="PRACTICE &amp; RIA"/>
-    <summary>The rally lowered yields across maturities by three to four basis points.</summary>
+    <title>Morningstar’s ByAllAccounts Brings Custodial Data Into Marloo’s AI CRM</title>
+    <link href="https://t3technologyhub.com/morningstars-byallaccounts-brings-custodial-data-into-marloos-ai-crm"/>
+    <id>https://t3technologyhub.com/morningstars-byallaccounts-brings-custodial-data-into-marloos-ai-crm</id>
+    <updated>2026-12-08T23:55:43.000Z</updated>
+    <author><name>T3 Technology Hub</name></author>
+    <category term="WEALTHTECH"/>
+    <summary>Morningstar’s ByAllAccounts now feeds account and holdings data into Marloo’s AI-powered CRM, giving U.S. financial advisors a way to see what clients hold alongside their meeting […]</summary>
   </entry>
   <entry>
-    <title>AI Peril Everywhere Leaves Finance Chiefs With Few Escape Routes</title>
-    <link href="https://www.fa-mag.com/news/ai-peril-everywhere-leaves-finance-chiefs-with-few-escape-routes-89512.html"/>
-    <id>https://www.fa-mag.com/news/ai-peril-everywhere-leaves-finance-chiefs-with-few-escape-routes-89512.html</id>
-    <updated>2026-12-09T11:30:00.000Z</updated>
+    <title>Stocks Hit By AI Funding Fears On Fed-Hike Wagers</title>
+    <link href="https://www.fa-mag.com/news/stocks-hit-by-ai-funding-fears-on-fed-hike-wagers-89547.html"/>
+    <id>https://www.fa-mag.com/news/stocks-hit-by-ai-funding-fears-on-fed-hike-wagers-89547.html</id>
+    <updated>2026-12-10T16:45:00.000Z</updated>
     <author><name>FA Magazine</name></author>
     <category term="PRACTICE &amp; RIA"/>
-    <summary>Many investors are committed to the AI trade, however, and are excited about what it can do for portfolios.</summary>
+    <summary>Wall Street was rattled by a rout in technology stocks.</summary>
   </entry>
   <entry>
-    <title>Agentic AI: The need for trusted data</title>
-    <link href="https://www.complianceweek.com/best-practices/agentic-ai-the-need-for-trusted-data"/>
-    <id>https://www.complianceweek.com/best-practices/agentic-ai-the-need-for-trusted-data</id>
-    <updated>2026-12-09T22:16:26.000Z</updated>
+    <title>Cathi Harrison: Listening to what clients really want from AI</title>
+    <link href="https://www.moneymarketing.co.uk/cathi-harrison-listening-to-what-clients-really-want-from-ai"/>
+    <id>https://www.moneymarketing.co.uk/cathi-harrison-listening-to-what-clients-really-want-from-ai</id>
+    <updated>2026-12-10T14:00:19.000Z</updated>
+    <author><name>Money Marketing</name></author>
+    <category term="PRACTICE &amp; RIA"/>
+    <summary>My final article for the year on AI, and I’m actually not going to focus on AI (I like to be contrary like that). Instead, I’m going to focus on humans as I think that’s ultimately what this whole shenanigans all comes back around to.… The post Cathi Harrison: Listening to what clients really want from AI appeared firs</summary>
+  </entry>
+  <entry>
+    <title>Three AI powers, three rulebooks shape the global governance race</title>
+    <link href="https://www.complianceweek.com/artificial-intelligence/three-ai-powers-three-rulebooks-shape-the-global-governance-race"/>
+    <id>https://www.complianceweek.com/artificial-intelligence/three-ai-powers-three-rulebooks-shape-the-global-governance-race</id>
+    <updated>2026-12-10T23:36:18.000Z</updated>
     <author><name>Compliance Week</name></author>
     <category term="COMPLIANCE"/>
-    <summary>Agentic AI can act on a customer's behalf, raising a compliance question: Can institutions prove the data driving autonomous decisions was accurate, current, and governed? The post Agentic AI: The need for trusted data appeared first on Compliance Week .</summary>
+    <summary>China, the US, and the EU are taking sharply different paths to AI governance, and companies operating across all three markets face real compliance consequences. The post Three AI powers, three rulebooks shape the global governance race appeared first on Compliance Week .</summary>
   </entry>
   <entry>
-    <title>How I Use AI for Historical, Biographical and Genealogical Research</title>
-    <link href="https://www.llrx.com/2026/12/how-i-use-ai-for-historical-biographical-and-genealogical-research"/>
-    <id>https://www.llrx.com/2026/12/how-i-use-ai-for-historical-biographical-and-genealogical-research</id>
-    <updated>2026-12-09T17:25:28.000Z</updated>
-    <author><name>LLRX</name></author>
+    <title>GRC Business Roundup: Caseware, Incode, LeapXpert, Sirion &amp; More</title>
+    <link href="https://www.corporatecomplianceinsights.com/grc-business-roundup-caseware-incode-leapxpert-sirion-more"/>
+    <id>https://www.corporatecomplianceinsights.com/grc-business-roundup-caseware-incode-leapxpert-sirion-more</id>
+    <updated>2026-12-10T18:46:57.000Z</updated>
+    <author><name>Corporate Compliance Insights</name></author>
     <category term="COMPLIANCE"/>
-    <summary>In this article longtime information professional and research consultant Amelia Kassell offers a personal account of how artificial intelligence has expanded her research capabilities and opened new avenues of discovery. Drawing on decades of experience in the information profession, she describes her evolving use of </summary>
+    <summary>The business of GRC is ever-expanding, GRC technology is one of the fastest-growing segments in enterprise software, and compliance professions are rapidly evolving. Here’s the latest from across the industry. New products &amp; platforms Caseware, an AI platform for assurance and financial reporting, launched Caseware Ver</summary>
   </entry>
   <entry>
     <title>Building the agentic future: A blueprint for European banking institutions</title>
     <link href="https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions"/>
     <id>https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions</id>
-    <updated>2026-12-10T06:43:32.714Z</updated>
+    <updated>2026-12-10T23:56:55.900Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>How are European FIs moving agentic AI from experimentation to scalable, business-ready adoption?</summary>
@@ -208,72 +262,18 @@
     <title>Who controls payment initiation? The battle for the future of payments</title>
     <link href="https://www.finextra.com/event-info/648/who-controls-payment-initiation-the-battle-for-the-future-of-payments"/>
     <id>https://www.finextra.com/event-info/648/who-controls-payment-initiation-the-battle-for-the-future-of-payments</id>
-    <updated>2026-12-10T06:43:32.714Z</updated>
+    <updated>2026-12-10T23:56:55.900Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>How can the Nordics balance open competition and global interoperability with strategic autonomy, resilience and the development of strong regional payment infrastructure?</summary>
   </entry>
   <entry>
-    <title>Broadcom Is Becoming an Integral AI Player</title>
-    <link href="https://www.thedailyupside.com/technology/semiconductors/broadcom-is-becoming-an-integral-ai-player"/>
-    <id>https://www.thedailyupside.com/technology/semiconductors/broadcom-is-becoming-an-integral-ai-player</id>
-    <updated>2026-12-10T05:01:00.000Z</updated>
-    <author><name>The Daily Upside</name></author>
+    <title>AI Fears Rattle Markets, Nvidia Faces Scrutiny</title>
+    <link href="https://www.bloomberg.com/news/videos/2026-12-10/bloomberg-open-interest-12-10-2026-video"/>
+    <id>https://www.bloomberg.com/news/videos/2026-12-10/bloomberg-open-interest-12-10-2026-video</id>
+    <updated>2026-12-10T21:15:57.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
     <category term="AI MARKETS"/>
-    <summary>In its after-the-bell fourth-quarter earnings report on Wednesday, Broadcom said its revenue surged 97% year over year to $35.4 billion. The post Broadcom Is Becoming an Integral AI Player appeared first on The Daily Upside .</summary>
-  </entry>
-  <entry>
-    <title>TSMC A16 vs. Intel 18A-P &amp; Samsung SF2P, High-NA EUV Stitching, CFETs, 1000L NAND, 3D &amp; Z-Angle DRAM, and More</title>
-    <link href="https://newsletter.semianalysis.com/p/vlsi2026"/>
-    <id>https://newsletter.semianalysis.com/p/vlsi2026</id>
-    <updated>2026-12-10T02:40:53.000Z</updated>
-    <author><name>SemiAnalysis</name></author>
-    <category term="AI MARKETS"/>
-    <summary>VLSI 2026 Roundup</summary>
-  </entry>
-  <entry>
-    <title>Goldman, JPM lead surge in US G-Sibs’ CDS books</title>
-    <link href="https://www.risk.net/risk-quantum/7964542/goldman-jpm-lead-surge-in-us-g-sibs%E2%80%99-cds-books"/>
-    <id>https://www.risk.net/risk-quantum/7964542/goldman-jpm-lead-surge-in-us-g-sibs%E2%80%99-cds-books</id>
-    <updated>2026-12-09T01:10:00.000Z</updated>
-    <author><name>Risk.net</name></author>
-    <category term="INSTITUTIONAL"/>
-    <summary>Notional surges $1.85trn to 10-year high amid boom in CDS trading on AI-linked companies</summary>
-  </entry>
-  <entry>
-    <title>Wealth-Retirement Convergence Fuels Aboon’s Sales</title>
-    <link href="https://www.planadviser.com/wealth-retirement-convergence-contributes-to-aboons-sales"/>
-    <id>https://www.planadviser.com/wealth-retirement-convergence-contributes-to-aboons-sales</id>
-    <updated>2026-12-08T14:00:17.000Z</updated>
-    <author><name>PlanAdviser AI</name></author>
-    <category term="INSTITUTIONAL"/>
-    <summary>About half of the AI-powered retirement plan platform ’s recent sales have come from wealth advisers offering plans for the first time.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm</title>
-    <link href="https://openai.com/index/violence-interventions-in-chatgpt"/>
-    <id>https://openai.com/index/violence-interventions-in-chatgpt</id>
-    <updated>2026-12-09T18:00:00.000Z</updated>
-    <author><name>OpenAI News</name></author>
-    <category term="LABS &amp; MODELS"/>
-    <summary>Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.</summary>
-  </entry>
-  <entry>
-    <title>Business value and disruption from AI</title>
-    <link href="https://www.mckinsey.com/mgi/our-research/business-value-and-disruption-from-ai"/>
-    <id>https://www.mckinsey.com/mgi/our-research/business-value-and-disruption-from-ai</id>
-    <updated>2026-12-10T00:00:00.000Z</updated>
-    <author><name>McKinsey Insights</name></author>
-    <category term="RESEARCH"/>
-    <summary>AI will expand value while disrupting who holds it. With up to $12 trillion at stake by 2035, businesses should look to the competitive advantages that AI strengthens and move early.</summary>
-  </entry>
-  <entry>
-    <title>The future of marketing: Unlocking enterprise growth with AI</title>
-    <link href="https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-future-of-marketing-unlocking-enterprise-growth-with-ai"/>
-    <id>https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-future-of-marketing-unlocking-enterprise-growth-with-ai</id>
-    <updated>2026-12-10T00:00:00.000Z</updated>
-    <author><name>McKinsey Insights</name></author>
-    <category term="RESEARCH"/>
-    <summary>CEOs expect measurable growth from marketing. CMOs can reinvent marketing using agentic AI as a true engine of growth, but success requires redesigning the organization, not just adopting the tools.</summary>
+    <summary>AI funding fears rattle tech stocks as Nvidia CEO Jensen Huang faces fresh scrutiny on Capitol Hill. Plus, inflation holds steady, but the Fed’s next move remains in focus. White House National Economic Council Director Kevin Hassett says White House policies are having an impact on reducing inflation. Meanwhile, Goldm</summary>
   </entry>
 </feed>
