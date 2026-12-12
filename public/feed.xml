@@ -5,16 +5,7 @@
   <link href="https://pnelsonftp.github.io/RIA-AI-Drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/RIA-AI-Drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/RIA-AI-Drudge/</id>
-  <updated>2026-12-12T07:35:14.528Z</updated>
-  <entry>
-    <title>Jump, Morningstar launch data links to ChatGPT, Copilot and Claude</title>
-    <link href="https://www.investmentnews.com/fintech/jump-morningstar-launch-data-links-to-chatgpt-copilot-and-claude/269354"/>
-    <id>https://www.investmentnews.com/fintech/jump-morningstar-launch-data-links-to-chatgpt-copilot-and-claude/269354</id>
-    <updated>2026-12-07T22:07:39.000Z</updated>
-    <author><name>GN: wealth copilot</name></author>
-    <category term="WEALTHTECH"/>
-    <summary>Jump, Morningstar launch data links to ChatGPT, Copilot and Claude InvestmentNews</summary>
-  </entry>
+  <updated>2026-12-12T23:57:04.978Z</updated>
   <entry>
     <title>Fintech bytes: TaxStatus, Zocks, Flourish fill blind spots in client data</title>
     <link href="https://www.investmentnews.com/fintech/fintech-bytes-taxstatus-zocks-flourish-fill-blind-spots-in-client-data/269439"/>
@@ -25,31 +16,31 @@
     <summary>New FMG Suite and Advisor360° integrations bring IRS data and client cash to advisors, as Zocks adds a Claude Marketplace listing</summary>
   </entry>
   <entry>
-    <title>Sex, drugs, and security clearances: The trouble with nationalizing AI</title>
-    <link href="https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai"/>
-    <id>https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai</id>
-    <updated>2026-12-11T16:05:06.000Z</updated>
+    <title>Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers</title>
+    <link href="https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers"/>
+    <id>https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers</id>
+    <updated>2026-12-12T18:00:00.000Z</updated>
     <author><name>TechCrunch AI</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.</summary>
+    <summary>Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.</summary>
   </entry>
   <entry>
-    <title>Former Sec Chair Warns of AI Bubble: Masters in Business with Gary Gensler</title>
-    <link href="https://www.bloomberg.com/news/videos/2026-12-11/masters-in-business-with-gary-gensler-video"/>
-    <id>https://www.bloomberg.com/news/videos/2026-12-11/masters-in-business-with-gary-gensler-video</id>
-    <updated>2026-12-11T22:11:37.000Z</updated>
-    <author><name>Bloomberg Tech</name></author>
+    <title>FINRA adds AI-agent safeguards to its 2027 brokerage oversight report</title>
+    <link href="https://superpowerdaily.com/posts/finra-adds-ai-agent-safeguards-to-its-2027-brokerage-oversight-report"/>
+    <id>https://superpowerdaily.com/posts/finra-adds-ai-agent-safeguards-to-its-2027-brokerage-oversight-report</id>
+    <updated>2026-12-10T14:33:17.000Z</updated>
+    <author><name>GN: FINRA AI</name></author>
     <category term="REGULATION"/>
-    <summary>Barry speaks with Gary Gensler, Professor of the Practice of Global Economics and Management &amp; Finance at MIT, and former Chair of the Securities and Exchange Commission. They discuss his early career as a partner at Goldman Sachs, working with the Obama Administration during the 2008 financial crisis, concerns around </summary>
+    <summary>FINRA adds AI-agent safeguards to its 2027 brokerage oversight report Superpower Daily</summary>
   </entry>
   <entry>
-    <title>Adding an AI Tool Is the Wrong Way to Modernize Financial Advice</title>
-    <link href="https://www.wealthmanagement.com/artificial-intelligence/adding-an-ai-tool-is-the-wrong-way-to-modernize-financial-advice"/>
-    <id>https://www.wealthmanagement.com/artificial-intelligence/adding-an-ai-tool-is-the-wrong-way-to-modernize-financial-advice</id>
-    <updated>2026-12-11T15:04:50.000Z</updated>
-    <author><name>WealthManagement.com</name></author>
+    <title>Wealthtech startup ZFunds raises Rs 50 crore to scale its AI tool, add insurance and launch PMS platform</title>
+    <link href="https://indianstartupnews.com/funding/wealthtech-startup-zfunds-raises-rs-50-crore-to-scale-its-ai-tool-add-insurance-and-launch-pms-platform-12898875"/>
+    <id>https://indianstartupnews.com/funding/wealthtech-startup-zfunds-raises-rs-50-crore-to-scale-its-ai-tool-add-insurance-and-launch-pms-platform-12898875</id>
+    <updated>2026-12-12T06:29:20.000Z</updated>
+    <author><name>GN: wealthtech AI</name></author>
     <category term="WEALTHTECH"/>
-    <summary>What happens to your operating model the day a product roadmap stalls out?</summary>
+    <summary>Wealthtech startup ZFunds raises Rs 50 crore to scale its AI tool, add insurance and launch PMS platform Indian Startup News — Also covered by: GN: wealthtech AI</summary>
   </entry>
   <entry>
     <title>Janus Henderson’s John Lloyd Sees Bargains in AI Debt</title>
@@ -73,19 +64,19 @@
     <title>Building the agentic future: A blueprint for European banking institutions</title>
     <link href="https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions"/>
     <id>https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions</id>
-    <updated>2026-12-12T07:35:00.909Z</updated>
+    <updated>2026-12-12T23:56:55.527Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>How are European FIs moving agentic AI from experimentation to scalable, business-ready adoption?</summary>
   </entry>
   <entry>
-    <title>Early Anthropic backer accuses AI labs of putting profits over safety</title>
-    <link href="https://www.ft.com/content/d7447077-db41-4790-8a3f-ba792c1fad45?syn-25a6b1a6=1"/>
-    <id>https://www.ft.com/content/d7447077-db41-4790-8a3f-ba792c1fad45?syn-25a6b1a6=1</id>
-    <updated>2026-12-12T05:00:27.000Z</updated>
-    <author><name>FT Artificial Intelligence</name></author>
+    <title>AI Drives Select Gains in Software Debt, Despite Distressed Loan Swings</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-12/software-loans-provide-edge-for-bold-debt-traders-credit-weekly"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-12/software-loans-provide-edge-for-bold-debt-traders-credit-weekly</id>
+    <updated>2026-12-12T20:00:00.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
     <category term="AI MARKETS"/>
-    <summary>Jaan Tallinn, billionaire co-founder of Skype and early DeepMind investor, says AI companies are walking humanity off a cliff</summary>
+    <summary>Credit investors are growing more willing to buy or hold onto software company loans, recognizing that artificial intelligence will mint winners in the sector even as it clobbers others.</summary>
   </entry>
   <entry>
     <title>Deep Dive: Investors await AI's 'show-me-the-money' moment as 2027 trends collide</title>
@@ -97,13 +88,13 @@
     <summary>The next chapter of the AI story would best be titled “show me the money”, according to Iain Stealey, international CIO of global fixed income, currency and commodities at JP Morgan Asset Management.</summary>
   </entry>
   <entry>
-    <title>Introducing GPT‑6.3 Astra</title>
-    <link href="https://openai.com/index/introducing-gpt-6-3-astra"/>
-    <id>https://openai.com/index/introducing-gpt-6-3-astra</id>
-    <updated>2026-12-11T19:00:00.000Z</updated>
-    <author><name>OpenAI News</name></author>
+    <title>Anthropic’s first major investor says AI labs are ‘walking off the cliff’</title>
+    <link href="https://www.ft.com/content/d7447077-db41-4790-8a3f-ba792c1fad45?syn-25a6b1a6=1"/>
+    <id>https://www.ft.com/content/d7447077-db41-4790-8a3f-ba792c1fad45?syn-25a6b1a6=1</id>
+    <updated>2026-12-12T05:00:27.000Z</updated>
+    <author><name>FT Artificial Intelligence</name></author>
     <category term="LABS &amp; MODELS"/>
-    <summary>We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.</summary>
+    <summary>Jaan Tallinn, billionaire co-founder of Skype and early DeepMind investor, accuses AI companies of putting profits over safety</summary>
   </entry>
   <entry>
     <title>Consumers Are Sold on AI but Not on Paying for It</title>
@@ -142,31 +133,22 @@
     <summary>Zoe Financial and Slant Connect to Streamline Data for Advisors The Globe and Mail</summary>
   </entry>
   <entry>
-    <title>Anthropic headlines slimmed-down Russell indexes reshuffle</title>
-    <link href="https://www.reuters.com/markets/europe/anthropic-headlines-slimmed-down-russell-indexes-reshuffle-2026-12-11"/>
-    <id>https://www.reuters.com/markets/europe/anthropic-headlines-slimmed-down-russell-indexes-reshuffle-2026-12-11</id>
-    <updated>2026-12-11T14:45:47.000Z</updated>
-    <author><name>Reuters AI (GN)</name></author>
+    <title>OpenAI reportedly sees major revenue slowdown</title>
+    <link href="https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown"/>
+    <id>https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown</id>
+    <updated>2026-12-12T17:27:55.000Z</updated>
+    <author><name>TechCrunch AI</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Anthropic headlines slimmed-down Russell indexes reshuffle Reuters</summary>
+    <summary>OpenAI reportedly missed most of its revenue targets in November.</summary>
   </entry>
   <entry>
-    <title>OpenAI says GPT-6.3 Astra now natively understands video and audio</title>
-    <link href="https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"/>
-    <id>https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra</id>
-    <updated>2026-12-11T19:00:00.000Z</updated>
+    <title>Researchers derailed AI cyberattacks with video games</title>
+    <link href="https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"/>
+    <id>https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games</id>
+    <updated>2026-12-12T19:13:02.000Z</updated>
     <author><name>The Verge AI</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The re</summary>
-  </entry>
-  <entry>
-    <title>FINRA adds AI-agent safeguards to its 2027 brokerage oversight report</title>
-    <link href="https://superpowerdaily.com/posts/finra-adds-ai-agent-safeguards-to-its-2027-brokerage-oversight-report"/>
-    <id>https://superpowerdaily.com/posts/finra-adds-ai-agent-safeguards-to-its-2027-brokerage-oversight-report</id>
-    <updated>2026-12-10T14:33:17.000Z</updated>
-    <author><name>GN: FINRA AI</name></author>
-    <category term="REGULATION"/>
-    <summary>FINRA adds AI-agent safeguards to its 2027 brokerage oversight report Superpower Daily</summary>
+    <summary>Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form o</summary>
   </entry>
   <entry>
     <title>FINRA says a quarter of member firms report using generative AI and flags AI agents as a risk area</title>
@@ -178,6 +160,24 @@
     <summary>FINRA says a quarter of member firms report using generative AI and flags AI agents as a risk area JD Supra</summary>
   </entry>
   <entry>
+    <title>NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment</title>
+    <link href="https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks"/>
+    <id>https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks</id>
+    <updated>2026-12-09T12:00:00.000Z</updated>
+    <author><name>NIST News</name></author>
+    <category term="REGULATION"/>
+    <summary>NIST has released a draft of its SI Risk Management Framework 2.0, the successor to the AI Risk Management Framework 1.0.</summary>
+  </entry>
+  <entry>
+    <title>Adding an AI Tool Is the Wrong Way to Modernize Financial Advice</title>
+    <link href="https://www.wealthmanagement.com/artificial-intelligence/adding-an-ai-tool-is-the-wrong-way-to-modernize-financial-advice"/>
+    <id>https://www.wealthmanagement.com/artificial-intelligence/adding-an-ai-tool-is-the-wrong-way-to-modernize-financial-advice</id>
+    <updated>2026-12-11T15:04:50.000Z</updated>
+    <author><name>WealthManagement.com</name></author>
+    <category term="WEALTHTECH"/>
+    <summary>What happens to your operating model the day a product roadmap stalls out?</summary>
+  </entry>
+  <entry>
     <title>Elevation Capital leads Rs 50 Cr Series A round in wealthtech startup ZFunds</title>
     <link href="https://entrackr.com/snippets/elevation-capital-leads-rs-50-cr-series-a-round-in-wealthtech-startup-zfunds-12897819"/>
     <id>https://entrackr.com/snippets/elevation-capital-leads-rs-50-cr-series-a-round-in-wealthtech-startup-zfunds-12897819</id>
@@ -187,13 +187,13 @@
     <summary>Elevation Capital leads Rs 50 Cr Series A round in wealthtech startup ZFunds Entrackr</summary>
   </entry>
   <entry>
-    <title>Cyber attack at Hargreaves Lansdown prompts rivals to check their security</title>
-    <link href="https://www.ft.com/content/713de8f0-443f-4135-9011-4afb61b9f221?syn-25a6b1a6=1"/>
-    <id>https://www.ft.com/content/713de8f0-443f-4135-9011-4afb61b9f221?syn-25a6b1a6=1</id>
-    <updated>2026-12-11T11:53:50.000Z</updated>
-    <author><name>FT Wealth Management</name></author>
-    <category term="WEALTHTECH"/>
-    <summary>Wealth managers say hack underscores need to urgently increase spending on cyber defences amid escalating threat from AI</summary>
+    <title>The Morning Briefing: Dorsum launches portal for smaller portfolios; UK GDP rises 0.6% on AI boost</title>
+    <link href="https://www.moneymarketing.co.uk/the-morning-briefing-dorsum-launches-portal-for-smaller-portfolios-uk-gdp-rises-0-6-on-ai-boost"/>
+    <id>https://www.moneymarketing.co.uk/the-morning-briefing-dorsum-launches-portal-for-smaller-portfolios-uk-gdp-rises-0-6-on-ai-boost</id>
+    <updated>2026-12-11T08:15:02.000Z</updated>
+    <author><name>Money Marketing</name></author>
+    <category term="PRACTICE &amp; RIA"/>
+    <summary>Good morning and welcome to your Morning Briefing for Friday 11 December 2026. To get this in your inbox every morning click here. Dorsum launches portal to help advisers serve clients with smaller portfolios Dorsum has launched a white-label platform portal designed to help financial… The post The Morning Briefing: Do</summary>
   </entry>
   <entry>
     <title>Friday links: winnowing wheat from chaff</title>
@@ -203,15 +203,6 @@
     <author><name>Abnormal Returns</name></author>
     <category term="PRACTICE &amp; RIA"/>
     <summary>Markets How AI has transformed emerging markets. (ft.com) At this point, who's holding onto their Bitcoin? (etf.com) Some market observations, including equal weight outperformance. (ritholtz.com) The yield curve is flattening of late. (econbrowser.com) Bonds Denmark has a bond problem - not enough of them. (bloomberg.</summary>
-  </entry>
-  <entry>
-    <title>Goldman Eyes Junior Banker Hiring Cuts As AI Savings Take Hold</title>
-    <link href="https://www.fa-mag.com/news/goldman-eyes-junior-banker-hiring-cuts-as-ai-savings-take-hold-89549.html"/>
-    <id>https://www.fa-mag.com/news/goldman-eyes-junior-banker-hiring-cuts-as-ai-savings-take-hold-89549.html</id>
-    <updated>2026-12-11T08:45:00.000Z</updated>
-    <author><name>FA Magazine</name></author>
-    <category term="PRACTICE &amp; RIA"/>
-    <summary>Executives have discussed a reduction of at least 10% in annual junior recruitment.</summary>
   </entry>
   <entry>
     <title>Podcast Release: AI-Powered Cyberattacks Threaten Banks, Their Customers, and the Financial System: Is the Internet Fundamentally Broken?</title>
@@ -235,7 +226,7 @@
     <title>Who controls payment initiation? The battle for the future of payments</title>
     <link href="https://www.finextra.com/event-info/648/who-controls-payment-initiation-the-battle-for-the-future-of-payments"/>
     <id>https://www.finextra.com/event-info/648/who-controls-payment-initiation-the-battle-for-the-future-of-payments</id>
-    <updated>2026-12-12T07:35:00.909Z</updated>
+    <updated>2026-12-12T23:56:55.527Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>How can the Nordics balance open competition and global interoperability with strategic autonomy, resilience and the development of strong regional payment infrastructure?</summary>
@@ -244,28 +235,19 @@
     <title>Agentic commerce at scale: Why trust is the new foundation for payments</title>
     <link href="https://www.finextra.com/event-info/650/agentic-commerce-at-scale-why-trust-is-the-new-foundation-for-payments"/>
     <id>https://www.finextra.com/event-info/650/agentic-commerce-at-scale-why-trust-is-the-new-foundation-for-payments</id>
-    <updated>2026-12-12T07:35:00.909Z</updated>
+    <updated>2026-12-12T23:56:55.527Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>How will the ecosystem in Europe adapt as agentic commerce payments move from experimentation towards real world acceptance?</summary>
   </entry>
   <entry>
-    <title>OpenAI Financials Show Just How Much It Has Riding on New Model Launches</title>
-    <link href="https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98?mod=rss_Technology"/>
-    <id>https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98?mod=rss_Technology</id>
-    <updated>2026-12-11T23:30:00.000Z</updated>
-    <author><name>WSJ Tech</name></author>
+    <title>Ritholtz Sees Cybersecurity as a Major Market Risk</title>
+    <link href="https://www.bloomberg.com/news/videos/2026-12-12/ritholtz-sees-cybersecurity-as-a-major-market-risk-video"/>
+    <id>https://www.bloomberg.com/news/videos/2026-12-12/ritholtz-sees-cybersecurity-as-a-major-market-risk-video</id>
+    <updated>2026-12-12T15:36:46.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
     <category term="AI MARKETS"/>
-    <summary>Executives acknowledged poor reception to GPT-6.2 Astra, and hope sales growth will reaccelerate with the launch of a new model.</summary>
-  </entry>
-  <entry>
-    <title>Cyber security stocks soar as AI fears mount</title>
-    <link href="https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7?syn-25a6b1a6=1"/>
-    <id>https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7?syn-25a6b1a6=1</id>
-    <updated>2026-12-11T21:00:06.000Z</updated>
-    <author><name>FT Artificial Intelligence</name></author>
-    <category term="AI MARKETS"/>
-    <summary>Investors plough funds into sector as artificial intelligence threatens to turbocharge cyber threats</summary>
+    <summary>Barry Ritholtz, co-founder and chief investment officer of Ritholtz Wealth Management, joins Bloomberg This Weekend hosts David Gura and Lisa Mateo to discuss market resilience amid Nvidia-related volatility, the Federal Reserve’s latest interest rate increase and declining oil prices. Ritholtz also examines AI-related</summary>
   </entry>
   <entry>
     <title>Best modelling innovation: IVM Markets</title>
@@ -275,5 +257,23 @@
     <author><name>Risk.net</name></author>
     <category term="INSTITUTIONAL"/>
     <summary>Pre-trade platform pairs local-volatility Monte Carlo with a machine learning layer trained on live dealer auctions</summary>
+  </entry>
+  <entry>
+    <title>AI governance moves beyond model risk as banks confront agentic controls</title>
+    <link href="https://www.risk.net/insight/ai-and-machine-learning/7965300/ai-governance-moves-beyond-model-risk-as-banks-confront-agentic-controls"/>
+    <id>https://www.risk.net/insight/ai-and-machine-learning/7965300/ai-governance-moves-beyond-model-risk-as-banks-confront-agentic-controls</id>
+    <updated>2026-12-09T10:40:02.000Z</updated>
+    <author><name>Risk.net</name></author>
+    <category term="INSTITUTIONAL"/>
+    <summary>The growing distinction between established governance principles and the controls needed to oversee increasingly autonomous systems</summary>
+  </entry>
+  <entry>
+    <title>Introducing GPT‑6.3 Astra</title>
+    <link href="https://openai.com/index/introducing-gpt-6-3-astra"/>
+    <id>https://openai.com/index/introducing-gpt-6-3-astra</id>
+    <updated>2026-12-11T19:00:00.000Z</updated>
+    <author><name>OpenAI News</name></author>
+    <category term="LABS &amp; MODELS"/>
+    <summary>We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.</summary>
   </entry>
 </feed>
