@@ -5,7 +5,16 @@
   <link href="https://pnelsonftp.github.io/RIA-AI-Drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/RIA-AI-Drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/RIA-AI-Drudge/</id>
-  <updated>2026-12-15T16:38:48.129Z</updated>
+  <updated>2026-12-16T07:57:26.074Z</updated>
+  <entry>
+    <title>Nevis stays on its meteoric ascent with Molly Weiss 'whoa' hire that reframes the Schwab- and Sequoia-backed 'app' as an artificial intelligence 'disruptor'</title>
+    <link href="https://riabiz.com/a/2026/12/16/nevis-stays-on-its-meteoric-ascent-with-molly-weiss-whoa-hire-that-reframes-the-schwab-and-sequoia-backed-app-as-an-artificial-intelligence-disruptor"/>
+    <id>https://riabiz.com/a/2026/12/16/nevis-stays-on-its-meteoric-ascent-with-molly-weiss-whoa-hire-that-reframes-the-schwab-and-sequoia-backed-app-as-an-artificial-intelligence-disruptor</id>
+    <updated>2026-12-16T03:20:07.000Z</updated>
+    <author><name>RIABiz</name></author>
+    <category term="INDUSTRY NEWS"/>
+    <summary>CEO Mark Swan convinced Schwab, United Capital and Focus Financial that Nevis is capable of solving previously unsolvable problems, but he needed a platform whisperer to build trust with legacy providers -- that's where the Envestnet legend comes in.</summary>
+  </entry>
   <entry>
     <title>When AI makes the first mistake, advisors shouldn’t make the second</title>
     <link href="https://www.financial-planning.com/news/when-ai-makes-the-first-mistake-advisors-shouldn-t-make-the-second"/>
@@ -16,13 +25,103 @@
     <summary>As AI reach continues to grow, anticipation around mistakes is paramount. Proactive firms are setting policies into place even before an error reaches a client.</summary>
   </entry>
   <entry>
-    <title>Google’s new Gemini agent takes on Muse and Instinct</title>
-    <link href="https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct"/>
-    <id>https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct</id>
-    <updated>2026-12-14T17:00:00.000Z</updated>
+    <title>How Gemini 4 is helping scientists accelerate their research</title>
+    <link href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science"/>
+    <id>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science</id>
+    <updated>2026-12-15T17:30:00.000Z</updated>
+    <author><name>Google AI Blog</name></author>
+    <category term="LABS &amp; MODELS"/>
+    <summary>See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation. — Also covered by: Google DeepMind Blog</summary>
+  </entry>
+  <entry>
+    <title>Model portfolio, Claude combo claws back advisor time: Invesco</title>
+    <link href="https://www.investmentnews.com/goria/practice-management/model-portfolio-claude-combo-claws-back-advisor-time-invesco/269509"/>
+    <id>https://www.investmentnews.com/goria/practice-management/model-portfolio-claude-combo-claws-back-advisor-time-invesco/269509</id>
+    <updated>2026-12-15T22:40:07.000Z</updated>
+    <author><name>InvestmentNews</name></author>
+    <category term="ADVISOR TECH"/>
+    <summary>“This AI phenomenon is helping advisors put time back in their day,” said Karl Desmond of Invesco.</summary>
+  </entry>
+  <entry>
+    <title>Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation</title>
+    <link href="https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation"/>
+    <id>https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation</id>
+    <updated>2026-12-15T23:35:00.000Z</updated>
     <author><name>TechCrunch AI</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea. — Also covered by: Wired AI</summary>
+    <summary>Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.</summary>
+  </entry>
+  <entry>
+    <title>SEC Hosts Examinations Summit With CFTC, FINRA and NFA</title>
+    <link href="https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa"/>
+    <id>https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa</id>
+    <updated>2026-12-15T18:00:14.000Z</updated>
+    <author><name>SEC Press</name></author>
+    <category term="REGULATION"/>
+    <summary>As part of ongoing harmonization efforts, today senior officials from the Securities and Exchange Commission (SEC) and the Commodity Futures Trading Commission (CFTC) participated in a summit with officials from the Financial Industry Regulatory…</summary>
+  </entry>
+  <entry>
+    <title>California bill could put auditors inside OpenAI, Anthropic and add a kill switch</title>
+    <link href="https://www.complianceweek.com/artificial-intelligence/california-bill-could-put-auditors-inside-openai-anthropic-and-add-a-kill-switch"/>
+    <id>https://www.complianceweek.com/artificial-intelligence/california-bill-could-put-auditors-inside-openai-anthropic-and-add-a-kill-switch</id>
+    <updated>2026-12-16T00:20:22.000Z</updated>
+    <author><name>Compliance Week</name></author>
+    <category term="COMPLIANCE"/>
+    <summary>California lawmakers introduced a bill that would embed independent auditors inside major AI companies. The post California bill could put auditors inside OpenAI, Anthropic and add a kill switch appeared first on Compliance Week .</summary>
+  </entry>
+  <entry>
+    <title>Building the agentic future: A blueprint for European banking institutions</title>
+    <link href="https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions"/>
+    <id>https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions</id>
+    <updated>2026-12-16T07:57:16.881Z</updated>
+    <author><name>Finextra AI</name></author>
+    <category term="BANKING &amp; FINTECH"/>
+    <summary>How are European FIs moving agentic AI from experimentation to scalable, business-ready adoption?</summary>
+  </entry>
+  <entry>
+    <title>Burnham searches for consensus on UK’s G20 plan for AI guardrails</title>
+    <link href="https://www.ft.com/content/ffb0c5e9-2dfe-4133-81ca-129d35a39e66?syn-25a6b1a6=1"/>
+    <id>https://www.ft.com/content/ffb0c5e9-2dfe-4133-81ca-129d35a39e66?syn-25a6b1a6=1</id>
+    <updated>2026-12-16T05:00:25.000Z</updated>
+    <author><name>FT Artificial Intelligence</name></author>
+    <category term="AI MARKETS"/>
+    <summary>Prime minister faces struggle to draw up global plans as the US and China debate need for stronger regulation of artificial intelligence</summary>
+  </entry>
+  <entry>
+    <title>Crypto issuer 21shares launches OpenAI Synthetic ETP ahead of potential IPO</title>
+    <link href="https://www.investmentweek.co.uk/news/4540498/crypto-issuer-21shares-launches-openai-synthetic-etp-ahead-potential-ipo"/>
+    <id>https://www.investmentweek.co.uk/news/4540498/crypto-issuer-21shares-launches-openai-synthetic-etp-ahead-potential-ipo</id>
+    <updated>2026-12-15T14:46:59.000Z</updated>
+    <author><name>Investment Week</name></author>
+    <category term="INSTITUTIONAL"/>
+    <summary>Cryptocurrency exchange-traded product issuer 21shares has launched an ETP providing European investors with synthetic exposure to OpenAI ahead of a potential IPO.</summary>
+  </entry>
+  <entry>
+    <title>Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone</title>
+    <link href="https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone"/>
+    <id>https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone</id>
+    <updated>2026-12-16T05:16:27.000Z</updated>
+    <author><name>Meta AI Blog</name></author>
+    <category term="LABS &amp; MODELS"/>
+    <summary>Muse, Meta’s personal AI agent is now available in India. The post Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone appeared first on Meta Newsroom .</summary>
+  </entry>
+  <entry>
+    <title>AI in Finance and Banking, December 15, 2026</title>
+    <link href="https://www.llrx.com/2026/12/ai-in-finance-and-banking-december-15-2026"/>
+    <id>https://www.llrx.com/2026/12/ai-in-finance-and-banking-december-15-2026</id>
+    <updated>2026-12-16T02:03:34.000Z</updated>
+    <author><name>LLRX</name></author>
+    <category term="RESEARCH"/>
+    <summary>This twice-monthly column by Sabrina I. Pacifici highlights news, government documents, NGO and IGO papers, conferences, industry white papers and reports, academic papers and speeches, and central bank actions related to AI’s fast-paced impact on the banking and finance sectors. Seven highlights from this post : CFOs </summary>
+  </entry>
+  <entry>
+    <title>AI-Powered Widgets and Templates: Describe It, Wealthbox Builds It</title>
+    <link href="https://www.wealthbox.com/ai-powered-widgets-templates-describe-it-build-it"/>
+    <id>https://www.wealthbox.com/ai-powered-widgets-templates-describe-it-build-it</id>
+    <updated>2026-12-15T16:19:57.000Z</updated>
+    <author><name>Wealthbox (vendor)</name></author>
+    <category term="VENDOR WATCH"/>
+    <summary>Wealthbox is making it easier for financial advisors to build dashboards and templates using the power of Wealthbox AI. The post AI-Powered Widgets and Templates: Describe It, Wealthbox Builds It first appeared on Wealthbox CRM .</summary>
   </entry>
   <entry>
     <title>AI Meeting Management Is Only as Good as Your Data with Arnulf Hsu of GRworks</title>
@@ -40,7 +139,7 @@
     <updated>2026-12-15T12:24:20.000Z</updated>
     <author><name>TechCrunch AI</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.</summary>
+    <summary>The company says users can simply describe the widget to Claude, and it'll put one together for you.</summary>
   </entry>
   <entry>
     <title>In ’27, Expect an SEC Exam, Not an Enforcement Action, to Be the Main Event [Q&amp;A]</title>
@@ -52,193 +151,85 @@
     <summary>Slower case numbers mask a rigorous exam year, with examiners probing supervision, conflicts &amp; how firms oversee AI The post In ’27, Expect an SEC Exam, Not an Enforcement Action, to Be the Main Event [Q&amp;A] appeared first on Corporate Compliance Insights .</summary>
   </entry>
   <entry>
-    <title>Investors Stick To 'America First' Trade As Global Stocks Rally</title>
-    <link href="https://www.fa-mag.com/news/investors-stick-to--america-first--trade-as-global-stocks-rally-89586.html"/>
-    <id>https://www.fa-mag.com/news/investors-stick-to--america-first--trade-as-global-stocks-rally-89586.html</id>
-    <updated>2026-12-15T09:00:00.000Z</updated>
-    <author><name>FA Magazine</name></author>
-    <category term="PRACTICE &amp; RIA"/>
-    <summary>A recent decline in AI-linked stocks has helped Europe's Stoxx 600 Index to pull ahead of the S&amp;P 500.</summary>
-  </entry>
-  <entry>
-    <title>RepRisk reports deal with global bank</title>
-    <link href="https://www.finextra.com/pressarticle/111975/reprisk-reports-deal-with-global-bank"/>
-    <id>https://www.finextra.com/pressarticle/111975/reprisk-reports-deal-with-global-bank</id>
-    <updated>2026-12-15T15:03:00.000Z</updated>
-    <author><name>Finextra AI</name></author>
-    <category term="BANKING &amp; FINTECH"/>
-    <summary>RepRisk, the world’s most respected Data as a Service company for business conduct risks, announces that it has signed a multimillion-US-dollar deal with a leading European-headquartered global banking group with more than USD 1 trillion in customer deposits.</summary>
-  </entry>
-  <entry>
-    <title>JPMorgan Slashes S&amp;P 500 Target to Street-Low 7,700 for 2027</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-15/jpmorgan-slashes-s-p-500-target-to-street-low-7-700-for-2027"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-15/jpmorgan-slashes-s-p-500-target-to-street-low-7-700-for-2027</id>
-    <updated>2026-12-15T16:18:47.000Z</updated>
-    <author><name>Bloomberg Markets</name></author>
-    <category term="AI MARKETS"/>
-    <summary>JPMorgan Chase &amp; Co. strategists slashed their forecast for US stocks through the end of 2027 to the lowest among major Wall Street firms, citing tightening financial conditions and risks to the artificial intelligence cycle.</summary>
-  </entry>
-  <entry>
-    <title>Crypto issuer 21shares launches OpenAI Synthetic ETP ahead of potential IPO</title>
-    <link href="https://www.investmentweek.co.uk/news/4540498/crypto-issuer-21shares-launches-openai-synthetic-etp-ahead-potential-ipo"/>
-    <id>https://www.investmentweek.co.uk/news/4540498/crypto-issuer-21shares-launches-openai-synthetic-etp-ahead-potential-ipo</id>
-    <updated>2026-12-15T14:46:59.000Z</updated>
-    <author><name>Investment Week</name></author>
-    <category term="INSTITUTIONAL"/>
-    <summary>Cryptocurrency exchange-traded product issuer 21shares has launched an ETP providing European investors with synthetic exposure to OpenAI ahead of a potential IPO.</summary>
-  </entry>
-  <entry>
-    <title>How scientists really use AI, according to new data</title>
-    <link href="https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026"/>
-    <id>https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026</id>
-    <updated>2026-12-15T15:00:00.000Z</updated>
-    <author><name>Google AI Blog</name></author>
-    <category term="LABS &amp; MODELS"/>
-    <summary>New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.</summary>
-  </entry>
-  <entry>
-    <title>AI in the Australian for-purpose sector: How to pilot safely</title>
-    <link href="https://www.mckinsey.com/au/our-insights/ai-in-the-australian-for-purpose-sector-how-to-pilot-safely"/>
-    <id>https://www.mckinsey.com/au/our-insights/ai-in-the-australian-for-purpose-sector-how-to-pilot-safely</id>
-    <updated>2026-12-15T00:00:00.000Z</updated>
-    <author><name>McKinsey Insights</name></author>
-    <category term="RESEARCH"/>
-    <summary>Choose a meaningful workflow—not another AI tool—to test value, manage risk, and build confidence across your organisation.</summary>
-  </entry>
-  <entry>
-    <title>AI-Powered Widgets and Templates: Describe It, Wealthbox Builds It</title>
-    <link href="https://www.wealthbox.com/ai-powered-widgets-templates-describe-it-build-it"/>
-    <id>https://www.wealthbox.com/ai-powered-widgets-templates-describe-it-build-it</id>
-    <updated>2026-12-15T16:19:57.000Z</updated>
-    <author><name>Wealthbox (vendor)</name></author>
-    <category term="VENDOR WATCH"/>
-    <summary>Wealthbox is making it easier for financial advisors to build dashboards and templates using the power of Wealthbox AI. The post AI-Powered Widgets and Templates: Describe It, Wealthbox Builds It first appeared on Wealthbox CRM .</summary>
-  </entry>
-  <entry>
-    <title>Flyer eyes opportunity harnessing 'AI for action'</title>
-    <link href="https://www.investmentnews.com/goria/practice-management/flyer-eyes-opportunity-harnessing-ai-for-action/269479"/>
-    <id>https://www.investmentnews.com/goria/practice-management/flyer-eyes-opportunity-harnessing-ai-for-action/269479</id>
-    <updated>2026-12-14T22:38:03.000Z</updated>
-    <author><name>InvestmentNews</name></author>
-    <category term="ADVISOR TECH"/>
-    <summary>Introducing an AI “action layer” spells opportunity, says Randy Prager of Flyer</summary>
-  </entry>
-  <entry>
-    <title>Perplexity raises at $35B valuation with participation from Nvidia</title>
-    <link href="https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia"/>
-    <id>https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia</id>
-    <updated>2026-12-14T20:41:52.000Z</updated>
-    <author><name>TechCrunch AI</name></author>
-    <category term="INDUSTRY NEWS"/>
-    <summary>Perplexity's pivot to enterprise AI is working.</summary>
-  </entry>
-  <entry>
-    <title>Wall Street bets on Anthropic widening its AI lead</title>
-    <link href="https://www.axios.com/2026/12/14/anthropic-wall-street-analyst"/>
-    <id>https://www.axios.com/2026/12/14/anthropic-wall-street-analyst</id>
-    <updated>2026-12-15T12:19:49.000Z</updated>
-    <author><name>Axios AI (GN)</name></author>
-    <category term="INDUSTRY NEWS"/>
-    <summary>Wall Street bets on Anthropic widening its AI lead Axios</summary>
-  </entry>
-  <entry>
-    <title>FINRA’s 2027 oversight report raises the bar on AI controls</title>
-    <link href="https://fintech.global/2026/12/15/finras-2027-oversight-report-raises-the-bar-on-ai-controls"/>
-    <id>https://fintech.global/2026/12/15/finras-2027-oversight-report-raises-the-bar-on-ai-controls</id>
-    <updated>2026-12-15T15:42:39.000Z</updated>
-    <author><name>FinTech Global</name></author>
-    <category term="REGULATION"/>
-    <summary>FINRA published its 2027 Annual Regulatory Oversight Report on 7 December 2026. The release date was a deliberate choice: compliance teams receive it just as they are finalising plans for the year ahead. According to Theta Lake, the regulator wants firms to treat the report as a stress test. They should compare the ris</summary>
-  </entry>
-  <entry>
-    <title>FINRA's checklist for brokers' AI agents starts with no trading access</title>
-    <link href="https://ppc.land/finras-checklist-for-brokers-ai-agents-starts-with-no-trading-access"/>
-    <id>https://ppc.land/finras-checklist-for-brokers-ai-agents-starts-with-no-trading-access</id>
-    <updated>2026-12-14T21:57:09.000Z</updated>
-    <author><name>GN: FINRA AI</name></author>
-    <category term="REGULATION"/>
-    <summary>FINRA's checklist for brokers' AI agents starts with no trading access PPC Land</summary>
-  </entry>
-  <entry>
-    <title>Elevation Point Takes Stake in $500M Pennsylvania RIA</title>
-    <link href="https://www.wealthmanagement.com/ria-news/elevation-point-takes-stake-in-tower-wealth-partners"/>
-    <id>https://www.wealthmanagement.com/ria-news/elevation-point-takes-stake-in-tower-wealth-partners</id>
-    <updated>2026-12-15T11:00:00.000Z</updated>
+    <title>Former Envestnet Executive Molly Weiss Joins AI Platform Nevis</title>
+    <link href="https://www.wealthmanagement.com/advisor-support-platforms/molly-weiss-leaves-envestnet-to-join-nevis-as-ai-push"/>
+    <id>https://www.wealthmanagement.com/advisor-support-platforms/molly-weiss-leaves-envestnet-to-join-nevis-as-ai-push</id>
+    <updated>2026-12-15T19:41:30.000Z</updated>
     <author><name>WealthManagement.com</name></author>
     <category term="WEALTHTECH"/>
-    <summary>The investment firm adds a 13-member, $500 million RIA to its growing roster, extending access to multiple custodians and its advisor technology platform.</summary>
+    <summary>Former Envestnet product chief Molly Weiss has moved to AI wealth tech firm Nevis, taking on a role focused on building partnerships across the wealth management industry.</summary>
   </entry>
   <entry>
-    <title>10 Wealthtech Companies to Know</title>
-    <link href="https://builtin.com/articles/top-wealthtech-companies"/>
-    <id>https://builtin.com/articles/top-wealthtech-companies</id>
-    <updated>2026-12-14T20:19:51.000Z</updated>
-    <author><name>GN: wealthtech AI</name></author>
-    <category term="WEALTHTECH"/>
-    <summary>10 Wealthtech Companies to Know Built In</summary>
-  </entry>
-  <entry>
-    <title>ProShares Eyes Pre-IPO ETFs Tied to OpenAI, Other Hot Startups</title>
-    <link href="https://www.advisorhub.com/proshares-eyes-pre-ipo-etfs-tied-to-openai-other-hot-startups"/>
-    <id>https://www.advisorhub.com/proshares-eyes-pre-ipo-etfs-tied-to-openai-other-hot-startups</id>
-    <updated>2026-12-14T20:10:47.000Z</updated>
-    <author><name>AdvisorHub</name></author>
+    <title>Beyond the Glorified Google Search: 4 Ways Financial Advisors Can Make Better Use of AI</title>
+    <link href="https://www.barrons.com/advisor/articles/ai-agents-financial-advisors-746a27cc"/>
+    <id>https://www.barrons.com/advisor/articles/ai-agents-financial-advisors-746a27cc</id>
+    <updated>2026-12-15T21:03:00.000Z</updated>
+    <author><name>Barron's Advisor</name></author>
     <category term="PRACTICE &amp; RIA"/>
-    <summary>The ETF shop known for its leveraged strategies filed to launch 14 pre-IPO funds. The post ProShares Eyes Pre-IPO ETFs Tied to OpenAI, Other Hot Startups appeared first on AdvisorHub .</summary>
+    <summary>Artificial intelligence can be more than a research tool. Advisors can use it as a virtual team member that can assess business strategy and how a team is managing client relationships.</summary>
   </entry>
   <entry>
-    <title>Tech firms risk regulatory action if AI products violate FS rules, warns UK’s FCA</title>
-    <link href="https://www.complianceweek.com/artificial-intelligence/tech-firms-risk-regulatory-action-if-ai-products-violate-fs-rules-warns-uks-fca"/>
-    <id>https://www.complianceweek.com/artificial-intelligence/tech-firms-risk-regulatory-action-if-ai-products-violate-fs-rules-warns-uks-fca</id>
-    <updated>2026-12-15T00:39:54.000Z</updated>
+    <title>Tuesday links: equitizing the AI boom</title>
+    <link href="https://abnormalreturns.com/2026/12/15/tuesday-links-equitizing-the-ai-boom"/>
+    <id>https://abnormalreturns.com/2026/12/15/tuesday-links-equitizing-the-ai-boom</id>
+    <updated>2026-12-15T18:43:09.000Z</updated>
+    <author><name>Abnormal Returns</name></author>
+    <category term="PRACTICE &amp; RIA"/>
+    <summary>Finance The AI boom requires lots of equity. (bloomberg.com) Sequoia Capital is launching a new vehicle with exposure to payments giant Stripe. (axios.com) Nearly all hedge funds use AI is some form or fashion. (cnbc.com) Nvidia A cloud is going to hang over Nvidia ($NVDA) stock for awhile. (barrons.com) How the admini</summary>
+  </entry>
+  <entry>
+    <title>The DOJ speaks on artificial intelligence: A new chapter in corporate compliance</title>
+    <link href="https://www.complianceweek.com/artificial-intelligence/the-doj-speaks-on-artificial-intelligence-a-new-chapter-in-corporate-compliance"/>
+    <id>https://www.complianceweek.com/artificial-intelligence/the-doj-speaks-on-artificial-intelligence-a-new-chapter-in-corporate-compliance</id>
+    <updated>2026-12-16T04:41:19.000Z</updated>
     <author><name>Compliance Week</name></author>
     <category term="COMPLIANCE"/>
-    <summary>The UK’s financial regulator has warned firms that “safe” AI agents could breach industry rules if the technology evolves to perform tasks requiring regulatory authorization. The post Tech firms risk regulatory action if AI products violate FS rules, warns UK’s FCA appeared first on Compliance Week .</summary>
+    <summary>The DOJ’s new AI Memo shows how prosecutors will evaluate corporate AI governance, from delegated authority to board oversight. Companies can hand tasks to AI, but they can’t hand off accountability for compliance. The post The DOJ speaks on artificial intelligence: A new chapter in corporate compliance appeared first </summary>
   </entry>
   <entry>
-    <title>DOJ Sets AI Compliance Expectations for Companies</title>
-    <link href="https://www.consumerfinancemonitor.com/2026/12/14/doj-sets-ai-compliance-expectations-for-companies"/>
-    <id>https://www.consumerfinancemonitor.com/2026/12/14/doj-sets-ai-compliance-expectations-for-companies</id>
-    <updated>2026-12-14T15:00:46.000Z</updated>
-    <author><name>Ballard Consumer Finance Monitor</name></author>
+    <title>AI decryption advances prompt regulators to call for faster post-quantum transition</title>
+    <link href="https://www.complianceweek.com/artificial-intelligence/ai-decryption-advances-prompt-regulators-to-call-for-faster-post-quantum-transition"/>
+    <id>https://www.complianceweek.com/artificial-intelligence/ai-decryption-advances-prompt-regulators-to-call-for-faster-post-quantum-transition</id>
+    <updated>2026-12-16T03:39:30.000Z</updated>
+    <author><name>Compliance Week</name></author>
     <category term="COMPLIANCE"/>
-    <summary>Summary The Department of Justice (DOJ), working with its new Super Intelligence (SI) Task Force, issued guidance last week on how federal prosecutors will evaluate compliance programs of companies that develop, deploy, or use artificial intelligence (AI). The guidance creates no new legal obligations, but it makes cle</summary>
-  </entry>
-  <entry>
-    <title>Building the agentic future: A blueprint for European banking institutions</title>
-    <link href="https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions"/>
-    <id>https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions</id>
-    <updated>2026-12-15T16:38:35.309Z</updated>
-    <author><name>Finextra AI</name></author>
-    <category term="BANKING &amp; FINTECH"/>
-    <summary>How are European FIs moving agentic AI from experimentation to scalable, business-ready adoption?</summary>
+    <summary>Regulators worldwide have told banks and other organizations to accelerate transition towards post-quantum encryption. The post AI decryption advances prompt regulators to call for faster post-quantum transition appeared first on Compliance Week .</summary>
   </entry>
   <entry>
     <title>Who controls payment initiation? The battle for the future of payments</title>
     <link href="https://www.finextra.com/event-info/648/who-controls-payment-initiation-the-battle-for-the-future-of-payments"/>
     <id>https://www.finextra.com/event-info/648/who-controls-payment-initiation-the-battle-for-the-future-of-payments</id>
-    <updated>2026-12-15T16:38:35.309Z</updated>
+    <updated>2026-12-16T07:57:16.881Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>How can the Nordics balance open competition and global interoperability with strategic autonomy, resilience and the development of strong regional payment infrastructure?</summary>
   </entry>
   <entry>
-    <title>Irregular Triples Valuation to $1.5 Billion in Fundraising</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-15/irregular-triples-valuation-to-1-5-billion-in-fundraising"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-15/irregular-triples-valuation-to-1-5-billion-in-fundraising</id>
-    <updated>2026-12-15T15:28:54.000Z</updated>
-    <author><name>Bloomberg Tech</name></author>
-    <category term="AI MARKETS"/>
-    <summary>Irregular, an Israeli startup that does security testing for artificial intelligence companies, said it more than tripled its valuation to $1.5 billion in a fundraising round as alarm grows over AI-powered cyberattacks.</summary>
+    <title>Agentic commerce at scale: Why trust is the new foundation for payments</title>
+    <link href="https://www.finextra.com/event-info/650/agentic-commerce-at-scale-why-trust-is-the-new-foundation-for-payments"/>
+    <id>https://www.finextra.com/event-info/650/agentic-commerce-at-scale-why-trust-is-the-new-foundation-for-payments</id>
+    <updated>2026-12-16T07:57:16.881Z</updated>
+    <author><name>Finextra AI</name></author>
+    <category term="BANKING &amp; FINTECH"/>
+    <summary>How will the ecosystem in Europe adapt as agentic commerce payments move from experimentation towards real world acceptance?</summary>
   </entry>
   <entry>
-    <title>Halter Hits $5.3 Billion Valuation With New Deal Bringing AI to Cows</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-15/halter-hits-5-3-billion-valuation-with-new-deal-bringing-ai-to-cows"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-15/halter-hits-5-3-billion-valuation-with-new-deal-bringing-ai-to-cows</id>
-    <updated>2026-12-15T14:00:33.000Z</updated>
-    <author><name>Bloomberg Tech</name></author>
+    <title>AI-Fueled Deals Drive Wall Street to Brink of $5 Trillion Year</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-16/ai-fueled-deals-drive-wall-street-to-brink-of-5-trillion-year"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-16/ai-fueled-deals-drive-wall-street-to-brink-of-5-trillion-year</id>
+    <updated>2026-12-16T05:00:00.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
     <category term="AI MARKETS"/>
-    <summary>Iconiq, DST Global and Thiel’s VC fund are part of the $255 million funding round.</summary>
+    <summary>Wall Street came to the cusp of a dealmaking record in 2026, after another year of blockbuster M&amp;A tied to the rapid and still largely unchecked rise of artificial intelligence.</summary>
+  </entry>
+  <entry>
+    <title>AI Guardrails in Focus as Trump Hosts Xi for Post-G20 Dinner</title>
+    <link href="https://www.bloomberg.com/news/videos/2026-12-16/the-china-show-12-16-2026-video"/>
+    <id>https://www.bloomberg.com/news/videos/2026-12-16/the-china-show-12-16-2026-video</id>
+    <updated>2026-12-16T04:48:54.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
+    <category term="AI MARKETS"/>
+    <summary>&quot;Bloomberg: The China Show is your definitive source for news and analysis on the world's second-biggest economy. From politics and policy to tech and trends, Yvonne Man and Stephen Engle give global investors unique insight, delivering in-depth discussions with the newsmakers who matter.&quot; (Source: Bloomberg)</summary>
   </entry>
   <entry>
     <title>Partner Insight: Technology in 2027 - Opportunities beyond the AI boom</title>
@@ -258,21 +249,30 @@
     <summary>Fund groups including BlackRock and Vanguard seek to draw traffic as consumers turn to new technology for financial advice</summary>
   </entry>
   <entry>
-    <title>Meet Skydive</title>
-    <link href="https://openai.com/index/meet-skydive"/>
-    <id>https://openai.com/index/meet-skydive</id>
-    <updated>2026-12-14T18:00:00.000Z</updated>
-    <author><name>OpenAI News</name></author>
-    <category term="LABS &amp; MODELS"/>
-    <summary>Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.</summary>
-  </entry>
-  <entry>
-    <title>3 things we learned from 60 million AI interactions</title>
-    <link href="https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026"/>
-    <id>https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026</id>
-    <updated>2026-12-15T14:00:00.000Z</updated>
+    <title>A more helpful creative agent in Google Flow</title>
+    <link href="https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview"/>
+    <id>https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview</id>
+    <updated>2026-12-15T18:00:00.000Z</updated>
     <author><name>Google AI Blog</name></author>
     <category term="LABS &amp; MODELS"/>
-    <summary>AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.</summary>
+    <summary>Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.</summary>
+  </entry>
+  <entry>
+    <title>How scientists really use AI, according to new data</title>
+    <link href="https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026"/>
+    <id>https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026</id>
+    <updated>2026-12-15T15:00:00.000Z</updated>
+    <author><name>Google AI Blog</name></author>
+    <category term="LABS &amp; MODELS"/>
+    <summary>New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.</summary>
+  </entry>
+  <entry>
+    <title>2026 ESG Report: Navigating Change and Complexity</title>
+    <link href="https://www.adamsstreetpartners.com/insights/2026-esg-report"/>
+    <id>https://www.adamsstreetpartners.com/insights/2026-esg-report</id>
+    <updated>2026-12-15T20:44:23.000Z</updated>
+    <author><name>Adams Street Insights</name></author>
+    <category term="RESEARCH"/>
+    <summary>Explore how Adams Street is adapting its ESG framework to AI, defense and the energy transition in a changing private markets landscape. The post 2026 ESG Report: Navigating Change and Complexity appeared first on Adams Street Partners .</summary>
   </entry>
 </feed>
