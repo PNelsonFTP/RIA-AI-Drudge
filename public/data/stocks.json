@@ -1,50 +1,50 @@
 {
   "BLK": {
     "symbol": "BLK",
-    "price": 1082.6,
-    "changePct": 2.023314768218767,
-    "fetchedAt": "2026-12-17T14:12:09.868Z"
+    "price": 1087.69,
+    "changePct": 0.4701644189913307,
+    "fetchedAt": "2026-12-17T19:39:42.788Z"
   },
   "SCHW": {
     "symbol": "SCHW",
-    "price": 89.52,
-    "changePct": 0.448833034111301,
-    "fetchedAt": "2026-12-17T14:12:09.891Z"
+    "price": 92.14,
+    "changePct": 2.926720285969621,
+    "fetchedAt": "2026-12-17T19:39:42.734Z"
   },
   "MS": {
     "symbol": "MS",
-    "price": 161.36,
-    "changePct": 1.9716885743174952,
-    "fetchedAt": "2026-12-17T14:12:09.937Z"
+    "price": 167.76,
+    "changePct": 3.9662865642042493,
+    "fetchedAt": "2026-12-17T19:39:42.695Z"
   },
   "JPM": {
     "symbol": "JPM",
-    "price": 292.01,
-    "changePct": 0.5509452153851333,
-    "fetchedAt": "2026-12-17T14:12:09.853Z"
+    "price": 300.51,
+    "changePct": 2.9108592171500978,
+    "fetchedAt": "2026-12-17T19:39:42.732Z"
   },
   "AMP": {
     "symbol": "AMP",
-    "price": 455.33,
-    "changePct": 0.019769791758187986,
-    "fetchedAt": "2026-12-17T14:12:10.022Z"
+    "price": 465.11,
+    "changePct": 2.1478927371357104,
+    "fetchedAt": "2026-12-17T19:39:42.819Z"
   },
   "LPLA": {
     "symbol": "LPLA",
-    "price": 235.73,
-    "changePct": -1.779166666666671,
-    "fetchedAt": "2026-12-17T14:12:10.019Z"
+    "price": 246.06,
+    "changePct": 4.382132100284229,
+    "fetchedAt": "2026-12-17T19:39:42.821Z"
   },
   "NVDA": {
     "symbol": "NVDA",
-    "price": 123.28,
-    "changePct": 3.4054688810602265,
-    "fetchedAt": "2026-12-17T14:12:10.110Z"
+    "price": 137.495,
+    "changePct": 11.530661907852046,
+    "fetchedAt": "2026-12-17T19:39:43.080Z"
   },
   "MSFT": {
     "symbol": "MSFT",
-    "price": 422.29,
-    "changePct": 0.002368096997264315,
-    "fetchedAt": "2026-12-17T14:12:10.121Z"
+    "price": 439.26,
+    "changePct": 4.01856544081081,
+    "fetchedAt": "2026-12-17T19:39:42.962Z"
   }
 }
