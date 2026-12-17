@@ -5,7 +5,7 @@
   <link href="https://pnelsonftp.github.io/RIA-AI-Drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/RIA-AI-Drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/RIA-AI-Drudge/</id>
-  <updated>2026-12-16T18:50:07.969Z</updated>
+  <updated>2026-12-17T00:51:24.764Z</updated>
   <entry>
     <title>Nevis stays on its meteoric ascent with Molly Weiss 'whoa' hire that reframes the Schwab- and Sequoia-backed 'app' as an artificial intelligence 'disruptor'</title>
     <link href="https://riabiz.com/a/2026/12/16/nevis-stays-on-its-meteoric-ascent-with-molly-weiss-whoa-hire-that-reframes-the-schwab-and-sequoia-backed-app-as-an-artificial-intelligence-disruptor"/>
@@ -14,6 +14,15 @@
     <author><name>RIABiz</name></author>
     <category term="INDUSTRY NEWS"/>
     <summary>CEO Mark Swan convinced Schwab, United Capital and Focus Financial that Nevis is capable of solving previously unsolvable problems, but he needed a platform whisperer to build trust with legacy providers – that's where the Envestnet legend comes in.</summary>
+  </entry>
+  <entry>
+    <title>FINRA Finds Consumers Remain Wary of Using AI for Finances</title>
+    <link href="https://www.wealthmanagement.com/artificial-intelligence/consumers-remain-wary-of-using-ai-for-finances"/>
+    <id>https://www.wealthmanagement.com/artificial-intelligence/consumers-remain-wary-of-using-ai-for-finances</id>
+    <updated>2026-12-16T19:19:17.000Z</updated>
+    <author><name>WealthManagement.com</name></author>
+    <category term="REGULATION"/>
+    <summary>A new FINRA Foundation survey finds that many Americans hesitate to trust AI with money matters, though interest in using it to spot scams and manage budgets wisely is growing.</summary>
   </entry>
   <entry>
     <title>When AI makes the first mistake, advisors shouldn’t make the second</title>
@@ -43,22 +52,22 @@
     <summary>See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation. — Also covered by: Google DeepMind Blog</summary>
   </entry>
   <entry>
-    <title>RIA cybersecurity playbook changed overnight with AI, Farther CTO says</title>
-    <link href="https://www.investmentnews.com/goria/practice-management/ria-cybersecurity-playbook-changed-overnight-with-ai-farther-cto-says/269515"/>
-    <id>https://www.investmentnews.com/goria/practice-management/ria-cybersecurity-playbook-changed-overnight-with-ai-farther-cto-says/269515</id>
-    <updated>2026-12-16T13:56:10.000Z</updated>
+    <title>Fintech bytes: FINNY secures spot on Schwab's RIA provider list, adds daily data feed</title>
+    <link href="https://www.investmentnews.com/fintech/fintech-bytes-finny-secures-spot-on-schwabs-ria-provider-list-adds-daily-data-feed/269530"/>
+    <id>https://www.investmentnews.com/fintech/fintech-bytes-finny-secures-spot-on-schwabs-ria-provider-list-adds-daily-data-feed/269530</id>
+    <updated>2026-12-16T21:40:18.000Z</updated>
     <author><name>InvestmentNews</name></author>
     <category term="ADVISOR TECH"/>
-    <summary>Brad Genser says post-quantum encryption and automated defenses now matter more than SOC 2 checklists for wealth firms.</summary>
+    <summary>The AI prospecting tool adds a daily Schwab data feed, while Aidentified links to Claude and Amplify ties AI research to trading</summary>
   </entry>
   <entry>
-    <title>EXCLUSIVE: OpenAI faces resistance from banks in bid for additional credit, sources say</title>
-    <link href="https://www.reuters.com/world/openai-faces-resistance-banks-bid-additional-credit-sources-say-2026-12-16"/>
-    <id>https://www.reuters.com/world/openai-faces-resistance-banks-bid-additional-credit-sources-say-2026-12-16</id>
-    <updated>2026-12-16T18:17:37.000Z</updated>
-    <author><name>Reuters AI (GN)</name></author>
+    <title>Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive</title>
+    <link href="https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive"/>
+    <id>https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive</id>
+    <updated>2026-12-17T00:21:58.000Z</updated>
+    <author><name>TechCrunch AI</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>EXCLUSIVE: OpenAI faces resistance from banks in bid for additional credit, sources say Reuters</summary>
+    <summary>Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.</summary>
   </entry>
   <entry>
     <title>New Research Finds Few Americans Use AI for Financial Information</title>
@@ -68,15 +77,6 @@
     <author><name>GN: FINRA AI</name></author>
     <category term="REGULATION"/>
     <summary>New Research Finds Few Americans Use AI for Financial Information 01net</summary>
-  </entry>
-  <entry>
-    <title>Planner Intelligence: Why I'm Not Threatened by AI</title>
-    <link href="https://www.wealthmanagement.com/artificial-intelligence/planner-intelligence-why-i-m-not-threatened-by-ai"/>
-    <id>https://www.wealthmanagement.com/artificial-intelligence/planner-intelligence-why-i-m-not-threatened-by-ai</id>
-    <updated>2026-12-16T16:21:50.000Z</updated>
-    <author><name>WealthManagement.com</name></author>
-    <category term="WEALTHTECH"/>
-    <summary>We reject AI because we want advice from someone who’s walked in our shoes, not something that has no feet.</summary>
   </entry>
   <entry>
     <title>Direxion Sets Sights on Pre-IPO ETFs Linked to OpenAI, Blue Origin, Others</title>
@@ -97,67 +97,66 @@
     <summary>A recent surge of regulatory and congressional scrutiny has made consumer AI agents an immediate compliance priority for financial institutions. Consumer AI agents are AI systems that individuals can authorize to access their financial accounts and act on their behalf. These agents can, for example, pay bills, analyze </summary>
   </entry>
   <entry>
-    <title>Ramp raises $3bn at $78bn valuation</title>
-    <link href="https://www.finextra.com/newsarticle/48908/ramp-raises-3bn-at-78bn-valuation"/>
-    <id>https://www.finextra.com/newsarticle/48908/ramp-raises-3bn-at-78bn-valuation</id>
-    <updated>2026-12-16T16:04:00.000Z</updated>
+    <title>Building the agentic future: A blueprint for European banking institutions</title>
+    <link href="https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions"/>
+    <id>https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions</id>
+    <updated>2026-12-17T00:51:14.248Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
-    <summary>Expense management behemoth Ramp has closed its third major raise in a matter of months, securing $3 billion in a primary financing round at a $78 billion valuation.</summary>
+    <summary>How are European FIs moving agentic AI from experimentation to scalable, business-ready adoption?</summary>
   </entry>
   <entry>
-    <title>Google Agrees to Restrict AI for Children in $1 Billion FTC Settlement</title>
-    <link href="https://www.wsj.com/tech/ai/google-agrees-to-restrict-ai-for-children-in-1-billion-ftc-settlement-d8d1ff92?mod=rss_Technology"/>
-    <id>https://www.wsj.com/tech/ai/google-agrees-to-restrict-ai-for-children-in-1-billion-ftc-settlement-d8d1ff92?mod=rss_Technology</id>
-    <updated>2026-12-16T18:33:00.000Z</updated>
-    <author><name>WSJ Tech</name></author>
+    <title>Anthropic Seeks $17 Billion For Nvidia Chips: Sources</title>
+    <link href="https://www.bloomberg.com/news/videos/2026-12-17/anthropic-seeks-17-billion-for-nvidia-chips-sources-video"/>
+    <id>https://www.bloomberg.com/news/videos/2026-12-17/anthropic-seeks-17-billion-for-nvidia-chips-sources-video</id>
+    <updated>2026-12-17T00:35:44.000Z</updated>
+    <author><name>Bloomberg Tech</name></author>
     <category term="AI MARKETS"/>
-    <summary>Tech giant said it will let schools and parents use a version of Google Search without AI overviews or AI mode.</summary>
+    <summary>Anthropic is in talks with lenders to raise about $17 billion to buy chips from Nvidia, the first such deal out of a $500 billion partnership Jensen Huang’s firm announced earlier this year. Apollo, Blackstone and Goldman Sachs are in discussions to arrange the chip deal, according to people familiar with the matter. B</summary>
   </entry>
   <entry>
-    <title>Crypto issuer 21shares launches OpenAI Synthetic ETP ahead of potential IPO</title>
-    <link href="https://www.investmentweek.co.uk/news/4540498/crypto-issuer-21shares-launches-openai-synthetic-etp-ahead-potential-ipo"/>
-    <id>https://www.investmentweek.co.uk/news/4540498/crypto-issuer-21shares-launches-openai-synthetic-etp-ahead-potential-ipo</id>
-    <updated>2026-12-15T14:46:59.000Z</updated>
-    <author><name>Investment Week</name></author>
+    <title>Cybersecurity Lawsuit Targets Athene, Claims on Other Firms Continue to Mount</title>
+    <link href="https://www.plansponsor.com/cybersecurity-lawsuit-targets-athene-claims-on-other-firms-continue-to-mount"/>
+    <id>https://www.plansponsor.com/cybersecurity-lawsuit-targets-athene-claims-on-other-firms-continue-to-mount</id>
+    <updated>2026-12-16T23:14:12.000Z</updated>
+    <author><name>PlanSponsor AI</name></author>
     <category term="INSTITUTIONAL"/>
-    <summary>Cryptocurrency exchange-traded product issuer 21shares has launched an ETP providing European investors with synthetic exposure to OpenAI ahead of a potential IPO.</summary>
+    <summary>A wave of security breaches, some possibly involving artificial intelligence, has disrupted services, exposed customer information and prompted lawsuits against multiple industry firms.</summary>
   </entry>
   <entry>
-    <title>Cut Compliance Rework as AI and Cybersecurity Rules Change</title>
-    <link href="https://emerj.com/cut-compliance-rework-as-ai-and-cybersecurity-rules-change"/>
-    <id>https://emerj.com/cut-compliance-rework-as-ai-and-cybersecurity-rules-change</id>
-    <updated>2026-12-16T11:00:00.000Z</updated>
-    <author><name>Emerj AI Research</name></author>
-    <category term="RESEARCH"/>
-    <summary>This article is sponsored by Hyperproof and was written, edited, and published in alignment with our Emerj sponsored content guidelines. Learn more about our thought leadership and content creation services on our Emerj Media Services page. When a cybersecurity or AI rule changes, compliance teams must identify which c</summary>
+    <title>Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1</title>
+    <link href="https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1"/>
+    <id>https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1</id>
+    <updated>2026-12-16T20:03:38.000Z</updated>
+    <author><name>Google DeepMind Blog</name></author>
+    <category term="LABS &amp; MODELS"/>
   </entry>
   <entry>
-    <title>Beacon Pointe Partners with TIFIN @Work to Launch AI-Powered Workplace Wealth Platform</title>
-    <link href="https://ffnews.com/news/beacon-pointe-advisors-and-tifin-work-announce-strategic-partnership-to-deliver--7236b0a5"/>
-    <id>https://ffnews.com/news/beacon-pointe-advisors-and-tifin-work-announce-strategic-partnership-to-deliver--7236b0a5</id>
-    <updated>2026-12-10T19:00:22.000Z</updated>
-    <author><name>GN: wealth AI vendors</name></author>
+    <title>Wealthbox Brings Client Intelligence into ChatGPT</title>
+    <link href="https://www.wealthbox.com/wealthbox-brings-client-intelligence-into-chatgpt"/>
+    <id>https://www.wealthbox.com/wealthbox-brings-client-intelligence-into-chatgpt</id>
+    <updated>2026-12-16T17:05:51.000Z</updated>
+    <author><name>Wealthbox (vendor)</name></author>
     <category term="VENDOR WATCH"/>
-    <summary>Beacon Pointe Partners with TIFIN @Work to Launch AI-Powered Workplace Wealth Platform FF News</summary>
+    <summary>Today we’re excited to introduce a new Wealthbox ChatGPT plugin that gives financial advisors, enterprise RIA firms, and broker-dealers access to rich client context and advisor-specific skills directly within ChatGPT. The post Wealthbox Brings Client Intelligence into ChatGPT first appeared on Wealthbox CRM .</summary>
   </entry>
   <entry>
-    <title>Model portfolio, Claude combo claws back advisor time: Invesco</title>
-    <link href="https://www.investmentnews.com/goria/practice-management/model-portfolio-claude-combo-claws-back-advisor-time-invesco/269509"/>
-    <id>https://www.investmentnews.com/goria/practice-management/model-portfolio-claude-combo-claws-back-advisor-time-invesco/269509</id>
-    <updated>2026-12-15T22:40:07.000Z</updated>
+    <title>RIA cybersecurity playbook changed overnight with AI, Farther CTO says</title>
+    <link href="https://www.investmentnews.com/goria/practice-management/ria-cybersecurity-playbook-changed-overnight-with-ai-farther-cto-says/269515"/>
+    <id>https://www.investmentnews.com/goria/practice-management/ria-cybersecurity-playbook-changed-overnight-with-ai-farther-cto-says/269515</id>
+    <updated>2026-12-16T13:56:10.000Z</updated>
     <author><name>InvestmentNews</name></author>
     <category term="ADVISOR TECH"/>
-    <summary>“This AI phenomenon is helping advisors put time back in their day,” said Karl Desmond of Invesco.</summary>
+    <summary>Brad Genser says post-quantum encryption and automated defenses now matter more than SOC 2 checklists for wealth firms.</summary>
   </entry>
   <entry>
-    <title>AI Meeting Management Is Only as Good as Your Data with Arnulf Hsu of GRworks</title>
-    <link href="https://wealthtechtoday.com/2026/12/15/ai-note-taker-financial-advisors-grworks"/>
-    <id>https://wealthtechtoday.com/2026/12/15/ai-note-taker-financial-advisors-grworks</id>
-    <updated>2026-12-15T13:26:51.000Z</updated>
-    <author><name>WealthTech Today</name></author>
-    <category term="ADVISOR TECH"/>
-    <summary>The post AI Meeting Management Is Only as Good as Your Data with Arnulf Hsu of GRworks appeared first on and was written by Craig Iskowitz . AI note takers for financial advisors only work when client data matches across the CRM, custodian and calendar. Arnulf Hsu, founder and CEO of GRworks (formerly GReminders), expl</summary>
+    <title>EXCLUSIVE: OpenAI faces resistance from banks in bid for additional credit, sources say</title>
+    <link href="https://www.reuters.com/world/openai-faces-resistance-banks-bid-additional-credit-sources-say-2026-12-16"/>
+    <id>https://www.reuters.com/world/openai-faces-resistance-banks-bid-additional-credit-sources-say-2026-12-16</id>
+    <updated>2026-12-16T23:00:45.000Z</updated>
+    <author><name>Reuters AI (GN)</name></author>
+    <category term="INDUSTRY NEWS"/>
+    <summary>EXCLUSIVE: OpenAI faces resistance from banks in bid for additional credit, sources say Reuters</summary>
   </entry>
   <entry>
     <title>Modernizing enterprise infrastructure for AI</title>
@@ -169,49 +168,31 @@
     <summary>For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named h</summary>
   </entry>
   <entry>
-    <title>Making data security an advantage in the AI era</title>
-    <link href="https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era"/>
-    <id>https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era</id>
-    <updated>2026-12-16T13:00:00.000Z</updated>
-    <author><name>MIT Tech Review AI</name></author>
-    <category term="INDUSTRY NEWS"/>
-    <summary>From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data access</summary>
-  </entry>
-  <entry>
-    <title>SEC Hosts Examinations Summit With CFTC, FINRA and NFA</title>
-    <link href="https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa"/>
-    <id>https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa</id>
-    <updated>2026-12-15T18:00:14.000Z</updated>
-    <author><name>SEC Press</name></author>
-    <category term="REGULATION"/>
-    <summary>As part of ongoing harmonization efforts, today senior officials from the Securities and Exchange Commission (SEC) and the Commodity Futures Trading Commission (CFTC) participated in a summit with officials from the Financial Industry Regulatory…</summary>
-  </entry>
-  <entry>
     <title>Top Fed official warns of threat to financial stability from AI boom</title>
     <link href="https://www.ft.com/content/23ab4256-96d2-4321-b0ef-de661412e14e?syn-25a6b1a6=1"/>
     <id>https://www.ft.com/content/23ab4256-96d2-4321-b0ef-de661412e14e?syn-25a6b1a6=1</id>
-    <updated>2026-12-16T16:29:09.000Z</updated>
+    <updated>2026-12-16T21:01:39.000Z</updated>
     <author><name>FT Artificial Intelligence</name></author>
     <category term="REGULATION"/>
-    <summary>Michelle Bowman, vice-chair for supervision, warns equities could tumble if returns on tech investments fall short</summary>
+    <summary>Vice-chair for supervision highlights concerns over increasingly opaque financing underpinning data centre build-out</summary>
   </entry>
   <entry>
     <title>Advisor AI Advances Responsible AI Innovation to Help Rebuild Trust Across Higher Education</title>
-    <link href="https://www.streetinsider.com/Business+Wire/Advisor+AI+Advances+Responsible+AI+Innovation+to+Help+Rebuild+Trust+Across+Higher+Education/27483554.html"/>
-    <id>https://www.streetinsider.com/Business+Wire/Advisor+AI+Advances+Responsible+AI+Innovation+to+Help+Rebuild+Trust+Across+Higher+Education/27483554.html</id>
-    <updated>2026-12-16T16:12:27.000Z</updated>
+    <link href="https://www.01net.it/advisor-ai-advances-responsible-ai-innovation-to-help-rebuild-trust-across-higher-education"/>
+    <id>https://www.01net.it/advisor-ai-advances-responsible-ai-innovation-to-help-rebuild-trust-across-higher-education</id>
+    <updated>2026-12-16T19:10:00.000Z</updated>
     <author><name>GN: wealthtech AI</name></author>
     <category term="WEALTHTECH"/>
-    <summary>Advisor AI Advances Responsible AI Innovation to Help Rebuild Trust Across Higher Education StreetInsider</summary>
+    <summary>Advisor AI Advances Responsible AI Innovation to Help Rebuild Trust Across Higher Education 01net</summary>
   </entry>
   <entry>
-    <title>What AI really changed for advisors in 2026</title>
-    <link href="https://www.financial-planning.com/news/what-ai-really-changed-for-advisors-in-2026"/>
-    <id>https://www.financial-planning.com/news/what-ai-really-changed-for-advisors-in-2026</id>
-    <updated>2026-12-16T16:12:00.000Z</updated>
-    <author><name>Financial Planning</name></author>
-    <category term="PRACTICE &amp; RIA"/>
-    <summary>Many advisors embraced AI this year — and ran into its limits. From FOMO to falling token prices, see our top stories on what changed.</summary>
+    <title>Planner Intelligence: Why I'm Not Threatened by AI</title>
+    <link href="https://www.wealthmanagement.com/artificial-intelligence/planner-intelligence-why-i-m-not-threatened-by-ai"/>
+    <id>https://www.wealthmanagement.com/artificial-intelligence/planner-intelligence-why-i-m-not-threatened-by-ai</id>
+    <updated>2026-12-16T16:21:50.000Z</updated>
+    <author><name>WealthManagement.com</name></author>
+    <category term="WEALTHTECH"/>
+    <summary>We reject AI because we want advice from someone who’s walked in our shoes, not something that has no feet.</summary>
   </entry>
   <entry>
     <title>California bill could put auditors inside OpenAI, Anthropic and add a kill switch</title>
@@ -223,40 +204,58 @@
     <summary>California lawmakers introduced a bill that would embed independent auditors inside major AI companies. The post California bill could put auditors inside OpenAI, Anthropic and add a kill switch appeared first on Compliance Week .</summary>
   </entry>
   <entry>
-    <title>Zeidler Group adds Australia to AI compliance tool</title>
-    <link href="https://fintech.global/2026/12/16/zeidler-group-adds-australia-to-ai-compliance-tool"/>
-    <id>https://fintech.global/2026/12/16/zeidler-group-adds-australia-to-ai-compliance-tool</id>
-    <updated>2026-12-16T14:41:46.000Z</updated>
-    <author><name>FinTech Global</name></author>
+    <title>The DOJ speaks on artificial intelligence: A new chapter in corporate compliance</title>
+    <link href="https://www.complianceweek.com/artificial-intelligence/the-doj-speaks-on-artificial-intelligence-a-new-chapter-in-corporate-compliance"/>
+    <id>https://www.complianceweek.com/artificial-intelligence/the-doj-speaks-on-artificial-intelligence-a-new-chapter-in-corporate-compliance</id>
+    <updated>2026-12-16T04:41:19.000Z</updated>
+    <author><name>Compliance Week</name></author>
     <category term="COMPLIANCE"/>
-    <summary>Zeidler Group, a technology-driven law firm specialising in regulatory solutions for the investment funds sector, has upgraded its AI-powered Marketing Material Review Tool (MMR-Tool). Australia is now a supported jurisdiction, and the tool’s audio and video review functions now cover the United Kingdom. With the Austr</summary>
-  </entry>
-  <entry>
-    <title>Building the agentic future: A blueprint for European banking institutions</title>
-    <link href="https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions"/>
-    <id>https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions</id>
-    <updated>2026-12-16T18:49:34.641Z</updated>
-    <author><name>Finextra AI</name></author>
-    <category term="BANKING &amp; FINTECH"/>
-    <summary>How are European FIs moving agentic AI from experimentation to scalable, business-ready adoption?</summary>
+    <summary>The DOJ’s new AI Memo shows how prosecutors will evaluate corporate AI governance, from delegated authority to board oversight. Companies can hand tasks to AI, but they can’t hand off accountability for compliance. The post The DOJ speaks on artificial intelligence: A new chapter in corporate compliance appeared first </summary>
   </entry>
   <entry>
     <title>Core banking systems: Why modernisation will underpin innovation in 2027</title>
     <link href="https://www.finextra.com/event-info/654/core-banking-systems-why-modernisation-will-underpin-innovation-in-2027"/>
     <id>https://www.finextra.com/event-info/654/core-banking-systems-why-modernisation-will-underpin-innovation-in-2027</id>
-    <updated>2026-12-16T18:49:34.641Z</updated>
+    <updated>2026-12-17T00:51:14.248Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>How should banks modernise their core banking systems in 2027?</summary>
   </entry>
   <entry>
-    <title>Google Rolls Out New Gemini Cybersecurity Model to Select Cyber Partners</title>
-    <link href="https://www.wsj.com/tech/ai/google-rolls-out-new-gemini-cybersecurity-model-to-select-cyber-partners-1b5d6353?mod=rss_Technology"/>
-    <id>https://www.wsj.com/tech/ai/google-rolls-out-new-gemini-cybersecurity-model-to-select-cyber-partners-1b5d6353?mod=rss_Technology</id>
-    <updated>2026-12-16T17:39:00.000Z</updated>
-    <author><name>WSJ Tech</name></author>
+    <title>Who controls payment initiation? The battle for the future of payments</title>
+    <link href="https://www.finextra.com/event-info/648/who-controls-payment-initiation-the-battle-for-the-future-of-payments"/>
+    <id>https://www.finextra.com/event-info/648/who-controls-payment-initiation-the-battle-for-the-future-of-payments</id>
+    <updated>2026-12-17T00:51:14.248Z</updated>
+    <author><name>Finextra AI</name></author>
+    <category term="BANKING &amp; FINTECH"/>
+    <summary>How can the Nordics balance open competition and global interoperability with strategic autonomy, resilience and the development of strong regional payment infrastructure?</summary>
+  </entry>
+  <entry>
+    <title>How the AI Trade Became the ANT Trade</title>
+    <link href="https://www.bloomberg.com/news/newsletters/2026-12-16/how-the-ai-trade-became-the-ant-trade"/>
+    <id>https://www.bloomberg.com/news/newsletters/2026-12-16/how-the-ai-trade-became-the-ant-trade</id>
+    <updated>2026-12-16T21:13:28.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
     <category term="AI MARKETS"/>
-    <summary>Gemini Titanium, which is being released only to partners who meet heightened review standards, outperforms other frontier AI models on a range of cybersecurity benchmarks, the company said.</summary>
+    <summary>What Wall Street thinks about the first pure play frontier AI stock.</summary>
+  </entry>
+  <entry>
+    <title>Chinese researcher uses OpenAI’s new model to find cracks in encryption</title>
+    <link href="https://www.ft.com/content/aa0e90d2-8ab7-462c-8989-cec716f91d23?syn-25a6b1a6=1"/>
+    <id>https://www.ft.com/content/aa0e90d2-8ab7-462c-8989-cec716f91d23?syn-25a6b1a6=1</id>
+    <updated>2026-12-16T20:25:34.000Z</updated>
+    <author><name>FT Artificial Intelligence</name></author>
+    <category term="AI MARKETS"/>
+    <summary>Scientist says he used AI to find a theoretical way to attack elliptic curve encryption that underpins modern digital systems</summary>
+  </entry>
+  <entry>
+    <title>Crypto issuer 21shares launches OpenAI Synthetic ETP ahead of potential IPO</title>
+    <link href="https://www.investmentweek.co.uk/news/4540498/crypto-issuer-21shares-launches-openai-synthetic-etp-ahead-potential-ipo"/>
+    <id>https://www.investmentweek.co.uk/news/4540498/crypto-issuer-21shares-launches-openai-synthetic-etp-ahead-potential-ipo</id>
+    <updated>2026-12-15T14:46:59.000Z</updated>
+    <author><name>Investment Week</name></author>
+    <category term="INSTITUTIONAL"/>
+    <summary>Cryptocurrency exchange-traded product issuer 21shares has launched an ETP providing European investors with synthetic exposure to OpenAI ahead of a potential IPO.</summary>
   </entry>
   <entry>
     <title>AIC's Nick Britton: Wealth managers weigh AI's productivity promise against threat to jobs</title>
@@ -268,12 +267,12 @@
     <summary>Wealth managers are unsure whether AI will take their jobs or supercharge their productivity, according to research we conducted with Research in Finance.</summary>
   </entry>
   <entry>
-    <title>Asset managers revamp their websites to lure AI agents</title>
-    <link href="https://www.ft.com/content/f2fb16c9-1f39-48ca-966e-923d6db479e1?syn-25a6b1a6=1"/>
-    <id>https://www.ft.com/content/f2fb16c9-1f39-48ca-966e-923d6db479e1?syn-25a6b1a6=1</id>
-    <updated>2026-12-07T05:00:14.000Z</updated>
-    <author><name>FT Asset Management</name></author>
-    <category term="INSTITUTIONAL"/>
-    <summary>Fund groups including BlackRock and Vanguard seek to draw traffic as consumers turn to new technology for financial advice</summary>
+    <title>Google Debuts Gemini Model to Counter AI-Powered Cyberattacks</title>
+    <link href="https://www.pymnts.com/news/artificial-intelligence/2026/google-debuts-gemini-model-to-counter-ai-powered-cyberattacks"/>
+    <id>https://www.pymnts.com/news/artificial-intelligence/2026/google-debuts-gemini-model-to-counter-ai-powered-cyberattacks</id>
+    <updated>2026-12-16T21:55:20.000Z</updated>
+    <author><name>PYMNTS AI</name></author>
+    <category term="LABS &amp; MODELS"/>
+    <summary>Google has introduced Gemini Titanium, an artificial intelligence designed to defend against AI-powered cyberattacks. “As attackers begin using agents to automate cyberattacks, standard defense is no longer enough,” the tech giant wrote in its announcement Wednesday (Dec. 16). “Titanium is built to go beyond what gener</summary>
   </entry>
 </feed>
