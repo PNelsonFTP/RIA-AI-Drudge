@@ -5,7 +5,7 @@
   <link href="https://pnelsonftp.github.io/RIA-AI-Drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/RIA-AI-Drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/RIA-AI-Drudge/</id>
-  <updated>2026-12-18T17:38:10.163Z</updated>
+  <updated>2026-12-18T21:50:16.748Z</updated>
   <entry>
     <title>Nevis stays on its meteoric ascent with Molly Weiss 'whoa' hire that reframes the Schwab- and Sequoia-backed 'app' as an artificial intelligence 'disruptor'</title>
     <link href="https://riabiz.com/a/2026/12/16/nevis-stays-on-its-meteoric-ascent-with-molly-weiss-whoa-hire-that-reframes-the-schwab-and-sequoia-backed-app-as-an-artificial-intelligence-disruptor"/>
@@ -13,7 +13,7 @@
     <updated>2026-12-16T17:21:45.000Z</updated>
     <author><name>RIABiz</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>CEO Mark Swan convinced Schwab, United Capital and Focus Financial that Nevis is capable of solving previously unsolvable problems, but he needed a platform whisperer to build trust with legacy providers – that's where the Envestnet legend comes in. — Also covered by: GN: RIA AI</summary>
+    <summary>CEO Mark Swan convinced Schwab, United Capital and Focus Financial that Nevis is capable of solving previously unsolvable problems, but he needed a platform whisperer to build trust with legacy providers – that's where the Envestnet legend comes in.</summary>
   </entry>
   <entry>
     <title>Anthropic wants to solve biology. It needs scientists’ help.</title>
@@ -34,15 +34,6 @@
     <summary>Wealthbox. (2026, December 16). Wealthbox brings client intelligence into ChatGPT. PR Newswire. https://www.prnewswire.com/news-releases/wealthbox-brings-client-intelligence-into-chatgpt-302969524.html Wealthbox announced a new ChatGPT plugin that gives financial advisors, enterprise RIA firms, and broker-dealers acces — Also covered by: Wealthbox (vendor)</summary>
   </entry>
   <entry>
-    <title>Advancing frontier cyber defense with Gemini Titanium</title>
-    <link href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense"/>
-    <id>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense</id>
-    <updated>2026-12-16T16:00:00.000Z</updated>
-    <author><name>Google AI Blog</name></author>
-    <category term="LABS &amp; MODELS"/>
-    <summary>Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense. — Also covered by: Google DeepMind Blog</summary>
-  </entry>
-  <entry>
     <title>People moves: UBS taps DiMuria for East, Nevis adds Envestnet vet</title>
     <link href="https://www.investmentnews.com/fintech/people-moves-ubs-taps-dimuria-for-east-nevis-adds-envestnet-vet/269560"/>
     <id>https://www.investmentnews.com/fintech/people-moves-ubs-taps-dimuria-for-east-nevis-adds-envestnet-vet/269560</id>
@@ -52,13 +43,13 @@
     <summary>XYPN has also hired an ex-SEC policy specialist while Trusted Advisor Search adds a recruiting veteran amid wealthtech and wirehouse leadership changes</summary>
   </entry>
   <entry>
-    <title>OpenAI adds live video chat to ChatGPT</title>
-    <link href="https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt"/>
-    <id>https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt</id>
-    <updated>2026-12-18T16:00:00.000Z</updated>
+    <title>Anthropic wants to pace AI development. Wall Street is betting on acceleration.</title>
+    <link href="https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration"/>
+    <id>https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration</id>
+    <updated>2026-12-18T20:48:26.000Z</updated>
     <author><name>TechCrunch AI</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.</summary>
+    <summary>Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.</summary>
   </entry>
   <entry>
     <title>FINRA’s 2027 Annual Regulatory Oversight Report: Key Updates on AI, Extended Hours Trading and Third-Party Risk</title>
@@ -68,6 +59,24 @@
     <author><name>GN: FINRA AI</name></author>
     <category term="REGULATION"/>
     <summary>FINRA’s 2027 Annual Regulatory Oversight Report: Key Updates on AI, Extended Hours Trading and Third-Party Risk JD Supra</summary>
+  </entry>
+  <entry>
+    <title>Next-Best-Action Tech Grows Up: Inside WealthStream's Advice Intelligence Platform</title>
+    <link href="https://www.wealthmanagement.com/artificial-intelligence/wealthstream-debuts-ai-advice-platform-for-advisors"/>
+    <id>https://www.wealthmanagement.com/artificial-intelligence/wealthstream-debuts-ai-advice-platform-for-advisors</id>
+    <updated>2026-12-18T21:18:57.000Z</updated>
+    <author><name>WealthManagement.com</name></author>
+    <category term="WEALTHTECH"/>
+    <summary>Dan Daum's fintech startup assists advisors with AI-driven recommendations across planning scenarios, pairing specialized agents with human oversight to boost consistency, speed up advice delivery and train new advisors.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic to Join QQQ, Other Index Funds on Monday</title>
+    <link href="https://www.advisorhub.com/anthropic-to-join-qqq-other-index-funds-on-monday"/>
+    <id>https://www.advisorhub.com/anthropic-to-join-qqq-other-index-funds-on-monday</id>
+    <updated>2026-12-18T19:15:14.000Z</updated>
+    <author><name>AdvisorHub</name></author>
+    <category term="PRACTICE &amp; RIA"/>
+    <summary>Index investors will have a little bit more exposure to the Claude chatbot maker by the end of the year. The post Anthropic to Join QQQ, Other Index Funds on Monday appeared first on AdvisorHub .</summary>
   </entry>
   <entry>
     <title>New York DFS Seeks Industry Input on Consumer-Facing Agentic AI, Signaling Potentially Greater Regulatory Scrutiny of AI-Driven Financial Services</title>
@@ -82,19 +91,19 @@
     <title>Turning intelligence into action: AI-driven fraud prevention in the age of agentic commerce</title>
     <link href="https://www.finextra.com/event-info/653/turning-intelligence-into-action-ai-driven-fraud-prevention-in-the-age-of-agentic-commerce"/>
     <id>https://www.finextra.com/event-info/653/turning-intelligence-into-action-ai-driven-fraud-prevention-in-the-age-of-agentic-commerce</id>
-    <updated>2026-12-18T17:37:56.558Z</updated>
+    <updated>2026-12-18T21:50:04.866Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>Can today's fraud prevention foundations secure tomorrow's agentic commerce landscape?</summary>
   </entry>
   <entry>
-    <title>FT People of the Year: Dario and Daniela Amodei</title>
-    <link href="https://www.ft.com/content/879ec638-f7ff-43f3-9409-ca734c639a0a?syn-25a6b1a6=1"/>
-    <id>https://www.ft.com/content/879ec638-f7ff-43f3-9409-ca734c639a0a?syn-25a6b1a6=1</id>
-    <updated>2026-12-18T13:00:10.000Z</updated>
-    <author><name>FT Artificial Intelligence</name></author>
+    <title>Anthropic Surges 13% to Record High as Wall Street Extends Three-Day Rally | Closing Bell</title>
+    <link href="https://www.bloomberg.com/news/videos/2026-12-18/anthropic-surges-13-to-record-high-closing-bell-video"/>
+    <id>https://www.bloomberg.com/news/videos/2026-12-18/anthropic-surges-13-to-record-high-closing-bell-video</id>
+    <updated>2026-12-18T21:42:43.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
     <category term="AI MARKETS"/>
-    <summary>Following the biggest IPO in history, Anthropic’s co-founder siblings are defining the trajectory of AI</summary>
+    <summary>Comprehensive cross-platform coverage of the U.S. market close on Bloomberg Television, Bloomberg Radio, and YouTube with Romaine Bostick, Alexis Christoforous, and Tim Stenovec. (Source: Bloomberg)</summary>
   </entry>
   <entry>
     <title>US retail investors’ exposure to AI stocks grows to more than a third</title>
@@ -124,13 +133,13 @@
     <summary>The use of AI to conduct fraud and scams was cited as the biggest risk associated with the technology as part of a new survey. This finding comes from the ‘AI in Risk and Compliance 2026’ report, which was co-authored by RegTech Analyst and Parker &amp; Lawrence Research. The report examines how AI investment is […] The po</summary>
   </entry>
   <entry>
-    <title>AI Multibagger stock Netweb Technologies shares jump 45% in 2026, create over 400% wealth in 5 years: Still a buy?</title>
-    <link href="https://www.livemint.com/market/stock-market-news/ai-multibagger-stock-netweb-technologies-shares-jump-45-in-2026-create-over-400-wealth-in-5-years-still-a-buy-11797572809863.html"/>
-    <id>https://www.livemint.com/market/stock-market-news/ai-multibagger-stock-netweb-technologies-shares-jump-45-in-2026-create-over-400-wealth-in-5-years-still-a-buy-11797572809863.html</id>
-    <updated>2026-12-18T05:56:41.000Z</updated>
-    <author><name>GN: wealth AI vendors</name></author>
+    <title>What’s New in December: Multi-Gen planning, a firm-wide usage dashboard, AI powered client-onboarding, and more</title>
+    <link href="https://www.justvanilla.com/blog/product-whats-new-in-december-2026"/>
+    <id>https://www.justvanilla.com/blog/product-whats-new-in-december-2026</id>
+    <updated>2026-12-18T19:01:17.000Z</updated>
+    <author><name>Vanilla (vendor)</name></author>
     <category term="VENDOR WATCH"/>
-    <summary>AI Multibagger stock Netweb Technologies shares jump 45% in 2026, create over 400% wealth in 5 years: Still a buy? Livemint</summary>
+    <summary>As 2026 comes to a close, we want to thank the advisors who made estate planning a bigger part of how they serve clients this year. Before we sign off for the holidays, we have a few more updates to share that can help you head into the new year feeling confident in your planning. … Continued</summary>
   </entry>
   <entry>
     <title>Fintech bytes: Feathery's AI agent tackles the RIA portal problem</title>
@@ -151,22 +160,22 @@
     <summary>New FINRA data shows just 22% use AI for financial topics, even as younger investors signal readiness to hand over the wheel to automated trading tools.</summary>
   </entry>
   <entry>
-    <title>Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen</title>
-    <link href="https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option"/>
-    <id>https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option</id>
-    <updated>2026-12-18T16:33:45.000Z</updated>
-    <author><name>Ars Technica AI</name></author>
+    <title>OpenAI adds live video chat to ChatGPT</title>
+    <link href="https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt"/>
+    <id>https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt</id>
+    <updated>2026-12-18T16:00:00.000Z</updated>
+    <author><name>TechCrunch AI</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Gemini Helium outclasses Hydrogen while using fewer tokens.</summary>
+    <summary>This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.</summary>
   </entry>
   <entry>
-    <title>Sharp Tech on Video: Building New Computers, OpenAI’s Skydive and Claude Widgets, Physical World Moats</title>
-    <link href="https://stratechery.com/2026/sharp-tech-on-video-building-new-computers-openais-skydive-and-claude-widgets-physical-world-moats"/>
-    <id>https://stratechery.com/2026/sharp-tech-on-video-building-new-computers-openais-skydive-and-claude-widgets-physical-world-moats</id>
-    <updated>2026-12-18T11:00:00.000Z</updated>
-    <author><name>Stratechery</name></author>
+    <title>New York Fed President Williams says AI-driven inflation likely will require higher interest rates</title>
+    <link href="https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"/>
+    <id>https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html</id>
+    <updated>2026-12-18T19:54:20.000Z</updated>
+    <author><name>CNBC Tech</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Sharp Tech is now available on video, you can watch on YouTube or Spotify.</summary>
+    <summary>Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.</summary>
   </entry>
   <entry>
     <title>The Right AI Vendor Question Is Not About the Model</title>
@@ -178,22 +187,13 @@
     <summary>It is about where the data lives.</summary>
   </entry>
   <entry>
-    <title>The WealthStack Podcast: Is Your Tech Stack Holding Your AI Strategy Back?</title>
-    <link href="https://www.wealthmanagement.com/artificial-intelligence/the-wealthstack-podcast-is-your-tech-stack-holding-your-ai-strategy-back-"/>
-    <id>https://www.wealthmanagement.com/artificial-intelligence/the-wealthstack-podcast-is-your-tech-stack-holding-your-ai-strategy-back-</id>
-    <updated>2026-12-18T14:29:35.000Z</updated>
-    <author><name>WealthManagement.com</name></author>
-    <category term="WEALTHTECH"/>
-    <summary>Advyzon's Dirk Pearson explains how AI is making the wealth management industry rethink the advisor tech stack.</summary>
-  </entry>
-  <entry>
-    <title>Nuclear Stocks Go From AI Winner To Casualty After 90% Plunge</title>
-    <link href="https://www.fa-mag.com/news/nuclear-stocks-go-from-ai-winner-to-casualty-after-90--plunge-89643.html"/>
-    <id>https://www.fa-mag.com/news/nuclear-stocks-go-from-ai-winner-to-casualty-after-90--plunge-89643.html</id>
-    <updated>2026-12-18T08:30:00.000Z</updated>
-    <author><name>FA Magazine</name></author>
-    <category term="PRACTICE &amp; RIA"/>
-    <summary>The nuclear stocks rally came to a halt as the AI spending boom showed signs of faltering.</summary>
+    <title>Live Webinar: How Do You Know What You Don’t Know About AI?</title>
+    <link href="https://www.corporatecomplianceinsights.com/how-do-you-know-what-you-dont-know-about-ai"/>
+    <id>https://www.corporatecomplianceinsights.com/how-do-you-know-what-you-dont-know-about-ai</id>
+    <updated>2026-12-18T03:19:46.000Z</updated>
+    <author><name>Corporate Compliance Insights</name></author>
+    <category term="COMPLIANCE"/>
+    <summary>The post Live Webinar: How Do You Know What You Don’t Know About AI? appeared first on Corporate Compliance Insights .</summary>
   </entry>
   <entry>
     <title>The Augmented Board</title>
@@ -205,19 +205,10 @@
     <summary>In an earlier post , I argued that boards must govern AI more effectively. It offered STAR, four questions for boards to ask every quarter. But questions alone aren’t a governance system. A board can ask all four well in …</summary>
   </entry>
   <entry>
-    <title>AI cyberattacks have quickly become the norm – how they work and what can be done about them</title>
-    <link href="https://www.llrx.com/2026/12/ai-cyberattacks-have-quickly-become-the-norm-how-they-work-and-what-can-be-done-about-them"/>
-    <id>https://www.llrx.com/2026/12/ai-cyberattacks-have-quickly-become-the-norm-how-they-work-and-what-can-be-done-about-them</id>
-    <updated>2026-12-17T19:11:03.000Z</updated>
-    <author><name>LLRX</name></author>
-    <category term="COMPLIANCE"/>
-    <summary>Professor of computer science Ahmed M. Hamza discusses how automated AI attacks have huge implications for computing security, critical national infrastructure and the technological landscape everyone operates in today.</summary>
-  </entry>
-  <entry>
     <title>Building the agentic future: A blueprint for European banking institutions</title>
     <link href="https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions"/>
     <id>https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions</id>
-    <updated>2026-12-18T17:37:56.558Z</updated>
+    <updated>2026-12-18T21:50:04.866Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>How are European FIs moving agentic AI from experimentation to scalable, business-ready adoption?</summary>
@@ -226,28 +217,28 @@
     <title>Core banking systems: Why modernisation will underpin innovation in 2027</title>
     <link href="https://www.finextra.com/event-info/654/core-banking-systems-why-modernisation-will-underpin-innovation-in-2027"/>
     <id>https://www.finextra.com/event-info/654/core-banking-systems-why-modernisation-will-underpin-innovation-in-2027</id>
-    <updated>2026-12-18T17:37:56.558Z</updated>
+    <updated>2026-12-18T21:50:04.866Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>How should banks modernise their core banking systems in 2027?</summary>
   </entry>
   <entry>
-    <title>Games and AI</title>
-    <link href="https://www.thediff.co/archive/games-and-ai"/>
-    <id>https://www.thediff.co/archive/games-and-ai</id>
-    <updated>2026-12-18T16:38:45.000Z</updated>
-    <author><name>The Diff</name></author>
-    <category term="AI MARKETS"/>
-    <summary>Plus! Tactics; Going Upmarket; Clients; Development Cycles; Login Walls</summary>
-  </entry>
-  <entry>
-    <title>US Stocks Extend Gains as Traders Look Past Micron</title>
-    <link href="https://www.bloomberg.com/news/videos/2026-12-18/us-stocks-extend-gains-as-traders-look-past-micron-video"/>
-    <id>https://www.bloomberg.com/news/videos/2026-12-18/us-stocks-extend-gains-as-traders-look-past-micron-video</id>
-    <updated>2026-12-18T16:18:10.000Z</updated>
+    <title>Consumer Sentiment Rises to 10-Month High, Tops Forecast</title>
+    <link href="https://www.bloomberg.com/news/videos/2026-12-18/consumer-sentiment-rises-to-10-month-high-tops-forecast-video"/>
+    <id>https://www.bloomberg.com/news/videos/2026-12-18/consumer-sentiment-rises-to-10-month-high-tops-forecast-video</id>
+    <updated>2026-12-18T20:15:06.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI MARKETS"/>
-    <summary>US stocks pushed higher for a third day as traders looked past Micron Technology Inc.’s underwhelming outlook and cheered the largely positive updates on artificial intelligence projects they’ve been receiving throughout the week. Aoifinn Devitt, Managing Director: Global Wealth at Moneta Group, gives her take on the m</summary>
+    <summary>Bloomberg's Eric Weiner said that the S&amp;P 500 seems to have 'saved its year' in recent days as bounced back after concerns about a potential government shutdown and the future of AI. Weiner said that consumer confidence was strong, as University of Michigan consumer sentiment numbers climbed to a 10-month high in Decem</summary>
+  </entry>
+  <entry>
+    <title>FT People of the Year: Dario and Daniela Amodei</title>
+    <link href="https://www.ft.com/content/879ec638-f7ff-43f3-9409-ca734c639a0a?syn-25a6b1a6=1"/>
+    <id>https://www.ft.com/content/879ec638-f7ff-43f3-9409-ca734c639a0a?syn-25a6b1a6=1</id>
+    <updated>2026-12-18T13:00:10.000Z</updated>
+    <author><name>FT Artificial Intelligence</name></author>
+    <category term="AI MARKETS"/>
+    <summary>Following the biggest IPO in history, Anthropic’s co-founder siblings are defining the trajectory of AI</summary>
   </entry>
   <entry>
     <title>Asset managers revamp their websites to lure AI agents</title>
@@ -259,13 +250,22 @@
     <summary>Fund groups including BlackRock and Vanguard seek to draw traffic as consumers turn to new technology for financial advice</summary>
   </entry>
   <entry>
-    <title>How we built Intelligent UI in ChatGPT</title>
-    <link href="https://openai.com/index/how-we-built-intelligent-ui"/>
-    <id>https://openai.com/index/how-we-built-intelligent-ui</id>
-    <updated>2026-12-18T08:00:00.000Z</updated>
-    <author><name>OpenAI News</name></author>
+    <title>Google’s 2026 year in review: Research breakthroughs for the agentic era</title>
+    <link href="https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review"/>
+    <id>https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review</id>
+    <updated>2026-12-18T16:00:00.000Z</updated>
+    <author><name>Google AI Blog</name></author>
     <category term="LABS &amp; MODELS"/>
-    <summary>Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.</summary>
+    <summary>Look back on a year of progress at Google that transformed how people work, create, and solve problems.</summary>
+  </entry>
+  <entry>
+    <title>Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future</title>
+    <link href="https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being"/>
+    <id>https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being</id>
+    <updated>2026-12-18T20:00:47.000Z</updated>
+    <author><name>Meta AI Blog</name></author>
+    <category term="LABS &amp; MODELS"/>
+    <summary>This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more. Today, the power of personal superintelligence is available to everyone and embedded across our apps and products. </summary>
   </entry>
   <entry>
     <title>How Technology Leaders Can Assess Skills and Build Teams for AI-Enabled Work</title>
