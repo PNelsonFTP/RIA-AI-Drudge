@@ -5,7 +5,7 @@
   <link href="https://pnelsonftp.github.io/RIA-AI-Drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/RIA-AI-Drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/RIA-AI-Drudge/</id>
-  <updated>2026-12-19T07:43:34.238Z</updated>
+  <updated>2026-12-19T13:59:46.418Z</updated>
   <entry>
     <title>Anthropic wants to solve biology. It needs scientists’ help.</title>
     <link href="https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help"/>
@@ -82,7 +82,7 @@
     <title>Turning intelligence into action: AI-driven fraud prevention in the age of agentic commerce</title>
     <link href="https://www.finextra.com/event-info/653/turning-intelligence-into-action-ai-driven-fraud-prevention-in-the-age-of-agentic-commerce"/>
     <id>https://www.finextra.com/event-info/653/turning-intelligence-into-action-ai-driven-fraud-prevention-in-the-age-of-agentic-commerce</id>
-    <updated>2026-12-19T07:43:21.532Z</updated>
+    <updated>2026-12-19T13:59:36.988Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>Can today's fraud prevention foundations secure tomorrow's agentic commerce landscape?</summary>
@@ -208,7 +208,7 @@
     <title>Building the agentic future: A blueprint for European banking institutions</title>
     <link href="https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions"/>
     <id>https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions</id>
-    <updated>2026-12-19T07:43:21.532Z</updated>
+    <updated>2026-12-19T13:59:36.988Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>How are European FIs moving agentic AI from experimentation to scalable, business-ready adoption?</summary>
@@ -217,10 +217,19 @@
     <title>Core banking systems: Why modernisation will underpin innovation in 2027</title>
     <link href="https://www.finextra.com/event-info/654/core-banking-systems-why-modernisation-will-underpin-innovation-in-2027"/>
     <id>https://www.finextra.com/event-info/654/core-banking-systems-why-modernisation-will-underpin-innovation-in-2027</id>
-    <updated>2026-12-19T07:43:21.532Z</updated>
+    <updated>2026-12-19T13:59:36.988Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>How should banks modernise their core banking systems in 2027?</summary>
+  </entry>
+  <entry>
+    <title>Palantir Billionaire Peter Thiel Has 62% of His Portfolio Split Between a Mega-Cap AI Stock and an AI Index Fund</title>
+    <link href="https://www.nasdaq.com/articles/palantir-billionaire-peter-thiel-has-62-his-portfolio-split-between-mega-cap-ai-stock-and"/>
+    <id>https://www.nasdaq.com/articles/palantir-billionaire-peter-thiel-has-62-his-portfolio-split-between-mega-cap-ai-stock-and</id>
+    <updated>2026-12-19T10:17:00.000Z</updated>
+    <author><name>GN: AI capex / ETF</name></author>
+    <category term="AI MARKETS"/>
+    <summary>Palantir Billionaire Peter Thiel Has 62% of His Portfolio Split Between a Mega-Cap AI Stock and an AI Index Fund Nasdaq</summary>
   </entry>
   <entry>
     <title>‘The truth is too ominous for our brains’: Simon Rich on his OpenAI movie Artificial</title>
@@ -230,15 +239,6 @@
     <author><name>FT Artificial Intelligence</name></author>
     <category term="AI MARKETS"/>
     <summary>What makes the American comedy writer well-placed to chart the rise of Sam Altman and our replacement by ‘a new species’?</summary>
-  </entry>
-  <entry>
-    <title>Wall Street Week | Making Cities Investable, Milk Tea Goes Global, AI’s Year in Review</title>
-    <link href="https://www.bloomberg.com/news/videos/2026-12-19/wall-street-week-investable-cities-ai-year-in-review-video"/>
-    <id>https://www.bloomberg.com/news/videos/2026-12-19/wall-street-week-investable-cities-ai-year-in-review-video</id>
-    <updated>2026-12-19T00:12:55.000Z</updated>
-    <author><name>Bloomberg Markets</name></author>
-    <category term="AI MARKETS"/>
-    <summary>This week, after the G20 Summit, questions about America’s reliability are getting harder to ignore. And, Tulsa’s economic comeback shows why rebuilding struggling cities takes more than capital alone. Plus, what does America’s milk tea boom tell us about China’s consumer economy. Later, after another year of massive A</summary>
   </entry>
   <entry>
     <title>Asset managers revamp their websites to lure AI agents</title>
@@ -259,13 +259,13 @@
     <summary>Look back on a year of progress at Google that transformed how people work, create, and solve problems.</summary>
   </entry>
   <entry>
-    <title>Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future</title>
-    <link href="https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being"/>
-    <id>https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being</id>
-    <updated>2026-12-18T20:00:47.000Z</updated>
-    <author><name>Meta AI Blog</name></author>
+    <title>Staying in the loop: Measuring human oversight of agent-mediated AI research</title>
+    <link href="https://openai.com/index/human-oversight-of-ai-research"/>
+    <id>https://openai.com/index/human-oversight-of-ai-research</id>
+    <updated>2026-12-18T11:30:00.000Z</updated>
+    <author><name>OpenAI News</name></author>
     <category term="LABS &amp; MODELS"/>
-    <summary>This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more. Today, the power of personal superintelligence is available to everyone and embedded across our apps and products. </summary>
+    <summary>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</summary>
   </entry>
   <entry>
     <title>What are the biggest AI risks to the financial sector?</title>
