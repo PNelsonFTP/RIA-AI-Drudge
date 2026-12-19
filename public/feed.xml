@@ -5,7 +5,7 @@
   <link href="https://pnelsonftp.github.io/RIA-AI-Drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/RIA-AI-Drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/RIA-AI-Drudge/</id>
-  <updated>2026-12-19T13:59:46.418Z</updated>
+  <updated>2026-12-19T18:13:12.210Z</updated>
   <entry>
     <title>Anthropic wants to solve biology. It needs scientists’ help.</title>
     <link href="https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help"/>
@@ -34,13 +34,13 @@
     <summary>XYPN has also hired an ex-SEC policy specialist while Trusted Advisor Search adds a recruiting veteran amid wealthtech and wirehouse leadership changes</summary>
   </entry>
   <entry>
-    <title>a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse</title>
-    <link href="https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse"/>
-    <id>https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse</id>
-    <updated>2026-12-18T23:43:27.000Z</updated>
-    <author><name>TechCrunch AI</name></author>
+    <title>The security nightmare hiding inside OpenAI's Skydive</title>
+    <link href="https://www.axios.com/2026/12/19/openai-skydive-security-nightmare"/>
+    <id>https://www.axios.com/2026/12/19/openai-skydive-security-nightmare</id>
+    <updated>2026-12-19T15:07:26.000Z</updated>
+    <author><name>Axios AI (GN)</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.</summary>
+    <summary>The security nightmare hiding inside OpenAI's Skydive Axios</summary>
   </entry>
   <entry>
     <title>AI Financial Advice Faces Trust and Adoption Hurdles</title>
@@ -82,19 +82,19 @@
     <title>Turning intelligence into action: AI-driven fraud prevention in the age of agentic commerce</title>
     <link href="https://www.finextra.com/event-info/653/turning-intelligence-into-action-ai-driven-fraud-prevention-in-the-age-of-agentic-commerce"/>
     <id>https://www.finextra.com/event-info/653/turning-intelligence-into-action-ai-driven-fraud-prevention-in-the-age-of-agentic-commerce</id>
-    <updated>2026-12-19T13:59:36.988Z</updated>
+    <updated>2026-12-19T18:13:01.631Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>Can today's fraud prevention foundations secure tomorrow's agentic commerce landscape?</summary>
   </entry>
   <entry>
-    <title>Santa Claude is coming to town. No more checking it twice</title>
-    <link href="https://www.ft.com/content/7b1ee53f-9ab6-4ac1-a88d-46a024da71a3?syn-25a6b1a6=1"/>
-    <id>https://www.ft.com/content/7b1ee53f-9ab6-4ac1-a88d-46a024da71a3?syn-25a6b1a6=1</id>
-    <updated>2026-12-19T05:00:41.000Z</updated>
-    <author><name>FT Artificial Intelligence</name></author>
+    <title>Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-19/crypto-stocks-cap-brutal-year-of-hacks-ai-fears-and-politics"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-19/crypto-stocks-cap-brutal-year-of-hacks-ai-fears-and-politics</id>
+    <updated>2026-12-19T15:00:00.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
     <category term="AI MARKETS"/>
-    <summary>The end of having to fill in online forms is AI’s greatest gift to us</summary>
+    <summary>In early December, crypto stocks sank to the lowest level in years, Bitcoin gave up all of the gains it experienced after the 2024 election and Bitwise Asset Management Chief Investment Officer Matt Hougan’s phone wouldn’t stop ringing.</summary>
   </entry>
   <entry>
     <title>US retail investors’ exposure to AI stocks grows to more than a third</title>
@@ -106,13 +106,13 @@
     <summary>Concentration of holdings adds to fears that slowdown in the sector could hit American consumers and the wider economy</summary>
   </entry>
   <entry>
-    <title>Introducing GPT-Live-1.2 with full-duplex video</title>
-    <link href="https://openai.com/index/introducing-gpt-live-1-2"/>
-    <id>https://openai.com/index/introducing-gpt-live-1-2</id>
-    <updated>2026-12-18T08:00:00.000Z</updated>
-    <author><name>OpenAI News</name></author>
+    <title>Google’s 2026 year in review: Research breakthroughs for the agentic era</title>
+    <link href="https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review"/>
+    <id>https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review</id>
+    <updated>2026-12-18T16:00:00.000Z</updated>
+    <author><name>Google AI Blog</name></author>
     <category term="LABS &amp; MODELS"/>
-    <summary>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</summary>
+    <summary>Look back on a year of progress at Google that transformed how people work, create, and solve problems.</summary>
   </entry>
   <entry>
     <title>How Technology Leaders Can Assess Skills and Build Teams for AI-Enabled Work</title>
@@ -151,22 +151,22 @@
     <summary>New FINRA data shows just 22% use AI for financial topics, even as younger investors signal readiness to hand over the wheel to automated trading tools.</summary>
   </entry>
   <entry>
-    <title>ChatGPT’s Skydive voice control is now on Windows</title>
-    <link href="https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"/>
-    <id>https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control</id>
-    <updated>2026-12-18T23:04:08.000Z</updated>
-    <author><name>The Verge AI</name></author>
+    <title>&quot;AI Chernobyl&quot;: Inside the safety brain drain hitting OpenAI, Anthropic and Google</title>
+    <link href="https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain"/>
+    <id>https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain</id>
+    <updated>2026-12-19T15:05:22.000Z</updated>
+    <author><name>Axios AI (GN)</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pr</summary>
+    <summary>&quot;AI Chernobyl&quot;: Inside the safety brain drain hitting OpenAI, Anthropic and Google Axios</summary>
   </entry>
   <entry>
-    <title>Anthropic wants to pace AI development. Wall Street is betting on acceleration.</title>
-    <link href="https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration"/>
-    <id>https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration</id>
-    <updated>2026-12-18T20:48:26.000Z</updated>
+    <title>a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse</title>
+    <link href="https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse"/>
+    <id>https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse</id>
+    <updated>2026-12-18T23:43:27.000Z</updated>
     <author><name>TechCrunch AI</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.</summary>
+    <summary>Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.</summary>
   </entry>
   <entry>
     <title>FINRA’s 2027 Annual Regulatory Oversight Report: Key Updates on AI, Extended Hours Trading and Third-Party Risk</title>
@@ -208,7 +208,7 @@
     <title>Building the agentic future: A blueprint for European banking institutions</title>
     <link href="https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions"/>
     <id>https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions</id>
-    <updated>2026-12-19T13:59:36.988Z</updated>
+    <updated>2026-12-19T18:13:01.631Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>How are European FIs moving agentic AI from experimentation to scalable, business-ready adoption?</summary>
@@ -217,28 +217,28 @@
     <title>Core banking systems: Why modernisation will underpin innovation in 2027</title>
     <link href="https://www.finextra.com/event-info/654/core-banking-systems-why-modernisation-will-underpin-innovation-in-2027"/>
     <id>https://www.finextra.com/event-info/654/core-banking-systems-why-modernisation-will-underpin-innovation-in-2027</id>
-    <updated>2026-12-19T13:59:36.988Z</updated>
+    <updated>2026-12-19T18:13:01.631Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>How should banks modernise their core banking systems in 2027?</summary>
   </entry>
   <entry>
-    <title>Palantir Billionaire Peter Thiel Has 62% of His Portfolio Split Between a Mega-Cap AI Stock and an AI Index Fund</title>
-    <link href="https://www.nasdaq.com/articles/palantir-billionaire-peter-thiel-has-62-his-portfolio-split-between-mega-cap-ai-stock-and"/>
-    <id>https://www.nasdaq.com/articles/palantir-billionaire-peter-thiel-has-62-his-portfolio-split-between-mega-cap-ai-stock-and</id>
-    <updated>2026-12-19T10:17:00.000Z</updated>
-    <author><name>GN: AI capex / ETF</name></author>
+    <title>AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-19/ai-breather-or-bust-a-4-5-trillion-debate-looms-over-market"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-19/ai-breather-or-bust-a-4-5-trillion-debate-looms-over-market</id>
+    <updated>2026-12-19T14:00:00.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
     <category term="AI MARKETS"/>
-    <summary>Palantir Billionaire Peter Thiel Has 62% of His Portfolio Split Between a Mega-Cap AI Stock and an AI Index Fund Nasdaq</summary>
+    <summary>Wall Street will remember 2026 as the year the artificial intelligence trade cracked — at least temporarily.</summary>
   </entry>
   <entry>
-    <title>‘The truth is too ominous for our brains’: Simon Rich on his OpenAI movie Artificial</title>
-    <link href="https://www.ft.com/content/d7491da8-a436-4b0d-908e-59c7ea689690"/>
-    <id>https://www.ft.com/content/d7491da8-a436-4b0d-908e-59c7ea689690</id>
-    <updated>2026-12-19T05:00:20.000Z</updated>
-    <author><name>FT Artificial Intelligence</name></author>
+    <title>We’re Finally Seeing a Desire for National AI Regulation</title>
+    <link href="https://www.wsj.com/tech/ai/big-tech-ai-regulation-congress-0904c927?mod=rss_Technology"/>
+    <id>https://www.wsj.com/tech/ai/big-tech-ai-regulation-congress-0904c927?mod=rss_Technology</id>
+    <updated>2026-12-19T15:00:00.000Z</updated>
+    <author><name>WSJ Tech</name></author>
     <category term="AI MARKETS"/>
-    <summary>What makes the American comedy writer well-placed to chart the rise of Sam Altman and our replacement by ‘a new species’?</summary>
+    <summary>The week gave us a preview of what’s to come under a Democratic-controlled Congress.</summary>
   </entry>
   <entry>
     <title>Asset managers revamp their websites to lure AI agents</title>
@@ -250,22 +250,22 @@
     <summary>Fund groups including BlackRock and Vanguard seek to draw traffic as consumers turn to new technology for financial advice</summary>
   </entry>
   <entry>
-    <title>Google’s 2026 year in review: Research breakthroughs for the agentic era</title>
-    <link href="https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review"/>
-    <id>https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review</id>
-    <updated>2026-12-18T16:00:00.000Z</updated>
-    <author><name>Google AI Blog</name></author>
+    <title>Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future</title>
+    <link href="https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being"/>
+    <id>https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being</id>
+    <updated>2026-12-18T20:00:47.000Z</updated>
+    <author><name>Meta AI Blog</name></author>
     <category term="LABS &amp; MODELS"/>
-    <summary>Look back on a year of progress at Google that transformed how people work, create, and solve problems.</summary>
+    <summary>This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more. Today, the power of personal superintelligence is available to everyone and embedded across our apps and products. </summary>
   </entry>
   <entry>
-    <title>Staying in the loop: Measuring human oversight of agent-mediated AI research</title>
-    <link href="https://openai.com/index/human-oversight-of-ai-research"/>
-    <id>https://openai.com/index/human-oversight-of-ai-research</id>
-    <updated>2026-12-18T11:30:00.000Z</updated>
+    <title>Introducing GPT-Live-1.2 with full-duplex video</title>
+    <link href="https://openai.com/index/introducing-gpt-live-1-2"/>
+    <id>https://openai.com/index/introducing-gpt-live-1-2</id>
+    <updated>2026-12-18T08:00:00.000Z</updated>
     <author><name>OpenAI News</name></author>
     <category term="LABS &amp; MODELS"/>
-    <summary>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</summary>
+    <summary>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</summary>
   </entry>
   <entry>
     <title>What are the biggest AI risks to the financial sector?</title>
