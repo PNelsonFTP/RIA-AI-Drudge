@@ -5,7 +5,7 @@
   <link href="https://pnelsonftp.github.io/RIA-AI-Drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/RIA-AI-Drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/RIA-AI-Drudge/</id>
-  <updated>2026-12-23T16:28:28.970Z</updated>
+  <updated>2026-12-23T21:53:07.868Z</updated>
   <entry>
     <title>Data Lakes, Regtech Priorities And Management Inaction</title>
     <link href="https://www.wealthsolutionsreport.com/data-lakes-regtech-priorities-and-management-inaction"/>
@@ -14,15 +14,6 @@
     <author><name>GN: advisor AI notetaker</name></author>
     <category term="ADVISOR TECH"/>
     <summary>Data Lakes, Regtech Priorities And Management Inaction Wealth Solutions Report</summary>
-  </entry>
-  <entry>
-    <title>Docupace Appoints Biju Babu as EVP of Engineering to Scale Wealthtech Innovation</title>
-    <link href="https://ffnews.com/news/docupace-appoints-wealthtech-veteran-biju-babu-as-executive-vice-president-of-en-1163a065"/>
-    <id>https://ffnews.com/news/docupace-appoints-wealthtech-veteran-biju-babu-as-executive-vice-president-of-en-1163a065</id>
-    <updated>2026-12-22T17:53:34.000Z</updated>
-    <author><name>GN: wealthtech AI</name></author>
-    <category term="WEALTHTECH"/>
-    <summary>Docupace Appoints Biju Babu as EVP of Engineering to Scale Wealthtech Innovation FF News — Also covered by: Docupace (vendor), GN: wealthtech AI</summary>
   </entry>
   <entry>
     <title>Eric Clarke and Dave Welling slugged it out for a decade, now former Orion chief and Mercer CEO are on the same side of a $51 million AI play to gobble-up a fragmented RIA compliance market</title>
@@ -34,13 +25,22 @@
     <summary>They will work together to advise a 15-year old company in a second flush of youth paid for by $51 million of hard VC cash.</summary>
   </entry>
   <entry>
-    <title>Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why</title>
-    <link href="https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html"/>
-    <id>https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html</id>
-    <updated>2026-12-23T15:55:45.000Z</updated>
-    <author><name>CNBC Tech</name></author>
+    <title>Inside Anthropic, AI agents run the show and humans try to catch up</title>
+    <link href="https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up"/>
+    <id>https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up</id>
+    <updated>2026-12-23T18:51:10.000Z</updated>
+    <author><name>TechCrunch AI</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.</summary>
+    <summary>Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab. — Also covered by: WSJ Tech</summary>
+  </entry>
+  <entry>
+    <title>Docupace Appoints Wealthtech Veteran Biju Babu as Executive Vice President of Engineering</title>
+    <link href="https://www.docupace.com/news-events/docupace-appoints-biju-babu-as-executive-vice-president-of-engineering"/>
+    <id>https://www.docupace.com/news-events/docupace-appoints-biju-babu-as-executive-vice-president-of-engineering</id>
+    <updated>2026-12-22T14:00:39.000Z</updated>
+    <author><name>Docupace (vendor)</name></author>
+    <category term="WEALTHTECH"/>
+    <summary>Former Envestnet Head of Engineering Brings More Than 28 Years of Technology Experience Docupace, the premier provider of back-office software to streamline operations and ensure.... The post Docupace Appoints Wealthtech Veteran Biju Babu as Executive Vice President of Engineering appeared first on Docupace . — Also covered by: GN: wealthtech AI, GN: wealthtech AI</summary>
   </entry>
   <entry>
     <title>AI plays growing role on both sides of SEC exams</title>
@@ -52,13 +52,22 @@
     <summary>AI is a useful and powerful tool for SEC examiners, bad actors and RIA compliance teams alike. The technology is changing regulatory oversight in the industry, according to a panel of six experts.</summary>
   </entry>
   <entry>
-    <title>AI Is Killing Jobs, Just Not in the Way We Expected</title>
-    <link href="https://www.wsj.com/tech/ai/ai-is-killing-jobs-just-not-in-the-way-we-expected-bb7d685a?mod=rss_Technology"/>
-    <id>https://www.wsj.com/tech/ai/ai-is-killing-jobs-just-not-in-the-way-we-expected-bb7d685a?mod=rss_Technology</id>
-    <updated>2026-12-23T15:55:00.000Z</updated>
-    <author><name>WSJ Tech</name></author>
+    <title>Does Your Firm Have an AI Strategy? Why Financial Advisors Should Attend T3 2027</title>
+    <link href="https://t3technologyhub.com/t3-2027-financial-advisors-ai-strategy"/>
+    <id>https://t3technologyhub.com/t3-2027-financial-advisors-ai-strategy</id>
+    <updated>2026-12-23T19:15:27.000Z</updated>
+    <author><name>T3 Technology Hub</name></author>
+    <category term="WEALTHTECH"/>
+    <summary>After sitting in on Suleman Din’s interview with Joel Bruckenstein for Action! Magazine, Marie Swift shares a timely takeaway: Financial advisors need an AI strategy. Here’s why T3 2027 in Las Vegas is a smart place to build one.</summary>
+  </entry>
+  <entry>
+    <title>How RIAs drove organic growth in 2026 — and how they can next year</title>
+    <link href="https://www.financial-planning.com/news/how-rias-drove-organic-growth-in-2026-and-how-they-can-next-year"/>
+    <id>https://www.financial-planning.com/news/how-rias-drove-organic-growth-in-2026-and-how-they-can-next-year</id>
+    <updated>2026-12-23T21:00:00.000Z</updated>
+    <author><name>Financial Planning</name></author>
     <category term="PRACTICE &amp; RIA"/>
-    <summary>Plus, bosses are freaking out about cyberattacks, and a CEO’s untimely death underscores the importance of succession planning</summary>
+    <summary>New clients and new assets are increasingly central to firms’ intrinsic value, even as they become harder to secure. AI, short video, teams and marketing can all help achieve organic growth at no great cost.</summary>
   </entry>
   <entry>
     <title>FTC Announces Record $1 Billion Children’s Privacy Settlement with Google Over AI Chatbot Practices</title>
@@ -73,19 +82,19 @@
     <title>Cross-border payments 2030: Who will lead and who risks falling behind?</title>
     <link href="https://www.finextra.com/event-info/655/cross-border-payments-2030-who-will-lead-and-who-risks-falling-behind"/>
     <id>https://www.finextra.com/event-info/655/cross-border-payments-2030-who-will-lead-and-who-risks-falling-behind</id>
-    <updated>2026-12-23T16:28:18.430Z</updated>
+    <updated>2026-12-23T21:52:57.664Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>The question is no longer simply whether financial institutions can modernise, but whether they can innovate quickly enough to remain competitive.</summary>
   </entry>
   <entry>
-    <title>Congress Is Sleepwalking Into War With China</title>
-    <link href="https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war"/>
-    <id>https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war</id>
-    <updated>2026-12-23T14:03:11.000Z</updated>
-    <author><name>SemiAnalysis</name></author>
+    <title>A Stunning Report About How Anthropic Really Works</title>
+    <link href="https://www.bloomberg.com/news/newsletters/2026-12-23/a-stunning-report-about-how-anthropic-really-works"/>
+    <id>https://www.bloomberg.com/news/newsletters/2026-12-23/a-stunning-report-about-how-anthropic-really-works</id>
+    <updated>2026-12-23T18:35:34.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
     <category term="AI MARKETS"/>
-    <summary>The Biggest Export Control Package of All Time: MATCH, BLADE, Super RASA and More</summary>
+    <summary>Is this what it takes to win?</summary>
   </entry>
   <entry>
     <title>Schroders' Ella Davies: A base case is not a portfolio</title>
@@ -133,22 +142,22 @@
     <summary>2026 was a transformative year for Wealthbox. From expanding the possibilities of AI in financial advice to introducing new ways for firms to manage client relationships, streamline operations, and connect their technology, Wealthbox continued to push the boundaries of what a modern CRM can do. The post 2026 in Review:</summary>
   </entry>
   <entry>
-    <title>US AI regulations, from principles to (a lack of) actions</title>
-    <link href="https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action"/>
-    <id>https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action</id>
-    <updated>2026-12-23T16:01:07.000Z</updated>
-    <author><name>Ars Technica AI</name></author>
+    <title>Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off</title>
+    <link href="https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off"/>
+    <id>https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off</id>
+    <updated>2026-12-23T16:43:29.000Z</updated>
+    <author><name>TechCrunch AI</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Dr. Alondra Nelson talks about how the US might handle AI regulation.</summary>
+    <summary>AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.</summary>
   </entry>
   <entry>
-    <title>Italy's bid for EU-backed AI gigafactory at risk as state-backed firms balk, sources say</title>
-    <link href="https://www.reuters.com/world/europe/italys-bid-eu-backed-ai-gigafactory-risk-state-backed-firms-balk-sources-say-2026-12-22"/>
-    <id>https://www.reuters.com/world/europe/italys-bid-eu-backed-ai-gigafactory-risk-state-backed-firms-balk-sources-say-2026-12-22</id>
-    <updated>2026-12-22T17:41:36.000Z</updated>
-    <author><name>Reuters AI (GN)</name></author>
+    <title>Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why</title>
+    <link href="https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html"/>
+    <id>https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html</id>
+    <updated>2026-12-23T15:55:45.000Z</updated>
+    <author><name>CNBC Tech</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Italy's bid for EU-backed AI gigafactory at risk as state-backed firms balk, sources say Reuters</summary>
+    <summary>Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.</summary>
   </entry>
   <entry>
     <title>SEC Hosts Examinations Summit With CFTC, FINRA and NFA</title>
@@ -176,6 +185,15 @@
     <author><name>Wealth Solutions Report</name></author>
     <category term="WEALTHTECH"/>
     <summary>Why Wealth Firms That Govern AI Workflow By Workflow, Not With A Blanket Policy, Are Better Positioned To Scale It</summary>
+  </entry>
+  <entry>
+    <title>Investors Face A Rocky Road Ahead In 2027</title>
+    <link href="https://www.fa-mag.com/news/investors-face-a-challenging-road-ahead-in-2027-89694.html"/>
+    <id>https://www.fa-mag.com/news/investors-face-a-challenging-road-ahead-in-2027-89694.html</id>
+    <updated>2026-12-23T16:00:00.000Z</updated>
+    <author><name>FA Magazine</name></author>
+    <category term="PRACTICE &amp; RIA"/>
+    <summary>Rising interest rates, inflation and fading momentum in AI stocks cloud the market outlook, making caution and patience essential in the months ahead, Audrey Snell says.</summary>
   </entry>
   <entry>
     <title>BofA Ups AI Defense Spending by $200 Million a Quarter, CEO Says</title>
@@ -208,7 +226,7 @@
     <title>Turning intelligence into action: AI-driven fraud prevention in the age of agentic commerce</title>
     <link href="https://www.finextra.com/event-info/653/turning-intelligence-into-action-ai-driven-fraud-prevention-in-the-age-of-agentic-commerce"/>
     <id>https://www.finextra.com/event-info/653/turning-intelligence-into-action-ai-driven-fraud-prevention-in-the-age-of-agentic-commerce</id>
-    <updated>2026-12-23T16:28:18.430Z</updated>
+    <updated>2026-12-23T21:52:57.664Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>Can today's fraud prevention foundations secure tomorrow's agentic commerce landscape?</summary>
@@ -217,28 +235,37 @@
     <title>Building the agentic future: A blueprint for European banking institutions</title>
     <link href="https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions"/>
     <id>https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions</id>
-    <updated>2026-12-23T16:28:18.430Z</updated>
+    <updated>2026-12-23T21:52:57.664Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>How are European FIs moving agentic AI from experimentation to scalable, business-ready adoption?</summary>
   </entry>
   <entry>
-    <title>Mizuho Seeks to Bring More US Stock Deals to Japan Households</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-23/mizuho-seeks-to-bring-more-us-stock-deals-to-japan-households"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-23/mizuho-seeks-to-bring-more-us-stock-deals-to-japan-households</id>
-    <updated>2026-12-23T15:00:01.000Z</updated>
-    <author><name>Bloomberg Markets</name></author>
+    <title>Congress Is Sleepwalking Into War With China</title>
+    <link href="https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war"/>
+    <id>https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war</id>
+    <updated>2026-12-23T14:03:11.000Z</updated>
+    <author><name>SemiAnalysis</name></author>
     <category term="AI MARKETS"/>
-    <summary>Mizuho Financial Group Inc.’s brokerage arm is looking to bring more US share offerings to Japan’s individual investors, building on its success as lead manager for the local tranches of blockbuster initial public offerings by Anthropic PBC and SpaceX.</summary>
+    <summary>The Biggest Export Control Package of All Time: MATCH, BLADE, Super RASA and More</summary>
   </entry>
   <entry>
-    <title>Pay Bumps Await Securitized Debt Traders After 2026 AI Binge</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-23/pay-bumps-await-securitized-debt-traders-after-2026-ai-binge"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-23/pay-bumps-await-securitized-debt-traders-after-2026-ai-binge</id>
-    <updated>2026-12-23T15:00:00.000Z</updated>
-    <author><name>Bloomberg Markets</name></author>
+    <title>Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027</title>
+    <link href="https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories"/>
+    <id>https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories</id>
+    <updated>2026-12-23T21:44:00.000Z</updated>
+    <author><name>MarketWatch</name></author>
     <category term="AI MARKETS"/>
-    <summary>Securitized debt traders are set to see a pay bump for 2026 after a flurry of transactions tied to artificial intelligence drove asset-backed deal volume to its highest level in almost two decades.</summary>
+    <summary>The artificial-intelligence company has returned to a $2 trillion valuation</summary>
+  </entry>
+  <entry>
+    <title>‘Leading voices from across the sector’: Podcast highlights of 2026</title>
+    <link href="https://www.moneymarketing.co.uk/leading-voices-from-across-the-sector-podcast-highlights-of-2026"/>
+    <id>https://www.moneymarketing.co.uk/leading-voices-from-across-the-sector-podcast-highlights-of-2026</id>
+    <updated>2026-12-22T08:00:18.000Z</updated>
+    <author><name>Money Marketing</name></author>
+    <category term="INSTITUTIONAL"/>
+    <summary>From the Autumn Budget and the countdown to pensions falling into the IHT net, to the rise of agentic AI and the ongoing fight to close the gender gap, 2026 has been a defining year for the financial planning profession. At Money Marketing, we’ve been… The post ‘Leading voices from across the sector’: Podcast highlight</summary>
   </entry>
   <entry>
     <title>US retail investors’ exposure to AI stocks grows to more than a third</title>
@@ -248,32 +275,5 @@
     <author><name>FT Asset Management</name></author>
     <category term="INSTITUTIONAL"/>
     <summary>Concentration of holdings adds to fears that slowdown in the sector could hit American consumers and the wider economy</summary>
-  </entry>
-  <entry>
-    <title>Cybersecurity Lawsuit Targets Athene, Claims on Other Firms Continue to Mount</title>
-    <link href="https://www.plansponsor.com/cybersecurity-lawsuit-targets-athene-claims-on-other-firms-continue-to-mount"/>
-    <id>https://www.plansponsor.com/cybersecurity-lawsuit-targets-athene-claims-on-other-firms-continue-to-mount</id>
-    <updated>2026-12-16T23:14:12.000Z</updated>
-    <author><name>PlanSponsor AI</name></author>
-    <category term="INSTITUTIONAL"/>
-    <summary>A wave of security breaches, some possibly involving artificial intelligence, has disrupted services, exposed customer information and prompted lawsuits against multiple industry firms.</summary>
-  </entry>
-  <entry>
-    <title>The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</title>
-    <link href="https://openai.com/index/chatgpt-financial-services-updates"/>
-    <id>https://openai.com/index/chatgpt-financial-services-updates</id>
-    <updated>2026-12-22T19:00:00.000Z</updated>
-    <author><name>OpenAI News</name></author>
-    <category term="LABS &amp; MODELS"/>
-    <summary>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</summary>
-  </entry>
-  <entry>
-    <title>Bringing real-time security oversight to AI agents</title>
-    <link href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents"/>
-    <id>https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents</id>
-    <updated>2026-12-22T14:02:46.000Z</updated>
-    <author><name>Google DeepMind Blog</name></author>
-    <category term="LABS &amp; MODELS"/>
-    <summary>An early assessment of Google DeepMind’s built-in security oversight agent.</summary>
   </entry>
 </feed>
