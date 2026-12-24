@@ -5,7 +5,7 @@
   <link href="https://pnelsonftp.github.io/RIA-AI-Drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/RIA-AI-Drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/RIA-AI-Drudge/</id>
-  <updated>2026-12-24T17:12:45.870Z</updated>
+  <updated>2026-12-24T22:43:15.775Z</updated>
   <entry>
     <title>Data Lakes, Regtech Priorities And Management Inaction</title>
     <link href="https://www.wealthsolutionsreport.com/data-lakes-regtech-priorities-and-management-inaction"/>
@@ -46,7 +46,7 @@
     <title>Singapore healthcare group targeted in suspected AI hack, over 1 million residents' data potentially breached</title>
     <link href="https://www.reuters.com/legal/litigation/singapore-healthcare-group-targeted-suspected-ai-hack-over-1-million-residents-2026-12-24"/>
     <id>https://www.reuters.com/legal/litigation/singapore-healthcare-group-targeted-suspected-ai-hack-over-1-million-residents-2026-12-24</id>
-    <updated>2026-12-24T09:38:16.000Z</updated>
+    <updated>2026-12-24T17:03:11.000Z</updated>
     <author><name>Reuters AI (GN)</name></author>
     <category term="INDUSTRY NEWS"/>
     <summary>Singapore healthcare group targeted in suspected AI hack, over 1 million residents' data potentially breached Reuters</summary>
@@ -70,28 +70,28 @@
     <summary>While 59% Of Wealth Management Firms Surveyed Say AI Has Delivered ROI, Only 4% Formally Measure It, According To Future Proof.</summary>
   </entry>
   <entry>
-    <title>2027 outlook: Lower valuations offer opportunities amid AI uncertainty</title>
-    <link href="https://www.moneymarketing.co.uk/2027-outlook-lower-valuations-offer-opportunities-amid-ai-uncertainty"/>
-    <id>https://www.moneymarketing.co.uk/2027-outlook-lower-valuations-offer-opportunities-amid-ai-uncertainty</id>
-    <updated>2026-12-24T16:20:56.000Z</updated>
-    <author><name>Money Marketing</name></author>
+    <title>U.S. Stocks Close Higher As Tech Recovery Rolls On</title>
+    <link href="https://www.fa-mag.com/news/u-s--stocks-close-higher-as-tech-recovery-rolls-on-89704.html"/>
+    <id>https://www.fa-mag.com/news/u-s--stocks-close-higher-as-tech-recovery-rolls-on-89704.html</id>
+    <updated>2026-12-24T13:30:00.000Z</updated>
+    <author><name>FA Magazine</name></author>
     <category term="PRACTICE &amp; RIA"/>
-    <summary>We gave our 2026 outlook the title ‘Pausing for breath’. In some respects, the performance of markets so far this year supports that forecast, with positive, but by no means spectacular, returns generated in the period from the start of 2026 to mid-December. Bonds have… The post 2027 outlook: Lower valuations offer opp</summary>
+    <summary>The S&amp;P 500 rose on Thursday, scoring its first back-to-back weekly gains since early September, on a rebound in AI stocks.</summary>
   </entry>
   <entry>
-    <title>In an experiment, an AI model produced 52 citations. Only two were real.</title>
-    <link href="https://www.llrx.com/2026/12/in-an-experiment-an-ai-model-produced-52-citations-only-two-were-real"/>
-    <id>https://www.llrx.com/2026/12/in-an-experiment-an-ai-model-produced-52-citations-only-two-were-real</id>
-    <updated>2026-12-24T16:26:59.000Z</updated>
-    <author><name>LLRX</name></author>
+    <title>House Financial Services Committee Examines the Future of Financial Services: Innovation, Artificial Intelligence, Payments, and Consumer Protection</title>
+    <link href="https://www.consumerfinancemonitor.com/2026/12/24/house-financial-services-committee-examines-the-future-of-financial-services-innovation-artificial-intelligence-payments-and-consumer-protection"/>
+    <id>https://www.consumerfinancemonitor.com/2026/12/24/house-financial-services-committee-examines-the-future-of-financial-services-innovation-artificial-intelligence-payments-and-consumer-protection</id>
+    <updated>2026-12-24T19:11:46.000Z</updated>
+    <author><name>Ballard Consumer Finance Monitor</name></author>
     <category term="COMPLIANCE"/>
-    <summary>Earlier this year, consulting firm KPMG was forced to retract a report on artificial intelligence that contained false citations and fake case studies. Dr Michael Borck encourages all AI users to continuously fact check 'answers&quot; before delivering work product.</summary>
+    <summary>The House Financial Services Committee held a full Committee hearing on December 2, 2026, entitled “ The Future of Financial Services: Opportunities, Challenges, and the Path Forward .” Chaired by Rep. French Hill (R-AR), the hearing examined how technological developments, new financial products, and evolving market s</summary>
   </entry>
   <entry>
     <title>Cross-border payments 2030: Who will lead and who risks falling behind?</title>
     <link href="https://www.finextra.com/event-info/655/cross-border-payments-2030-who-will-lead-and-who-risks-falling-behind"/>
     <id>https://www.finextra.com/event-info/655/cross-border-payments-2030-who-will-lead-and-who-risks-falling-behind</id>
-    <updated>2026-12-24T17:12:31.951Z</updated>
+    <updated>2026-12-24T22:43:05.419Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>The question is no longer simply whether financial institutions can modernise, but whether they can innovate quickly enough to remain competitive.</summary>
@@ -142,6 +142,15 @@
     <summary>Some “larger organizations” are using FutureVault's technology to find beneficiary details or the cash value details of certain policies inside client vaults.</summary>
   </entry>
   <entry>
+    <title>In defense of OpenAI’s anti-capitalist poet AI agents</title>
+    <link href="https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents"/>
+    <id>https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents</id>
+    <updated>2026-12-24T22:32:42.000Z</updated>
+    <author><name>TechCrunch AI</name></author>
+    <category term="INDUSTRY NEWS"/>
+    <summary>These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.</summary>
+  </entry>
+  <entry>
     <title>Popular to-do app Things now works with ChatGPT and Claude</title>
     <link href="https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude"/>
     <id>https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude</id>
@@ -149,15 +158,6 @@
     <author><name>TechCrunch AI</name></author>
     <category term="INDUSTRY NEWS"/>
     <summary>Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.</summary>
-  </entry>
-  <entry>
-    <title>AI is giving people an extreme case of future shock</title>
-    <link href="https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock"/>
-    <id>https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock</id>
-    <updated>2026-12-24T10:00:00.000Z</updated>
-    <author><name>MIT Tech Review AI</name></author>
-    <category term="INDUSTRY NEWS"/>
-    <summary>Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI </summary>
   </entry>
   <entry>
     <title>AI Financial Advice Faces Trust and Adoption Hurdles</title>
@@ -196,13 +196,13 @@
     <summary>After sitting in on Suleman Din’s interview with Joel Bruckenstein for Action! Magazine, Marie Swift shares a timely takeaway: Financial advisors need an AI strategy. Here’s why T3 2027 in Las Vegas is a smart place to build one.</summary>
   </entry>
   <entry>
-    <title>Why central banks are losing control of the interest rate agenda</title>
-    <link href="https://www.moneymarketing.co.uk/why-central-banks-are-losing-control-of-the-interest-rate-agenda"/>
-    <id>https://www.moneymarketing.co.uk/why-central-banks-are-losing-control-of-the-interest-rate-agenda</id>
-    <updated>2026-12-24T16:37:33.000Z</updated>
-    <author><name>Money Marketing</name></author>
+    <title>Thursday links: depleting human expertise</title>
+    <link href="https://abnormalreturns.com/2026/12/24/thursday-links-depleting-human-expertise"/>
+    <id>https://abnormalreturns.com/2026/12/24/thursday-links-depleting-human-expertise</id>
+    <updated>2026-12-24T18:36:37.000Z</updated>
+    <author><name>Abnormal Returns</name></author>
     <category term="PRACTICE &amp; RIA"/>
-    <summary>A tightening cycle has central banks following rather than leading, as government deficits and the AI buildout drive up the cost of capital. As expected, three of the four main developed market central banks raised interest rates over the past two weeks while the Bank… The post Why central banks are losing control of t</summary>
+    <summary>Strategy How Situational Awareness nearly blew up. (genuineimpact.substack.com) As investors ramp up their use of AI, there are risks they fall asleep at the wheel. (polymathinvestor.com) Crypto Why is the Trump administration so intent on investing in private companies? (wapo.st) The Trump family's crypto empire is in</summary>
   </entry>
   <entry>
     <title>Best of Replay: AI for Financial Advisors: An Expert’s Advice on How and Where to Start</title>
@@ -214,19 +214,28 @@
     <summary>In this Best of Replay episode, we revisit John O’Connell’s practical advice on how financial advisors can leverage AI and make more informed technology decisions.</summary>
   </entry>
   <entry>
-    <title>Corporate Boards and the Future of AI Regulation</title>
-    <link href="https://clsbluesky.law.columbia.edu/2026/12/24/corporate-boards-and-the-future-of-ai-regulation"/>
-    <id>https://clsbluesky.law.columbia.edu/2026/12/24/corporate-boards-and-the-future-of-ai-regulation</id>
-    <updated>2026-12-24T05:05:38.000Z</updated>
-    <author><name>Columbia Blue Sky</name></author>
+    <title>A Lament for LinkedIn and Online Legal Spaces</title>
+    <link href="https://www.llrx.com/2026/12/a-lament-for-linkedin-and-online-legal-spaces"/>
+    <id>https://www.llrx.com/2026/12/a-lament-for-linkedin-and-online-legal-spaces</id>
+    <updated>2026-12-24T20:16:55.000Z</updated>
+    <author><name>LLRX</name></author>
     <category term="COMPLIANCE"/>
-    <summary>[Editor’s Note: The Blue Sky Blog will be on break until January 4. Happy Holidays!] Corporate boards have the opportunity to play an important role on behalf of their stakeholders in the formation of a federal Artificial Intelligence statutory framework. …</summary>
+    <summary>Microsoft-owned LinkedIn remains a significant social media platform for attorneys and other legal professionals. Attorney Jordan Furlong describes 2026 as a turning point for LinkedIn’s largely paid communications and marketing network. He states, little by little, I fear, it’s becoming another AI-slop engagement farm</summary>
+  </entry>
+  <entry>
+    <title>When AI Scales, Privacy Has to Evolve: A Leader’s Playbook for Governing Adoption</title>
+    <link href="https://www.complianceweek.com/scheduled-webcast/when-ai-scales-privacy-has-to-evolve-a-leaders-playbook-for-governing-adoption"/>
+    <id>https://www.complianceweek.com/scheduled-webcast/when-ai-scales-privacy-has-to-evolve-a-leaders-playbook-for-governing-adoption</id>
+    <updated>2026-12-24T17:26:30.000Z</updated>
+    <author><name>Compliance Week</name></author>
+    <category term="COMPLIANCE"/>
+    <summary>AI is reshaping privacy faster than traditional processes can keep up. More tools, data connections, business requests, and AI-enabled threats are putting pressure on teams expected to do more without adding headcount. The post When AI Scales, Privacy Has to Evolve: A Leader’s Playbook for Governing Adoption appeared f</summary>
   </entry>
   <entry>
     <title>Turning intelligence into action: AI-driven fraud prevention in the age of agentic commerce</title>
     <link href="https://www.finextra.com/event-info/653/turning-intelligence-into-action-ai-driven-fraud-prevention-in-the-age-of-agentic-commerce"/>
     <id>https://www.finextra.com/event-info/653/turning-intelligence-into-action-ai-driven-fraud-prevention-in-the-age-of-agentic-commerce</id>
-    <updated>2026-12-24T17:12:31.951Z</updated>
+    <updated>2026-12-24T22:43:05.419Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>Can today's fraud prevention foundations secure tomorrow's agentic commerce landscape?</summary>
@@ -235,7 +244,7 @@
     <title>Building the agentic future: A blueprint for European banking institutions</title>
     <link href="https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions"/>
     <id>https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions</id>
-    <updated>2026-12-24T17:12:31.951Z</updated>
+    <updated>2026-12-24T22:43:05.419Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>How are European FIs moving agentic AI from experimentation to scalable, business-ready adoption?</summary>
@@ -257,15 +266,6 @@
     <author><name>Bloomberg Markets</name></author>
     <category term="AI MARKETS"/>
     <summary>On this episode of Stock Movers: - Affiliates of an Ares Infrastructure Equity fund agreed to buy XPLR Infrastructure (XIFR)for $11 per unit in cash. XPLR Infrastructure shares surged around 95% premarket after a brief trading halt. - SK Hynix (000600 KS) will commit 13.4t won ($10b) to an AI and semiconductor investme</summary>
-  </entry>
-  <entry>
-    <title>‘Leading voices from across the sector’: Podcast highlights of 2026</title>
-    <link href="https://www.moneymarketing.co.uk/leading-voices-from-across-the-sector-podcast-highlights-of-2026"/>
-    <id>https://www.moneymarketing.co.uk/leading-voices-from-across-the-sector-podcast-highlights-of-2026</id>
-    <updated>2026-12-22T08:00:18.000Z</updated>
-    <author><name>Money Marketing</name></author>
-    <category term="INSTITUTIONAL"/>
-    <summary>From the Autumn Budget and the countdown to pensions falling into the IHT net, to the rise of agentic AI and the ongoing fight to close the gender gap, 2026 has been a defining year for the financial planning profession. At Money Marketing, we’ve been… The post ‘Leading voices from across the sector’: Podcast highlight</summary>
   </entry>
   <entry>
     <title>US retail investors’ exposure to AI stocks grows to more than a third</title>
