@@ -5,7 +5,7 @@
   <link href="https://pnelsonftp.github.io/RIA-AI-Drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/RIA-AI-Drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/RIA-AI-Drudge/</id>
-  <updated>2026-12-23T21:53:07.868Z</updated>
+  <updated>2026-12-24T02:22:29.773Z</updated>
   <entry>
     <title>Data Lakes, Regtech Priorities And Management Inaction</title>
     <link href="https://www.wealthsolutionsreport.com/data-lakes-regtech-priorities-and-management-inaction"/>
@@ -31,7 +31,7 @@
     <updated>2026-12-23T18:51:10.000Z</updated>
     <author><name>TechCrunch AI</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab. — Also covered by: WSJ Tech</summary>
+    <summary>Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab. — Also covered by: WSJ Tech</summary>
   </entry>
   <entry>
     <title>Docupace Appoints Wealthtech Veteran Biju Babu as Executive Vice President of Engineering</title>
@@ -41,6 +41,15 @@
     <author><name>Docupace (vendor)</name></author>
     <category term="WEALTHTECH"/>
     <summary>Former Envestnet Head of Engineering Brings More Than 28 Years of Technology Experience Docupace, the premier provider of back-office software to streamline operations and ensure.... The post Docupace Appoints Wealthtech Veteran Biju Babu as Executive Vice President of Engineering appeared first on Docupace . — Also covered by: GN: wealthtech AI, GN: wealthtech AI</summary>
+  </entry>
+  <entry>
+    <title>SK Hynix says it will invest $10 billion in AI, semiconductors</title>
+    <link href="https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23"/>
+    <id>https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23</id>
+    <updated>2026-12-24T00:52:20.000Z</updated>
+    <author><name>Reuters AI (GN)</name></author>
+    <category term="INDUSTRY NEWS"/>
+    <summary>SK Hynix says it will invest $10 billion in AI, semiconductors Reuters</summary>
   </entry>
   <entry>
     <title>AI plays growing role on both sides of SEC exams</title>
@@ -82,19 +91,19 @@
     <title>Cross-border payments 2030: Who will lead and who risks falling behind?</title>
     <link href="https://www.finextra.com/event-info/655/cross-border-payments-2030-who-will-lead-and-who-risks-falling-behind"/>
     <id>https://www.finextra.com/event-info/655/cross-border-payments-2030-who-will-lead-and-who-risks-falling-behind</id>
-    <updated>2026-12-23T21:52:57.664Z</updated>
+    <updated>2026-12-24T02:22:20.401Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>The question is no longer simply whether financial institutions can modernise, but whether they can innovate quickly enough to remain competitive.</summary>
   </entry>
   <entry>
-    <title>A Stunning Report About How Anthropic Really Works</title>
-    <link href="https://www.bloomberg.com/news/newsletters/2026-12-23/a-stunning-report-about-how-anthropic-really-works"/>
-    <id>https://www.bloomberg.com/news/newsletters/2026-12-23/a-stunning-report-about-how-anthropic-really-works</id>
-    <updated>2026-12-23T18:35:34.000Z</updated>
+    <title>Stock Brokers Enlist AI Trading Bots to Fuel Retail Trading Boom</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-24/stock-brokers-enlist-ai-trading-bots-to-fuel-retail-trading-boom"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-24/stock-brokers-enlist-ai-trading-bots-to-fuel-retail-trading-boom</id>
+    <updated>2026-12-24T01:00:09.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI MARKETS"/>
-    <summary>Is this what it takes to win?</summary>
+    <summary>Artificial intelligence tools have proven to be a hit with retail stock traders from New York to Sydney, with more than two million clients of four major brokerages adopting the firms’ chatbots and agents this year.</summary>
   </entry>
   <entry>
     <title>Schroders' Ella Davies: A base case is not a portfolio</title>
@@ -151,15 +160,6 @@
     <summary>AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.</summary>
   </entry>
   <entry>
-    <title>Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why</title>
-    <link href="https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html"/>
-    <id>https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html</id>
-    <updated>2026-12-23T15:55:45.000Z</updated>
-    <author><name>CNBC Tech</name></author>
-    <category term="INDUSTRY NEWS"/>
-    <summary>Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.</summary>
-  </entry>
-  <entry>
     <title>SEC Hosts Examinations Summit With CFTC, FINRA and NFA</title>
     <link href="https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa"/>
     <id>https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa</id>
@@ -205,6 +205,15 @@
     <summary>Bank of America Corp. is spending $200 million more per quarter to defend against cyberattacks than it did just two quarters ago The post BofA Ups AI Defense Spending by $200 Million a Quarter, CEO Says appeared first on AdvisorHub .</summary>
   </entry>
   <entry>
+    <title>Full AI audits could undermine trust in audit firms and their reports, warns Grant Thornton</title>
+    <link href="https://www.complianceweek.com/accounting-auditing/full-ai-audits-could-undermine-trust-in-audit-firms-and-their-reports-warns-grant-thornton"/>
+    <id>https://www.complianceweek.com/accounting-auditing/full-ai-audits-could-undermine-trust-in-audit-firms-and-their-reports-warns-grant-thornton</id>
+    <updated>2026-12-23T23:58:29.000Z</updated>
+    <author><name>Compliance Week</name></author>
+    <category term="COMPLIANCE"/>
+    <summary>Auditors who rely too heavily on AI to speed up processes and cut costs could “fatally undermine” statutory checks on companies’ financial statements and trigger a “race to the bottom” in the sector, according to accountancy firm Grant Thornton. The post Full AI audits could undermine trust in audit firms and their rep</summary>
+  </entry>
+  <entry>
     <title>Our Top 18 AI Blog Posts of 2026 on the Debevoise Data Blog</title>
     <link href="https://www.debevoisedatablog.com/2026/12/22/our-top-18-ai-blog-posts-of-2026-on-the-debevoise-data-blog"/>
     <id>https://www.debevoisedatablog.com/2026/12/22/our-top-18-ai-blog-posts-of-2026-on-the-debevoise-data-blog</id>
@@ -214,19 +223,10 @@
     <summary>As we approach the end of the year, here are the top 18 AI posts on the Debevoise Data Blog in 2026. 1. PCAOB Staff Issues Guidance for Auditors on Companies’ Use of AI in Financial Reporting (December 21, 2026) The PCAOB staff issued guidance on applying existing auditing standards when companies use AI in financial r</summary>
   </entry>
   <entry>
-    <title>How to Right-Size an AI Risk Management Program | Ncontracts</title>
-    <link href="https://www.ncontracts.com/nsight-blog/right-size-ai-risk-management-program"/>
-    <id>https://www.ncontracts.com/nsight-blog/right-size-ai-risk-management-program</id>
-    <updated>2026-12-22T20:00:01.000Z</updated>
-    <author><name>Ncontracts Nsight (vendor)</name></author>
-    <category term="COMPLIANCE"/>
-    <summary>Your institution uses AI, whether you built it, bought it, or found it inside a vendor's latest update. You need a way to manage that risk, and the major AI risk management frameworks give you plenty to choose from: the NIST AI RMF, the FS AI RMF, SR 26-2, and others. The problem is that none of them tells you how much</summary>
-  </entry>
-  <entry>
     <title>Turning intelligence into action: AI-driven fraud prevention in the age of agentic commerce</title>
     <link href="https://www.finextra.com/event-info/653/turning-intelligence-into-action-ai-driven-fraud-prevention-in-the-age-of-agentic-commerce"/>
     <id>https://www.finextra.com/event-info/653/turning-intelligence-into-action-ai-driven-fraud-prevention-in-the-age-of-agentic-commerce</id>
-    <updated>2026-12-23T21:52:57.664Z</updated>
+    <updated>2026-12-24T02:22:20.401Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>Can today's fraud prevention foundations secure tomorrow's agentic commerce landscape?</summary>
@@ -235,28 +235,28 @@
     <title>Building the agentic future: A blueprint for European banking institutions</title>
     <link href="https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions"/>
     <id>https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions</id>
-    <updated>2026-12-23T21:52:57.664Z</updated>
+    <updated>2026-12-24T02:22:20.401Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>How are European FIs moving agentic AI from experimentation to scalable, business-ready adoption?</summary>
   </entry>
   <entry>
-    <title>Congress Is Sleepwalking Into War With China</title>
-    <link href="https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war"/>
-    <id>https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war</id>
-    <updated>2026-12-23T14:03:11.000Z</updated>
-    <author><name>SemiAnalysis</name></author>
+    <title>SK Hynix to Begin Next Year With $10 Billion AI Bet</title>
+    <link href="https://www.wsj.com/tech/ai/sk-hynix-to-begin-next-year-with-10-billion-ai-bet-41ec24cd?mod=rss_Technology"/>
+    <id>https://www.wsj.com/tech/ai/sk-hynix-to-begin-next-year-with-10-billion-ai-bet-41ec24cd?mod=rss_Technology</id>
+    <updated>2026-12-24T01:26:00.000Z</updated>
+    <author><name>WSJ Tech</name></author>
     <category term="AI MARKETS"/>
-    <summary>The Biggest Export Control Package of All Time: MATCH, BLADE, Super RASA and More</summary>
+    <summary>The world’s second-largest memory-chip maker will put $10 billion into an artificial intelligence and semiconductor fund next year, the latest sign of the chip maker’s confidence in the sector behind its record profits.</summary>
   </entry>
   <entry>
-    <title>Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027</title>
-    <link href="https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories"/>
-    <id>https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories</id>
-    <updated>2026-12-23T21:44:00.000Z</updated>
-    <author><name>MarketWatch</name></author>
+    <title>SK Hynix to Commit $10 Billion to AI, Semiconductor Fund</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund</id>
+    <updated>2026-12-23T22:57:34.000Z</updated>
+    <author><name>Bloomberg Tech</name></author>
     <category term="AI MARKETS"/>
-    <summary>The artificial-intelligence company has returned to a $2 trillion valuation</summary>
+    <summary>SK Hynix Inc. plans to invest 13.4 trillion won ($10 billion) in a new investment fund focused on artificial intelligence and semiconductors, as the South Korean chipmaker seeks to capitalize on the industry’s long-term growth.</summary>
   </entry>
   <entry>
     <title>‘Leading voices from across the sector’: Podcast highlights of 2026</title>
