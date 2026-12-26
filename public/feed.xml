@@ -5,7 +5,7 @@
   <link href="https://pnelsonftp.github.io/RIA-AI-Drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/RIA-AI-Drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/RIA-AI-Drudge/</id>
-  <updated>2026-12-25T22:43:48.813Z</updated>
+  <updated>2026-12-26T02:53:02.302Z</updated>
   <entry>
     <title>Data Lakes, Regtech Priorities And Management Inaction</title>
     <link href="https://www.wealthsolutionsreport.com/data-lakes-regtech-priorities-and-management-inaction"/>
@@ -43,13 +43,13 @@
     <summary>The new study highlights a disconnect between the industry's conviction in AI and its ability to fully harness it.</summary>
   </entry>
   <entry>
-    <title>Singapore healthcare group targeted in suspected AI hack, over 1 million residents' data potentially breached</title>
-    <link href="https://www.reuters.com/legal/litigation/singapore-healthcare-group-targeted-suspected-ai-hack-over-1-million-residents-2026-12-24"/>
-    <id>https://www.reuters.com/legal/litigation/singapore-healthcare-group-targeted-suspected-ai-hack-over-1-million-residents-2026-12-24</id>
-    <updated>2026-12-24T17:03:11.000Z</updated>
-    <author><name>Reuters AI (GN)</name></author>
+    <title>2026 was the year AI pace-quitting became a thing</title>
+    <link href="https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing"/>
+    <id>https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing</id>
+    <updated>2026-12-25T23:25:29.000Z</updated>
+    <author><name>TechCrunch AI</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Singapore healthcare group targeted in suspected AI hack, over 1 million residents' data potentially breached Reuters</summary>
+    <summary>Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.</summary>
   </entry>
   <entry>
     <title>SEC Hosts Examinations Summit With CFTC, FINRA and NFA</title>
@@ -91,19 +91,19 @@
     <title>Cross-border payments 2030: Who will lead and who risks falling behind?</title>
     <link href="https://www.finextra.com/event-info/655/cross-border-payments-2030-who-will-lead-and-who-risks-falling-behind"/>
     <id>https://www.finextra.com/event-info/655/cross-border-payments-2030-who-will-lead-and-who-risks-falling-behind</id>
-    <updated>2026-12-25T22:43:17.358Z</updated>
+    <updated>2026-12-26T02:52:30.731Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>The question is no longer simply whether financial institutions can modernise, but whether they can innovate quickly enough to remain competitive.</summary>
   </entry>
   <entry>
-    <title>Amazon opens door to AI shopping assistants despite ad revenue threat</title>
-    <link href="https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1"/>
-    <id>https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1</id>
-    <updated>2026-12-25T11:00:08.000Z</updated>
-    <author><name>FT Artificial Intelligence</name></author>
+    <title>North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto</title>
+    <link href="https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?mod=rss_Technology"/>
+    <id>https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?mod=rss_Technology</id>
+    <updated>2026-12-26T02:00:00.000Z</updated>
+    <author><name>WSJ Tech</name></author>
     <category term="AI MARKETS"/>
-    <summary>The ecommerce giant is partnering with AI agent Instinct to recommend Amazon products, and discussing tie-ins with Meta and OpenAI</summary>
+    <summary>A trove of the operatives’ own data show them using chatbots at nearly every step of a scheme that hit more than 1,400 victims and, the FBI says, stole $400 million.</summary>
   </entry>
   <entry>
     <title>Schroders' Ella Davies: A base case is not a portfolio</title>
@@ -151,6 +151,15 @@
     <summary>Some “larger organizations” are using FutureVault's technology to find beneficiary details or the cash value details of certain policies inside client vaults.</summary>
   </entry>
   <entry>
+    <title>Singapore healthcare group targeted in suspected AI hack, over 1 million residents' data potentially breached</title>
+    <link href="https://www.reuters.com/legal/litigation/singapore-healthcare-group-targeted-suspected-ai-hack-over-1-million-residents-2026-12-24"/>
+    <id>https://www.reuters.com/legal/litigation/singapore-healthcare-group-targeted-suspected-ai-hack-over-1-million-residents-2026-12-24</id>
+    <updated>2026-12-24T17:03:11.000Z</updated>
+    <author><name>Reuters AI (GN)</name></author>
+    <category term="INDUSTRY NEWS"/>
+    <summary>Singapore healthcare group targeted in suspected AI hack, over 1 million residents' data potentially breached Reuters</summary>
+  </entry>
+  <entry>
     <title>In defense of OpenAI’s anti-capitalist poet AI agents</title>
     <link href="https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents"/>
     <id>https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents</id>
@@ -158,15 +167,6 @@
     <author><name>TechCrunch AI</name></author>
     <category term="INDUSTRY NEWS"/>
     <summary>These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.</summary>
-  </entry>
-  <entry>
-    <title>Popular to-do app Things now works with ChatGPT and Claude</title>
-    <link href="https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude"/>
-    <id>https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude</id>
-    <updated>2026-12-24T15:00:00.000Z</updated>
-    <author><name>TechCrunch AI</name></author>
-    <category term="INDUSTRY NEWS"/>
-    <summary>Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.</summary>
   </entry>
   <entry>
     <title>AI Financial Advice Faces Trust and Adoption Hurdles</title>
@@ -244,7 +244,7 @@
     <title>Turning intelligence into action: AI-driven fraud prevention in the age of agentic commerce</title>
     <link href="https://www.finextra.com/event-info/653/turning-intelligence-into-action-ai-driven-fraud-prevention-in-the-age-of-agentic-commerce"/>
     <id>https://www.finextra.com/event-info/653/turning-intelligence-into-action-ai-driven-fraud-prevention-in-the-age-of-agentic-commerce</id>
-    <updated>2026-12-25T22:43:17.358Z</updated>
+    <updated>2026-12-26T02:52:30.731Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>Can today's fraud prevention foundations secure tomorrow's agentic commerce landscape?</summary>
@@ -253,27 +253,27 @@
     <title>Building the agentic future: A blueprint for European banking institutions</title>
     <link href="https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions"/>
     <id>https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions</id>
-    <updated>2026-12-25T22:43:17.358Z</updated>
+    <updated>2026-12-26T02:52:30.731Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>How are European FIs moving agentic AI from experimentation to scalable, business-ready adoption?</summary>
   </entry>
   <entry>
-    <title>SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal.</title>
-    <link href="https://www.theglobeandmail.com/investing/markets/markets-news/motley/9438146/spacex-is-reportedly-buying-250-billion-worth-of-artificial-intelligence-ai-chips-from-nvidia-here-s-why-i-don-t-like-the-deal"/>
-    <id>https://www.theglobeandmail.com/investing/markets/markets-news/motley/9438146/spacex-is-reportedly-buying-250-billion-worth-of-artificial-intelligence-ai-chips-from-nvidia-here-s-why-i-don-t-like-the-deal</id>
-    <updated>2026-12-25T14:32:49.000Z</updated>
-    <author><name>GN: AI capex / ETF</name></author>
-    <category term="AI MARKETS"/>
-    <summary>SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. The Globe and Mail</summary>
-  </entry>
-  <entry>
-    <title>Opinion | I Miss Freshman English, Before ChatGPT</title>
-    <link href="https://www.wsj.com/opinion/i-miss-freshman-english-before-chatgpt-88f1cece?mod=rss_Technology"/>
-    <id>https://www.wsj.com/opinion/i-miss-freshman-english-before-chatgpt-88f1cece?mod=rss_Technology</id>
-    <updated>2026-12-25T19:57:00.000Z</updated>
+    <title>The Man Trying to Save AI Founders With Sword Fighting and a Real-Life ‘Truman Show’</title>
+    <link href="https://www.wsj.com/tech/ai/silicon-valley-burnout-996-mike-wang-559de0af?mod=rss_Technology"/>
+    <id>https://www.wsj.com/tech/ai/silicon-valley-burnout-996-mike-wang-559de0af?mod=rss_Technology</id>
+    <updated>2026-12-26T02:00:00.000Z</updated>
     <author><name>WSJ Tech</name></author>
     <category term="AI MARKETS"/>
-    <summary>When AI came along, my high-school classmates started choosing topics with the chatbot in mind.</summary>
+    <summary>Venture capitalist Mike Wang offers extreme and sometimes over-the-top antidotes to burnout and backlash.</summary>
+  </entry>
+  <entry>
+    <title>Amazon opens door to AI shopping assistants despite ad revenue threat</title>
+    <link href="https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1"/>
+    <id>https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1</id>
+    <updated>2026-12-25T11:00:08.000Z</updated>
+    <author><name>FT Artificial Intelligence</name></author>
+    <category term="AI MARKETS"/>
+    <summary>The ecommerce giant is partnering with AI agent Instinct to recommend Amazon products, and discussing tie-ins with Meta and OpenAI</summary>
   </entry>
 </feed>
