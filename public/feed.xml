@@ -5,7 +5,7 @@
   <link href="https://pnelsonftp.github.io/RIA-AI-Drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/RIA-AI-Drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/RIA-AI-Drudge/</id>
-  <updated>2026-12-27T23:40:32.931Z</updated>
+  <updated>2026-12-28T05:57:07.842Z</updated>
   <entry>
     <title>Data Lakes, Regtech Priorities And Management Inaction</title>
     <link href="https://www.wealthsolutionsreport.com/data-lakes-regtech-priorities-and-management-inaction"/>
@@ -23,15 +23,6 @@
     <author><name>RIABiz</name></author>
     <category term="WEALTHTECH"/>
     <summary>They will work together to advise a 15-year old company in a second flush of youth paid for by $51 million of hard VC cash.</summary>
-  </entry>
-  <entry>
-    <title>Docupace Appoints Wealthtech Veteran Biju Babu as Executive Vice President of Engineering</title>
-    <link href="https://www.streetinsider.com/PRNewswire/Docupace+Appoints+Wealthtech+Veteran+Biju+Babu+as+Executive+Vice+President+of+Engineering/27504927.html"/>
-    <id>https://www.streetinsider.com/PRNewswire/Docupace+Appoints+Wealthtech+Veteran+Biju+Babu+as+Executive+Vice+President+of+Engineering/27504927.html</id>
-    <updated>2026-12-23T03:32:02.000Z</updated>
-    <author><name>GN: wealthtech AI</name></author>
-    <category term="WEALTHTECH"/>
-    <summary>Docupace Appoints Wealthtech Veteran Biju Babu as Executive Vice President of Engineering StreetInsider — Also covered by: Docupace (vendor)</summary>
   </entry>
   <entry>
     <title>AI adoption widespread, but depth of use varies: Future Proof research</title>
@@ -61,13 +52,13 @@
     <summary>As part of ongoing harmonization efforts, today senior officials from the Securities and Exchange Commission (SEC) and the Commodity Futures Trading Commission (CFTC) participated in a summit with officials from the Financial Industry Regulatory…</summary>
   </entry>
   <entry>
-    <title>Does Your Firm Have an AI Strategy? Why Financial Advisors Should Attend T3 2027</title>
-    <link href="https://t3technologyhub.com/t3-2027-financial-advisors-ai-strategy"/>
-    <id>https://t3technologyhub.com/t3-2027-financial-advisors-ai-strategy</id>
-    <updated>2026-12-23T19:15:27.000Z</updated>
-    <author><name>T3 Technology Hub</name></author>
+    <title>Scripbox Moves Towards Public Listing with Confidential IPO Filing, Signalling Maturity in India's WealthTech Sector.</title>
+    <link href="https://www.cxodigitalpulse.com/scripbox-moves-towards-public-listing-with-confidential-ipo-filing-signalling-maturity-in-indias-wealthtech-sector"/>
+    <id>https://www.cxodigitalpulse.com/scripbox-moves-towards-public-listing-with-confidential-ipo-filing-signalling-maturity-in-indias-wealthtech-sector</id>
+    <updated>2026-12-28T05:31:25.000Z</updated>
+    <author><name>GN: wealthtech AI</name></author>
     <category term="WEALTHTECH"/>
-    <summary>After sitting in on Suleman Din’s interview with Joel Bruckenstein for Action! Magazine, Marie Swift shares a timely takeaway: Financial advisors need an AI strategy. Here’s why T3 2027 in Las Vegas is a smart place to build one.</summary>
+    <summary>Scripbox Moves Towards Public Listing with Confidential IPO Filing, Signalling Maturity in India's WealthTech Sector. CXO Digitalpulse</summary>
   </entry>
   <entry>
     <title>Sunday links: the knowledge base of AI</title>
@@ -91,7 +82,7 @@
     <title>Cross-border payments 2030: Who will lead and who risks falling behind?</title>
     <link href="https://www.finextra.com/event-info/655/cross-border-payments-2030-who-will-lead-and-who-risks-falling-behind"/>
     <id>https://www.finextra.com/event-info/655/cross-border-payments-2030-who-will-lead-and-who-risks-falling-behind</id>
-    <updated>2026-12-27T23:40:23.226Z</updated>
+    <updated>2026-12-28T05:56:53.342Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>The question is no longer simply whether financial institutions can modernise, but whether they can innovate quickly enough to remain competitive.</summary>
@@ -115,13 +106,21 @@
     <summary>From the Autumn Budget and the countdown to pensions falling into the IHT net, to the rise of agentic AI and the ongoing fight to close the gender gap, 2026 has been a defining year for the financial planning profession. At Money Marketing, we’ve been… The post ‘Leading voices from across the sector’: Podcast highlight</summary>
   </entry>
   <entry>
-    <title>AI Hackers Set the Table for Cybersecurity Companies</title>
-    <link href="https://www.thedailyupside.com/technology/artificial-intelligence/ai-hackers-set-the-table-for-cybersecurity-companies"/>
-    <id>https://www.thedailyupside.com/technology/artificial-intelligence/ai-hackers-set-the-table-for-cybersecurity-companies</id>
-    <updated>2026-12-24T05:01:00.000Z</updated>
-    <author><name>The Daily Upside</name></author>
+    <title>Dedicated cryptanalysis safeguards for Gemini</title>
+    <link href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini"/>
+    <id>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini</id>
+    <updated>2026-12-27T14:50:31.000Z</updated>
+    <author><name>Google DeepMind Blog</name></author>
+    <category term="LABS &amp; MODELS"/>
+  </entry>
+  <entry>
+    <title>Future Proof: AI Adoption Outpaces Firm Readiness</title>
+    <link href="https://www.wealthsolutionsreport.com/future-proof-ai-adoption-outpaces-firm-readiness"/>
+    <id>https://www.wealthsolutionsreport.com/future-proof-ai-adoption-outpaces-firm-readiness</id>
+    <updated>2026-12-24T16:02:32.000Z</updated>
+    <author><name>Wealth Solutions Report</name></author>
     <category term="RESEARCH"/>
-    <summary>DoorDash, Deloitte and Nestle all disclosed breaches in December that exposed the personal info of customers, employees or both. The post AI Hackers Set the Table for Cybersecurity Companies appeared first on The Daily Upside .</summary>
+    <summary>While 59% Of Wealth Management Firms Surveyed Say AI Has Delivered ROI, Only 4% Formally Measure It, According To Future Proof.</summary>
   </entry>
   <entry>
     <title>AI is revolutionizing advisors’ ability to dive into documents: FutureVault</title>
@@ -169,13 +168,13 @@
     <summary>FINRA’s 2027 Annual Regulatory Oversight Report: Key Updates on AI, Extended Hours Trading and Third-Party Risk WilmerHale</summary>
   </entry>
   <entry>
-    <title>Future Proof: AI Adoption Outpaces Firm Readiness</title>
-    <link href="https://www.wealthsolutionsreport.com/future-proof-ai-adoption-outpaces-firm-readiness"/>
-    <id>https://www.wealthsolutionsreport.com/future-proof-ai-adoption-outpaces-firm-readiness</id>
-    <updated>2026-12-24T16:02:32.000Z</updated>
-    <author><name>Wealth Solutions Report</name></author>
+    <title>Does Your Firm Have an AI Strategy? Why Financial Advisors Should Attend T3 2027</title>
+    <link href="https://t3technologyhub.com/t3-2027-financial-advisors-ai-strategy"/>
+    <id>https://t3technologyhub.com/t3-2027-financial-advisors-ai-strategy</id>
+    <updated>2026-12-23T19:15:27.000Z</updated>
+    <author><name>T3 Technology Hub</name></author>
     <category term="WEALTHTECH"/>
-    <summary>While 59% Of Wealth Management Firms Surveyed Say AI Has Delivered ROI, Only 4% Formally Measure It, According To Future Proof.</summary>
+    <summary>After sitting in on Suleman Din’s interview with Joel Bruckenstein for Action! Magazine, Marie Swift shares a timely takeaway: Financial advisors need an AI strategy. Here’s why T3 2027 in Las Vegas is a smart place to build one.</summary>
   </entry>
   <entry>
     <title>2027 outlook: Lower valuations offer opportunities amid AI uncertainty</title>
@@ -217,7 +216,7 @@
     <title>Turning intelligence into action: AI-driven fraud prevention in the age of agentic commerce</title>
     <link href="https://www.finextra.com/event-info/653/turning-intelligence-into-action-ai-driven-fraud-prevention-in-the-age-of-agentic-commerce"/>
     <id>https://www.finextra.com/event-info/653/turning-intelligence-into-action-ai-driven-fraud-prevention-in-the-age-of-agentic-commerce</id>
-    <updated>2026-12-27T23:40:23.226Z</updated>
+    <updated>2026-12-28T05:56:53.342Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>Can today's fraud prevention foundations secure tomorrow's agentic commerce landscape?</summary>
@@ -226,28 +225,28 @@
     <title>Building the agentic future: A blueprint for European banking institutions</title>
     <link href="https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions"/>
     <id>https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions</id>
-    <updated>2026-12-27T23:40:23.226Z</updated>
+    <updated>2026-12-28T05:56:53.342Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>How are European FIs moving agentic AI from experimentation to scalable, business-ready adoption?</summary>
   </entry>
   <entry>
-    <title>ChatGPT’s Memory Feature Raises Privacy Concerns</title>
-    <link href="https://www.bloomberg.com/news/videos/2026-12-27/chatgpt-s-memory-feature-raises-privacy-concerns-video"/>
-    <id>https://www.bloomberg.com/news/videos/2026-12-27/chatgpt-s-memory-feature-raises-privacy-concerns-video</id>
-    <updated>2026-12-27T14:52:45.000Z</updated>
+    <title>Trump Signals He’ll Allow China Chip Curbs to Become Law</title>
+    <link href="https://www.bloomberg.com/news/videos/2026-12-28/trump-signals-he-ll-allow-china-chip-curbs-to-become-law-video"/>
+    <id>https://www.bloomberg.com/news/videos/2026-12-28/trump-signals-he-ll-allow-china-chip-curbs-to-become-law-video</id>
+    <updated>2026-12-28T02:45:57.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI MARKETS"/>
-    <summary>Bloomberg’s Davey Alba joins Bloomberg This Weekend to discuss her reporting on how ChatGPT’s memory feature retains sensitive personal information, including details about users’ health and relationships, raising questions about privacy and data security. Speaking with hosts David Gura and Christina Ruffini, Alba exam</summary>
+    <summary>Donald Trump signaled he’ll allow legislation that restricts China’s ability to access artificial intelligence chips to become law but won’t sign it, as it’s ‘hostile and insulting’ to China. Bloomberg’s Avril Hong reports. (Source: Bloomberg)</summary>
   </entry>
   <entry>
-    <title>France’s Mistral AI Says It Was Hit by Cyberattack in November</title>
-    <link href="https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says"/>
-    <id>https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says</id>
-    <updated>2026-12-27T19:46:03.000Z</updated>
-    <author><name>Bloomberg Tech</name></author>
+    <title>India’s Decade-Long Stock Winning Run at Risk as AI Hedge Fades</title>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-28/india-s-decade-long-stock-winning-run-at-risk-as-ai-hedge-fades"/>
+    <id>https://www.bloomberg.com/news/articles/2026-12-28/india-s-decade-long-stock-winning-run-at-risk-as-ai-hedge-fades</id>
+    <updated>2026-12-28T01:30:00.000Z</updated>
+    <author><name>Bloomberg Markets</name></author>
     <category term="AI MARKETS"/>
-    <summary>Mistral AI suffered a “security incident” in November that affected some of the French artificial intelligence startup’s so-called sandboxes, the company said.</summary>
+    <summary>One of the longest winning streaks in global equities needs a late rescue to survive, as Indian equities falter in their push to wipe out annual losses.</summary>
   </entry>
   <entry>
     <title>Schroders' Ella Davies: A base case is not a portfolio</title>
@@ -268,11 +267,12 @@
     <summary>Concentration of holdings adds to fears that slowdown in the sector could hit American consumers and the wider economy</summary>
   </entry>
   <entry>
-    <title>Dedicated cryptanalysis safeguards for Gemini</title>
-    <link href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini"/>
-    <id>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini</id>
-    <updated>2026-12-27T14:50:31.000Z</updated>
-    <author><name>Google DeepMind Blog</name></author>
+    <title>Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use</title>
+    <link href="https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use"/>
+    <id>https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use</id>
+    <updated>2026-12-26T10:30:00.000Z</updated>
+    <author><name>Wired AI</name></author>
     <category term="LABS &amp; MODELS"/>
+    <summary>Level up your AI interactions, even if you’re not on a paid Gemini plan.</summary>
   </entry>
 </feed>
