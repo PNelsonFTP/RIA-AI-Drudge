@@ -5,7 +5,16 @@
   <link href="https://pnelsonftp.github.io/RIA-AI-Drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/RIA-AI-Drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/RIA-AI-Drudge/</id>
-  <updated>2027-01-01T12:31:39.750Z</updated>
+  <updated>2027-01-01T20:47:03.902Z</updated>
+  <entry>
+    <title>Opinion | 2027 Is the Year of the Drone and AI</title>
+    <link href="https://www.wsj.com/opinion/2027-is-the-year-of-the-drone-and-ai-c6a39de5?mod=rss_Technology"/>
+    <id>https://www.wsj.com/opinion/2027-is-the-year-of-the-drone-and-ai-c6a39de5?mod=rss_Technology</id>
+    <updated>2027-01-01T18:38:00.000Z</updated>
+    <author><name>WSJ Tech</name></author>
+    <category term="AI MARKETS"/>
+    <summary>When Donald Trump talks about China, technology and World War III, better not tune out altogether. — Also covered by: FT Artificial Intelligence</summary>
+  </entry>
   <entry>
     <title>Inside the Fed's December debate: hawks, job market pain, and AI risks</title>
     <link href="https://www.investmentnews.com/fixed-income/inside-the-feds-december-debate-hawks-job-market-pain-and-ai-risks/269607"/>
@@ -16,13 +25,13 @@
     <summary>Minutes from the Fed's December meeting reveal a divided room debating faster hikes, economic pain and an AI-fuelled investment boom.</summary>
   </entry>
   <entry>
-    <title>The AI graveyard: a running list of projects and startups that didn’t make it</title>
-    <link href="https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it"/>
-    <id>https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it</id>
-    <updated>2026-12-31T18:30:00.000Z</updated>
-    <author><name>TechCrunch AI</name></author>
+    <title>Anthropic says it ‘unintentionally’ sent chat and location data to a third party</title>
+    <link href="https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"/>
+    <id>https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift</id>
+    <updated>2027-01-01T16:56:47.000Z</updated>
+    <author><name>The Verge AI</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>From Apple's repeatedly delayed Siri AI to OpenAI's messy &quot;super app&quot; launch, here's a look at the AI projects that shut down or missed expectations.</summary>
+    <summary>Anthropic said it &quot;unintentionally&quot; sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that &quot;Sift doesn't need all this data, and we shouldn't have sent it,&quot; as reported earlier by Axios and Business Insider. Sif</summary>
   </entry>
   <entry>
     <title>SEC Hosts Examinations Summit With CFTC, FINRA and NFA</title>
@@ -40,7 +49,7 @@
     <updated>2026-12-31T20:31:41.000Z</updated>
     <author><name>WealthTech Today</name></author>
     <category term="WEALTHTECH"/>
-    <summary>The post Best of 2026 – Top 5 Episodes Countdown appeared first on WealthTech Today and was written by Craig Iskowitz . Craig Iskowitz counts down the five most popular WealthTech Today episodes of 2026, featuring Nevis Wealth, Robertson Stephens, Altruist Hazel, Ezra Group and JIFFY.ai. The post Best of 2026 – Top 5 E</summary>
+    <summary>Craig Iskowitz counts down the five most popular WealthTech Today episodes of 2026, featuring Nevis Wealth, Robertson Stephens, Altruist Hazel, Ezra Group and JIFFY.ai.</summary>
   </entry>
   <entry>
     <title>‘Reimagining the delivery of advice’: Technology outlook for 2027</title>
@@ -64,19 +73,19 @@
     <title>Cross-border payments 2030: Who will lead and who risks falling behind?</title>
     <link href="https://www.finextra.com/event-info/655/cross-border-payments-2030-who-will-lead-and-who-risks-falling-behind"/>
     <id>https://www.finextra.com/event-info/655/cross-border-payments-2030-who-will-lead-and-who-risks-falling-behind</id>
-    <updated>2027-01-01T12:31:07.581Z</updated>
+    <updated>2027-01-01T20:46:52.233Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>The question is no longer simply whether financial institutions can modernise, but whether they can innovate quickly enough to remain competitive.</summary>
   </entry>
   <entry>
-    <title>Adani Eyes AI, Compute Services to Expand Beyond Data Centers</title>
-    <link href="https://www.bloomberg.com/news/articles/2027-01-01/adani-eyes-ai-compute-services-to-expand-beyond-data-centers"/>
-    <id>https://www.bloomberg.com/news/articles/2027-01-01/adani-eyes-ai-compute-services-to-expand-beyond-data-centers</id>
-    <updated>2027-01-01T09:59:13.000Z</updated>
-    <author><name>Bloomberg Tech</name></author>
+    <title>AI giants must rapidly report safety breaches under US states’ new laws</title>
+    <link href="https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1"/>
+    <id>https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1</id>
+    <updated>2027-01-01T11:17:08.000Z</updated>
+    <author><name>FT Artificial Intelligence</name></author>
     <category term="AI MARKETS"/>
-    <summary>Billionaire Gautam Adani outlined plans to offer artificial intelligence models and computing power as services, moving beyond data centers as part of five “generational bets” that will shape his conglomerate’s expansion.</summary>
+    <summary>Legislation in New York and Illinois takes effect as incoming Congress looks to tighten regulations governing the industry</summary>
   </entry>
   <entry>
     <title>‘Beaten and exhausted’: hedge funds suffer in AI rout</title>
@@ -97,13 +106,13 @@
     <summary>In a relatively quiet week for the U.S. frontier labs, Chinese open-weight developers filled the gap. Four shipped models during Christmas week, all aimed at the document processing and computer use that enterprises want to automate. OpenAI Opens GPT-6.2 Cyber to Vetted Defenders OpenAI released GPT-6.2 Cyber on Dec. 2</summary>
   </entry>
   <entry>
-    <title>Experienced AI Users Turn to ChatGPT and Gemini for Financial Advice</title>
-    <link href="https://www.pymnts.com/news/artificial-intelligence/2026/seasoned-ai-users-trust-chatgpt-and-gemini-for-money-decisions"/>
-    <id>https://www.pymnts.com/news/artificial-intelligence/2026/seasoned-ai-users-trust-chatgpt-and-gemini-for-money-decisions</id>
-    <updated>2026-12-30T22:02:56.000Z</updated>
-    <author><name>PYMNTS AI</name></author>
+    <title>Measuring AI Pilot ROI in Pharma Marketing – with Kellen Winters of Novartis</title>
+    <link href="https://emerj.com/measuring-ai-pilot-roi-in-pharma-marketing"/>
+    <id>https://emerj.com/measuring-ai-pilot-roi-in-pharma-marketing</id>
+    <updated>2026-12-28T11:08:42.000Z</updated>
+    <author><name>Emerj AI Research</name></author>
     <category term="RESEARCH"/>
-    <summary>Banks and FinTechs face a widening retention gap as seasoned generative artificial intelligence users move past experimentation and come to rely on AI models for money decisions, according to PYMNTS Intelligence. The July edition of the Consumer AI Benchmark Report, based on a survey of 2,226 U.S. adults, indicates 31%</summary>
+    <summary>Kellen Winters of Novartis explains how pharma marketing leaders can use the first 90 days of an AI pilot to assess the cost per approved asset, check whether review quality holds and decide whether to invest further.</summary>
   </entry>
   <entry>
     <title>Why AI Rollouts Fail: How Enterprise Firms Can Avoid the Pitfalls</title>
@@ -141,13 +150,13 @@
     <summary>Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion Reuters</summary>
   </entry>
   <entry>
-    <title>Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist</title>
-    <link href="https://news.google.com/rss/articles/CBMiswFBVV95cUxQMUtqc3J1d0VHZlZDOFFQdnI1WVVqODNwa2tNR3l3ZkU2Uk01LV9GXzdLX3MyV19xRGliN1N0emZSMHpkUUNRN2g5NmZaX2xGdGNfcXdoTEFHbG9WTDV2U0IyUTl1NXN4bmdScU8tbUJqYTA3QzcyVVVyamotSHhETUhVdTFlU09GOU5Na3lnZG5qWnBCVGNveEttYnB3TnB3dTJlcmpDdzZQc1JTZWJhd1JBMA"/>
-    <id>https://news.google.com/rss/articles/CBMiswFBVV95cUxQMUtqc3J1d0VHZlZDOFFQdnI1WVVqODNwa2tNR3l3ZkU2Uk01LV9GXzdLX3MyV19xRGliN1N0emZSMHpkUUNRN2g5NmZaX2xGdGNfcXdoTEFHbG9WTDV2U0IyUTl1NXN4bmdScU8tbUJqYTA3QzcyVVVyamotSHhETUhVdTFlU09GOU5Na3lnZG5qWnBCVGNveEttYnB3TnB3dTJlcmpDdzZQc1JTZWJhd1JBMA</id>
-    <updated>2026-12-31T17:40:49.000Z</updated>
-    <author><name>Reuters AI (GN)</name></author>
+    <title>2027's AI outlook is the outlook for the whole economy</title>
+    <link href="https://www.axios.com/2027/01/01/ai-economy-2027-outlook"/>
+    <id>https://www.axios.com/2027/01/01/ai-economy-2027-outlook</id>
+    <updated>2027-01-01T11:31:25.000Z</updated>
+    <author><name>Axios AI (GN)</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist Reuters</summary>
+    <summary>2027's AI outlook is the outlook for the whole economy Axios</summary>
   </entry>
   <entry>
     <title>FCA urges consumers to stay in control, as 1 in 8 comfortable letting AI agents invest on their behalf</title>
@@ -168,13 +177,13 @@
     <summary>AI Financial Advice Faces Trust and Adoption Hurdles 401(k) Specialist</summary>
   </entry>
   <entry>
-    <title>Singapore wealthtech Endowus reports data breach after vendor hack</title>
-    <link href="https://finance.yahoo.com/news/singapore-wealthtech-endowus-reports-data-111731901.html"/>
-    <id>https://finance.yahoo.com/news/singapore-wealthtech-endowus-reports-data-111731901.html</id>
-    <updated>2026-12-29T11:17:31.000Z</updated>
+    <title>2026 Review: Wealth, AI and a fintech rethink</title>
+    <link href="https://entrepreneur.economictimes.indiatimes.com/news/long-reads/2026-review-wealth-ai-and-a-fintech-rethink/137132615"/>
+    <id>https://entrepreneur.economictimes.indiatimes.com/news/long-reads/2026-review-wealth-ai-and-a-fintech-rethink/137132615</id>
+    <updated>2026-12-31T08:06:55.000Z</updated>
     <author><name>GN: wealthtech AI</name></author>
     <category term="WEALTHTECH"/>
-    <summary>Singapore wealthtech Endowus reports data breach after vendor hack Yahoo Finance</summary>
+    <summary>2026 Review: Wealth, AI and a fintech rethink ET Entrepreneur</summary>
   </entry>
   <entry>
     <title>The World's Richest Got Richer For A Fourth Straight Year In 2026</title>
@@ -195,15 +204,6 @@
     <summary>Clients are bringing AI research to meetings and have more AI exposure than they may realize. Advisors say 2027’s work is explaining what the answers miss.</summary>
   </entry>
   <entry>
-    <title>I Built the First AI Company an Incumbent Sued for Copyright. Protecting Incumbents Is How America Loses AI to China</title>
-    <link href="https://www.llrx.com/2026/12/i-built-the-first-ai-company-an-incumbent-sued-for-copyright-protecting-incumbents-is-how-america-loses-ai-to-china"/>
-    <id>https://www.llrx.com/2026/12/i-built-the-first-ai-company-an-incumbent-sued-for-copyright-protecting-incumbents-is-how-america-loses-ai-to-china</id>
-    <updated>2026-12-28T16:51:37.000Z</updated>
-    <author><name>LLRX</name></author>
-    <category term="COMPLIANCE"/>
-    <summary>Andrew Arruda offers an expert perspective on copyright in the AI era—and an old question behind the new lawsuits and rules: Who gets to compete with incumbents? Arruda knows the AI copyright fight firsthand and states few people know this fight better than he does. Arruda cofounded ROSS Intelligence, a legal-research </summary>
-  </entry>
-  <entry>
     <title>Don’t Lead the Witness: Improve AI Research Quality by Reducing Answer Pressure</title>
     <link href="https://www.llrx.com/2026/12/dont-lead-the-witness-improve-ai-research-quality-by-reducing-answer-pressure"/>
     <id>https://www.llrx.com/2026/12/dont-lead-the-witness-improve-ai-research-quality-by-reducing-answer-pressure</id>
@@ -213,10 +213,19 @@
     <summary>Asking an AI chatbot leading questions is problematic. Even a subtle hint toward the conclusion you want can reduce the quality of the answer. Asking open-ended questions that don't implicitly suggest a preferred viewpoint or answer is a more promising approach, especially when starting research. It reduces what Jerry </summary>
   </entry>
   <entry>
+    <title>I Built the First AI Company an Incumbent Sued for Copyright. Protecting Incumbents Is How America Loses AI to China</title>
+    <link href="https://www.llrx.com/2026/12/i-built-the-first-ai-company-an-incumbent-sued-for-copyright-protecting-incumbents-is-how-america-loses-ai-to-china"/>
+    <id>https://www.llrx.com/2026/12/i-built-the-first-ai-company-an-incumbent-sued-for-copyright-protecting-incumbents-is-how-america-loses-ai-to-china</id>
+    <updated>2026-12-28T16:51:37.000Z</updated>
+    <author><name>LLRX</name></author>
+    <category term="COMPLIANCE"/>
+    <summary>Andrew Arruda offers an expert perspective on copyright in the AI era—and an old question behind the new lawsuits and rules: Who gets to compete with incumbents? Arruda knows the AI copyright fight firsthand and states few people know this fight better than he does. Arruda cofounded ROSS Intelligence, a legal-research </summary>
+  </entry>
+  <entry>
     <title>Turning intelligence into action: AI-driven fraud prevention in the age of agentic commerce</title>
     <link href="https://www.finextra.com/event-info/653/turning-intelligence-into-action-ai-driven-fraud-prevention-in-the-age-of-agentic-commerce"/>
     <id>https://www.finextra.com/event-info/653/turning-intelligence-into-action-ai-driven-fraud-prevention-in-the-age-of-agentic-commerce</id>
-    <updated>2027-01-01T12:31:07.581Z</updated>
+    <updated>2027-01-01T20:46:52.233Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>Can today's fraud prevention foundations secure tomorrow's agentic commerce landscape?</summary>
@@ -225,28 +234,28 @@
     <title>Building the agentic future: A blueprint for European banking institutions</title>
     <link href="https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions"/>
     <id>https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions</id>
-    <updated>2027-01-01T12:31:07.581Z</updated>
+    <updated>2027-01-01T20:46:52.233Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>How are European FIs moving agentic AI from experimentation to scalable, business-ready adoption?</summary>
   </entry>
   <entry>
-    <title>Wall Street’s 2027 Risks to Watch Span AI Chaos to Debt Crisis</title>
-    <link href="https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump"/>
-    <id>https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump</id>
-    <updated>2027-01-01T06:15:00.000Z</updated>
+    <title>D.E. Shaw’s Multistrategy Hedge Funds Soar Up to 35.5% in 2026</title>
+    <link href="https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026"/>
+    <id>https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026</id>
+    <updated>2027-01-01T15:16:47.000Z</updated>
     <author><name>Bloomberg Markets</name></author>
     <category term="AI MARKETS"/>
-    <summary>Wall Street has plenty of predictions for 2027. It’s the scenarios missing from those forecasts that may prove the most consequential.</summary>
+    <summary>Multistrategy hedge fund giant D.E. Shaw &amp; Co. notched one of its best annual gains last year while many of its peers were whipsawed by volatile bond markets and growing doubts over the boom in artificial intelligence stocks.</summary>
   </entry>
   <entry>
-    <title>Pay for top cyber security chiefs surges 50% as AI threats mount</title>
-    <link href="https://www.ft.com/content/ce45d2a7-d097-4354-b521-0bc5d2c99e72?syn-25a6b1a6=1"/>
-    <id>https://www.ft.com/content/ce45d2a7-d097-4354-b521-0bc5d2c99e72?syn-25a6b1a6=1</id>
-    <updated>2027-01-01T05:00:09.000Z</updated>
-    <author><name>FT Artificial Intelligence</name></author>
+    <title>Anthropic Apologizes for Sharing Claude Chat and Location Data</title>
+    <link href="https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data"/>
+    <id>https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data</id>
+    <updated>2027-01-01T20:12:38.000Z</updated>
+    <author><name>Bloomberg Tech</name></author>
     <category term="AI MARKETS"/>
-    <summary>Salaries stretch into millions of dollars as demand soars for protection against attacks</summary>
+    <summary>Anthropic PBC has apologized for sharing chat and location data with an outside vendor following two privacy incidents disclosed in recent days.</summary>
   </entry>
   <entry>
     <title>Review of 2026: One battle after another</title>
@@ -265,14 +274,5 @@
     <author><name>PlanAdviser AI</name></author>
     <category term="INSTITUTIONAL"/>
     <summary>Knowing that information comes from artificial intelligence makes a difference in p articipant e ngagement , according to a behavioral scientist a t Voya Financial .</summary>
-  </entry>
-  <entry>
-    <title>60 of our biggest announcements in 2026</title>
-    <link href="https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026"/>
-    <id>https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026</id>
-    <updated>2026-12-29T15:00:00.000Z</updated>
-    <author><name>Google AI Blog</name></author>
-    <category term="LABS &amp; MODELS"/>
-    <summary>A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.</summary>
   </entry>
 </feed>
