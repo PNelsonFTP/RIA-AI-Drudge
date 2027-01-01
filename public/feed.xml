@@ -5,7 +5,7 @@
   <link href="https://pnelsonftp.github.io/RIA-AI-Drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/RIA-AI-Drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/RIA-AI-Drudge/</id>
-  <updated>2026-12-31T22:36:17.367Z</updated>
+  <updated>2027-01-01T03:42:39.037Z</updated>
   <entry>
     <title>Inside the Fed's December debate: hawks, job market pain, and AI risks</title>
     <link href="https://www.investmentnews.com/fixed-income/inside-the-feds-december-debate-hawks-job-market-pain-and-ai-risks/269607"/>
@@ -64,7 +64,7 @@
     <title>Cross-border payments 2030: Who will lead and who risks falling behind?</title>
     <link href="https://www.finextra.com/event-info/655/cross-border-payments-2030-who-will-lead-and-who-risks-falling-behind"/>
     <id>https://www.finextra.com/event-info/655/cross-border-payments-2030-who-will-lead-and-who-risks-falling-behind</id>
-    <updated>2026-12-31T22:35:46.485Z</updated>
+    <updated>2027-01-01T03:42:09.056Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>The question is no longer simply whether financial institutions can modernise, but whether they can innovate quickly enough to remain competitive.</summary>
@@ -88,12 +88,21 @@
     <summary>Managers are on track for their worst year since 2022 tech stock sell-off</summary>
   </entry>
   <entry>
+    <title>60 of our biggest announcements in 2026</title>
+    <link href="https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026"/>
+    <id>https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026</id>
+    <updated>2026-12-29T15:00:00.000Z</updated>
+    <author><name>Google AI Blog</name></author>
+    <category term="LABS &amp; MODELS"/>
+    <summary>A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.</summary>
+  </entry>
+  <entry>
     <title>Experienced AI Users Turn to ChatGPT and Gemini for Financial Advice</title>
     <link href="https://www.pymnts.com/news/artificial-intelligence/2026/seasoned-ai-users-trust-chatgpt-and-gemini-for-money-decisions"/>
     <id>https://www.pymnts.com/news/artificial-intelligence/2026/seasoned-ai-users-trust-chatgpt-and-gemini-for-money-decisions</id>
     <updated>2026-12-30T22:02:56.000Z</updated>
     <author><name>PYMNTS AI</name></author>
-    <category term="LABS &amp; MODELS"/>
+    <category term="RESEARCH"/>
     <summary>Banks and FinTechs face a widening retention gap as seasoned generative artificial intelligence users move past experimentation and come to rely on AI models for money decisions, according to PYMNTS Intelligence. The July edition of the Consumer AI Benchmark Report, based on a survey of 2,226 U.S. adults, indicates 31%</summary>
   </entry>
   <entry>
@@ -141,15 +150,6 @@
     <summary>Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist Reuters</summary>
   </entry>
   <entry>
-    <title>AI Financial Advice Faces Trust and Adoption Hurdles</title>
-    <link href="https://401kspecialistmag.com/ai-financial-advice-faces-trust-and-adoption-hurdles"/>
-    <id>https://401kspecialistmag.com/ai-financial-advice-faces-trust-and-adoption-hurdles</id>
-    <updated>2026-12-18T21:48:57.000Z</updated>
-    <author><name>GN: FINRA AI</name></author>
-    <category term="REGULATION"/>
-    <summary>AI Financial Advice Faces Trust and Adoption Hurdles 401(k) Specialist</summary>
-  </entry>
-  <entry>
     <title>FINRA’s 2027 Annual Regulatory Oversight Report: Key Updates on AI, Extended Hours Trading and Third-Party Risk</title>
     <link href="https://www.wilmerhale.com/en/insights/client-alerts/20261218-finras-2027-annual-regulatory-oversight-report-key-updates-on-ai-extended-hours-trading-and-thirdparty-risk"/>
     <id>https://www.wilmerhale.com/en/insights/client-alerts/20261218-finras-2027-annual-regulatory-oversight-report-key-updates-on-ai-extended-hours-trading-and-thirdparty-risk</id>
@@ -157,6 +157,15 @@
     <author><name>GN: FINRA AI</name></author>
     <category term="REGULATION"/>
     <summary>FINRA’s 2027 Annual Regulatory Oversight Report: Key Updates on AI, Extended Hours Trading and Third-Party Risk WilmerHale</summary>
+  </entry>
+  <entry>
+    <title>AI Financial Advice Faces Trust and Adoption Hurdles</title>
+    <link href="https://401kspecialistmag.com/ai-financial-advice-faces-trust-and-adoption-hurdles"/>
+    <id>https://401kspecialistmag.com/ai-financial-advice-faces-trust-and-adoption-hurdles</id>
+    <updated>2026-12-18T08:00:00.000Z</updated>
+    <author><name>GN: FINRA AI</name></author>
+    <category term="REGULATION"/>
+    <summary>AI Financial Advice Faces Trust and Adoption Hurdles 401(k) Specialist</summary>
   </entry>
   <entry>
     <title>Lex Consult Advises Zeropearl on its Investment in WealthQ, An AI-powered Wealthtech Platform</title>
@@ -207,7 +216,7 @@
     <title>Turning intelligence into action: AI-driven fraud prevention in the age of agentic commerce</title>
     <link href="https://www.finextra.com/event-info/653/turning-intelligence-into-action-ai-driven-fraud-prevention-in-the-age-of-agentic-commerce"/>
     <id>https://www.finextra.com/event-info/653/turning-intelligence-into-action-ai-driven-fraud-prevention-in-the-age-of-agentic-commerce</id>
-    <updated>2026-12-31T22:35:46.485Z</updated>
+    <updated>2027-01-01T03:42:09.056Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>Can today's fraud prevention foundations secure tomorrow's agentic commerce landscape?</summary>
@@ -216,7 +225,7 @@
     <title>Building the agentic future: A blueprint for European banking institutions</title>
     <link href="https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions"/>
     <id>https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions</id>
-    <updated>2026-12-31T22:35:46.485Z</updated>
+    <updated>2027-01-01T03:42:09.056Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>How are European FIs moving agentic AI from experimentation to scalable, business-ready adoption?</summary>
@@ -247,15 +256,6 @@
     <author><name>PlanAdviser AI</name></author>
     <category term="INSTITUTIONAL"/>
     <summary>Knowing that information comes from artificial intelligence makes a difference in p articipant e ngagement , according to a behavioral scientist a t Voya Financial .</summary>
-  </entry>
-  <entry>
-    <title>60 of our biggest announcements in 2026</title>
-    <link href="https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026"/>
-    <id>https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026</id>
-    <updated>2026-12-29T15:00:00.000Z</updated>
-    <author><name>Google AI Blog</name></author>
-    <category term="LABS &amp; MODELS"/>
-    <summary>A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.</summary>
   </entry>
   <entry>
     <title>Google Says Hacker Stole Gemini AI Code, Alarming Security Experts</title>
