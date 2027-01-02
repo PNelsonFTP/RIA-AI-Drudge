@@ -5,16 +5,7 @@
   <link href="https://pnelsonftp.github.io/RIA-AI-Drudge/"/>
   <link rel="self" href="https://pnelsonftp.github.io/RIA-AI-Drudge/feed.xml"/>
   <id>https://pnelsonftp.github.io/RIA-AI-Drudge/</id>
-  <updated>2027-01-02T01:54:57.870Z</updated>
-  <entry>
-    <title>Opinion | 2027 Is the Year of the Drone and AI</title>
-    <link href="https://www.wsj.com/opinion/2027-is-the-year-of-the-drone-and-ai-c6a39de5?mod=rss_Technology"/>
-    <id>https://www.wsj.com/opinion/2027-is-the-year-of-the-drone-and-ai-c6a39de5?mod=rss_Technology</id>
-    <updated>2027-01-01T18:38:00.000Z</updated>
-    <author><name>WSJ Tech</name></author>
-    <category term="AI MARKETS"/>
-    <summary>When Donald Trump talks about China, technology and World War III, better not tune out altogether. — Also covered by: FT Artificial Intelligence</summary>
-  </entry>
+  <updated>2027-01-02T08:59:26.294Z</updated>
   <entry>
     <title>Inside the Fed's December debate: hawks, job market pain, and AI risks</title>
     <link href="https://www.investmentnews.com/fixed-income/inside-the-feds-december-debate-hawks-job-market-pain-and-ai-risks/269607"/>
@@ -25,13 +16,13 @@
     <summary>Minutes from the Fed's December meeting reveal a divided room debating faster hikes, economic pain and an AI-fuelled investment boom.</summary>
   </entry>
   <entry>
-    <title>Anthropic says it ‘unintentionally’ sent chat and location data to a third party</title>
-    <link href="https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"/>
-    <id>https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift</id>
-    <updated>2027-01-01T16:56:47.000Z</updated>
-    <author><name>The Verge AI</name></author>
+    <title>Iran, AI and Insulin: House Democrats plot their first 25 votes back in power</title>
+    <link href="https://www.axios.com/2027/01/02/house-democrats-2027-congress-legislative-agenda"/>
+    <id>https://www.axios.com/2027/01/02/house-democrats-2027-congress-legislative-agenda</id>
+    <updated>2027-01-02T04:04:04.000Z</updated>
+    <author><name>Axios AI (GN)</name></author>
     <category term="INDUSTRY NEWS"/>
-    <summary>Anthropic said it &quot;unintentionally&quot; sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that &quot;Sift doesn't need all this data, and we shouldn't have sent it,&quot; as reported earlier by Axios and Business Insider. Sif</summary>
+    <summary>Iran, AI and Insulin: House Democrats plot their first 25 votes back in power Axios</summary>
   </entry>
   <entry>
     <title>SEC Hosts Examinations Summit With CFTC, FINRA and NFA</title>
@@ -73,19 +64,19 @@
     <title>Cross-border payments 2030: Who will lead and who risks falling behind?</title>
     <link href="https://www.finextra.com/event-info/655/cross-border-payments-2030-who-will-lead-and-who-risks-falling-behind"/>
     <id>https://www.finextra.com/event-info/655/cross-border-payments-2030-who-will-lead-and-who-risks-falling-behind</id>
-    <updated>2027-01-02T01:54:25.769Z</updated>
+    <updated>2027-01-02T08:58:55.409Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>The question is no longer simply whether financial institutions can modernise, but whether they can innovate quickly enough to remain competitive.</summary>
   </entry>
   <entry>
-    <title>AI giants must rapidly report safety breaches under US states’ new laws</title>
-    <link href="https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1"/>
-    <id>https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1</id>
-    <updated>2027-01-01T11:17:08.000Z</updated>
-    <author><name>FT Artificial Intelligence</name></author>
+    <title>AI Companies Face Backlash Over Mishandling of User Data</title>
+    <link href="https://www.wsj.com/tech/ai/ai-companies-face-backlash-over-mishandling-of-user-data-e7187356?mod=rss_Technology"/>
+    <id>https://www.wsj.com/tech/ai/ai-companies-face-backlash-over-mishandling-of-user-data-e7187356?mod=rss_Technology</id>
+    <updated>2027-01-02T04:22:00.000Z</updated>
+    <author><name>WSJ Tech</name></author>
     <category term="AI MARKETS"/>
-    <summary>Legislation in New York and Illinois takes effect as incoming Congress looks to tighten regulations governing the industry</summary>
+    <summary>Privacy failures at Anthropic and OpenAI are prompting some developers to re-examine how cloud-based AI tools collect and share user data.</summary>
   </entry>
   <entry>
     <title>‘Beaten and exhausted’: hedge funds suffer in AI rout</title>
@@ -142,6 +133,15 @@
     <summary>As artificial intelligence reshapes our industry, we see an opportunity for CRM to evolve beyond managing client relationships to actively supporting the work that goes into them. The post 2026 in Review: A Defining Year for Practifi appeared first on Practifi .</summary>
   </entry>
   <entry>
+    <title>Anthropic says it ‘unintentionally’ sent chat and location data to a third party</title>
+    <link href="https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"/>
+    <id>https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift</id>
+    <updated>2027-01-01T16:56:47.000Z</updated>
+    <author><name>The Verge AI</name></author>
+    <category term="INDUSTRY NEWS"/>
+    <summary>Anthropic said it &quot;unintentionally&quot; sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that &quot;Sift doesn't need all this data, and we shouldn't have sent it,&quot; as reported earlier by Axios and Business Insider. Sif</summary>
+  </entry>
+  <entry>
     <title>Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion</title>
     <link href="https://www.reuters.com/markets/commodities/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-invest-8-billion-2026-12-31"/>
     <id>https://www.reuters.com/markets/commodities/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-invest-8-billion-2026-12-31</id>
@@ -149,15 +149,6 @@
     <author><name>Reuters AI (GN)</name></author>
     <category term="INDUSTRY NEWS"/>
     <summary>Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion Reuters</summary>
-  </entry>
-  <entry>
-    <title>2027's AI outlook is the outlook for the whole economy</title>
-    <link href="https://www.axios.com/2027/01/01/ai-economy-2027-outlook"/>
-    <id>https://www.axios.com/2027/01/01/ai-economy-2027-outlook</id>
-    <updated>2027-01-01T11:43:48.000Z</updated>
-    <author><name>Axios AI (GN)</name></author>
-    <category term="INDUSTRY NEWS"/>
-    <summary>2027's AI outlook is the outlook for the whole economy Axios</summary>
   </entry>
   <entry>
     <title>FCA urges consumers to stay in control, as 1 in 8 comfortable letting AI agents invest on their behalf</title>
@@ -169,13 +160,13 @@
     <summary>One in 8 UK adults (12%) said they would be comfortable allowing a personal AI agent to invest on their behalf without approving every trade, when asked to imagine they had £100 to invest, according to new research from the FCA. The findings accompany a warning from the FCA that consumers should understand what they're</summary>
   </entry>
   <entry>
-    <title>AI Financial Advice Faces Trust and Adoption Hurdles</title>
-    <link href="https://401kspecialistmag.com/ai-financial-advice-faces-trust-and-adoption-hurdles"/>
-    <id>https://401kspecialistmag.com/ai-financial-advice-faces-trust-and-adoption-hurdles</id>
+    <title>FINRA’s 2027 Annual Regulatory Oversight Report: Key Updates on AI, Extended Hours Trading and Third-Party Risk</title>
+    <link href="https://www.wilmerhale.com/en/insights/client-alerts/20261218-finras-2027-annual-regulatory-oversight-report-key-updates-on-ai-extended-hours-trading-and-thirdparty-risk"/>
+    <id>https://www.wilmerhale.com/en/insights/client-alerts/20261218-finras-2027-annual-regulatory-oversight-report-key-updates-on-ai-extended-hours-trading-and-thirdparty-risk</id>
     <updated>2026-12-18T08:00:00.000Z</updated>
     <author><name>GN: FINRA AI</name></author>
     <category term="REGULATION"/>
-    <summary>AI Financial Advice Faces Trust and Adoption Hurdles 401(k) Specialist</summary>
+    <summary>FINRA’s 2027 Annual Regulatory Oversight Report: Key Updates on AI, Extended Hours Trading and Third-Party Risk WilmerHale</summary>
   </entry>
   <entry>
     <title>2026 Review: Wealth, AI and a fintech rethink</title>
@@ -185,6 +176,15 @@
     <author><name>GN: wealthtech AI</name></author>
     <category term="WEALTHTECH"/>
     <summary>2026 Review: Wealth, AI and a fintech rethink ET Entrepreneur</summary>
+  </entry>
+  <entry>
+    <title>Singapore wealthtech Endowus reports data breach after vendor hack</title>
+    <link href="https://finance.yahoo.com/news/singapore-wealthtech-endowus-reports-data-111731901.html"/>
+    <id>https://finance.yahoo.com/news/singapore-wealthtech-endowus-reports-data-111731901.html</id>
+    <updated>2026-12-29T11:17:31.000Z</updated>
+    <author><name>GN: wealthtech AI</name></author>
+    <category term="WEALTHTECH"/>
+    <summary>Singapore wealthtech Endowus reports data breach after vendor hack Yahoo Finance</summary>
   </entry>
   <entry>
     <title>The World's Richest Got Richer For A Fourth Straight Year In 2026</title>
@@ -226,7 +226,7 @@
     <title>Turning intelligence into action: AI-driven fraud prevention in the age of agentic commerce</title>
     <link href="https://www.finextra.com/event-info/653/turning-intelligence-into-action-ai-driven-fraud-prevention-in-the-age-of-agentic-commerce"/>
     <id>https://www.finextra.com/event-info/653/turning-intelligence-into-action-ai-driven-fraud-prevention-in-the-age-of-agentic-commerce</id>
-    <updated>2027-01-02T01:54:25.769Z</updated>
+    <updated>2027-01-02T08:58:55.409Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>Can today's fraud prevention foundations secure tomorrow's agentic commerce landscape?</summary>
@@ -235,19 +235,19 @@
     <title>Building the agentic future: A blueprint for European banking institutions</title>
     <link href="https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions"/>
     <id>https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions</id>
-    <updated>2027-01-02T01:54:25.769Z</updated>
+    <updated>2027-01-02T08:58:55.409Z</updated>
     <author><name>Finextra AI</name></author>
     <category term="BANKING &amp; FINTECH"/>
     <summary>How are European FIs moving agentic AI from experimentation to scalable, business-ready adoption?</summary>
   </entry>
   <entry>
-    <title>Thinking AI Is a Person Isn’t Just Weird—It’s Risky</title>
-    <link href="https://www.wsj.com/tech/ai/ai-personhood-philosophy-concerns-e6494a12?mod=rss_Technology"/>
-    <id>https://www.wsj.com/tech/ai/ai-personhood-philosophy-concerns-e6494a12?mod=rss_Technology</id>
-    <updated>2027-01-02T01:00:00.000Z</updated>
-    <author><name>WSJ Tech</name></author>
+    <title>AI giants must rapidly report safety breaches under US states’ new laws</title>
+    <link href="https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1"/>
+    <id>https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1</id>
+    <updated>2027-01-01T11:17:08.000Z</updated>
+    <author><name>FT Artificial Intelligence</name></author>
     <category term="AI MARKETS"/>
-    <summary>Concern is growing around the idea that artificial intelligence deserves humanlike rights.</summary>
+    <summary>Legislation in New York and Illinois takes effect as incoming Congress looks to tighten regulations governing the industry</summary>
   </entry>
   <entry>
     <title>D.E. Shaw’s Multistrategy Hedge Funds Soar Up to 35.5% in 2026</title>
